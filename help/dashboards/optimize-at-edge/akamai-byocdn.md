@@ -18,10 +18,10 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 797
-ht-degree: 96%
+source-wordcount: 1170
+ht-degree: 66%
 
 ---
 
@@ -38,11 +38,57 @@ ht-degree: 96%
 * 从Edge UI检索到Adobe Brand Visibility优化API密钥。 有关步骤，请参阅[检索您的 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
 * （可选）要测试暂存路由，请参阅[暂存 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)。
 
+## 设置选项
+
+可通过两种方式在Edge上为Akamai配置以进行优化：
+
+* [**选项1：Adobe Brand Visibility中的引导式设置（推荐）**](#option-1-guided-setup-in-adobe-brand-visibility) — 使用Adobe Brand Visibility部署路由配置。
+* [**选项2：手动设置**](#option-2-manual-setup) — 在Akamai属性管理器中配置路由。
+
+## 选项1：Adobe Brand Visibility中的引导式设置
+
+引导式设置要求您自己的Akamai帐户中具有Akamai EdgeGrid API客户端，该客户端具有&#x200B;**属性管理器(PAPI) — 读 — 写**&#x200B;目标属性的组和合同访问权限，以及在Akamai暂存和生产环境中激活属性版本的权限。 Adobe Brand Visibility仅将这些凭据用于设置，不会存储它们。
+
+### 准备Akamai EdgeGrid API客户端
+
+如果您还没有合适的API客户端，请在Akamai控制中心创建一个：
+
+1. 打开&#x200B;**管理>身份和访问**。
+2. 在&#x200B;**用户和API客户端**&#x200B;上，选择&#x200B;**创建API客户端**。
+3. 选择&#x200B;**我自己**，然后选择&#x200B;**高级**。 将客户端限制为&#x200B;**属性管理器(PAPI) — READ-WRITE**，仅保留目标组和合同，并确认在暂存和生产环境中激活的权限。
+4. 创建客户端，然后立即下载或复制凭据文件。 您需要客户端密钥、API主机、访问令牌和客户端令牌。 客户端密钥只显示一次。
+
+![在Akamai Identity and Access Management中创建API客户端](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
+
+![将API客户端限制为属性管理器(PAPI)读写](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
+
+>[!NOTE]
+>
+>将凭据文件存储在组织批准的密码管理器中。 Adobe Brand Visibility不存储这些凭据；这些凭据将保留在您的浏览器会话中，并在您关闭部署仪表板时清除。
+
+### 部署路由配置
+
+1. 为要配置的URL打开&#x200B;**CDN配置**。
+2. 在&#x200B;**将优化部署到AI代理**&#x200B;中，根据需要选择&#x200B;**启用**。
+3. 选择&#x200B;**在Akamai (Beta)中部署路由**。
+4. 粘贴EdgeGrid凭据文件，或分别输入客户端密钥、API主机、访问令牌和客户端令牌，然后连接。
+5. 选择Akamai资产，审查建议的更改，然后按照引导式步骤进行部署。 在激活新资产版本之前获得批准。
+
+从Adobe Brand Visibility在Akamai中![部署路由](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
+>
+>引导式设置可作为符合条件的帐户的早期访问功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)。
+
+## 选项 2：手动设置
+
+使用以下步骤可手动配置Akamai属性管理器规则。
+
 **配置**
 
 以下 Akamai 属性管理器规则可将代理式 HTML 页面流量路由至 Edge Optimize。 该配置包括以下步骤：
 
-## &#x200B;1. 设置路由条件（用户代理和 HTML 流量匹配）
+### &#x200B;1. 设置路由条件（用户代理和 HTML 流量匹配）
 
 为以下用户代理设置路由：
 
@@ -64,7 +110,7 @@ ht-degree: 96%
 
 ![设置路由条件](/help/assets/optimize-at-edge/akamai-step1-routing.png)
 
-## &#x200B;2. 设置源站和 SSL 行为
+### &#x200B;2. 设置源站和 SSL 行为
 
 将源站设置为 `live.edgeoptimize.net`，将 SAN 与 `*.edgeoptimize.net` 匹配
 
@@ -74,17 +120,17 @@ ht-degree: 96%
 
 ![设置源站和 SSL 行为](/help/assets/optimize-at-edge/akamai-step2-origin.png)
 
-## &#x200B;3. 设置缓存键变量
+### &#x200B;3. 设置缓存键变量
 
 将缓存键变量 `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` 设置为 `LLMCLIENT=TRUE;X_FORWARDED_HOST={{builtin.AK_HOST}}`
 
 ![设置缓存键变量](/help/assets/optimize-at-edge/akamai-step3-cachekey.png)
 
-## &#x200B;4. 缓存规则
+### &#x200B;4. 缓存规则
 
 ![缓存规则](/help/assets/optimize-at-edge/akamai-step4-rules.png)
 
-## &#x200B;5. 修改传入请求标头
+### &#x200B;5. 修改传入请求标头
 
 将以下传入请求标头：
 `x-edgeoptimize-api-key` 设置为从 LLMO 检索到的 API 密钥
@@ -93,7 +139,7 @@ ht-degree: 96%
 
 ![修改传入请求标头](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-## 允许 Optimize at Edge 通过防火墙规则（可选）
+### 允许 Optimize at Edge 通过防火墙规则（可选）
 
 {{waf-allowlist-setup}}
 
@@ -103,25 +149,25 @@ ht-degree: 96%
 >
 >另外，在 Akamai Bot Manager 中将`*AdobeEdgeOptimize/1.0*`用户代理和 `x-edgeoptimize-fetcher-key` 标头列入允许列表。
 
-## &#x200B;6. 修改传入响应标头
+### &#x200B;6. 修改传入响应标头
 
 ![修改传入响应标头](/help/assets/optimize-at-edge/akamai-step6-response.png)
 
-## &#x200B;7. 缓存 ID 修改
+### &#x200B;7. 缓存 ID 修改
 
 ![缓存 ID 修改](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
 
-## &#x200B;8. 更改传出请求头
+### &#x200B;8. 更改传出请求头
 
 将 `x-forwarded-host` 头部设置为 `{{builtin.AK_HOST}}`
 
 ![更改传出请求头](/help/assets/optimize-at-edge/akamai-step8-outgoing-request.png)
 
-## &#x200B;9. 站点故障转移
+### &#x200B;9. 站点故障转移
 
 站点故障转移配置包含两个部分：一是在 Optimize at Edge 主路由规则中配置故障转移行为；二是配置一个同级规则，在发生回退时添加响应头。
 
-### 9a. 配置站点故障转移行为
+#### 9a. 配置站点故障转移行为
 
 在 Optimize at Edge 主路由规则中，创建一个名为&#x200B;**站点故障切换行为**&#x200B;的子规则。 将其设置为&#x200B;**匹配任意条件**，并添加以下条件：
 
@@ -132,7 +178,7 @@ ht-degree: 96%
 
 ![配置站点故障切换行为](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
 
-### 9b. 配置故障转移响应标头规则
+#### 9b. 配置故障转移响应标头规则
 
 >[!IMPORTANT]
 >
