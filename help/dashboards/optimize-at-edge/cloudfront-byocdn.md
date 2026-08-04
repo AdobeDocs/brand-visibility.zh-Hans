@@ -4,25 +4,15 @@ description: 了解如何在Adobe Brand Visibility中为Edge中的优化配置Cl
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:25.674Z'
 TQID: 'https://experienceleague.adobe.com/yIEUTzlnvOX-WBf276KQcAN8sGYDpZNVibJt024VMWU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 2345
-ht-degree: 98%
+source-wordcount: 2557
+ht-degree: 91%
 
 ---
 
@@ -40,7 +30,34 @@ ht-degree: 98%
 * 从Edge UI检索到Adobe Brand Visibility优化API密钥。 有关步骤，请参阅[检索您的 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
 * （可选）要测试暂存路由，请参阅[暂存 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)。
 
-## 步骤 1：创建 Edge Optimize 源站
+## 设置选项
+
+可通过两种方式配置CloudFront以便在Edge进行优化：
+
+* [**选项1：Adobe Brand Visibility中的引导式设置（推荐）**](#option-1-guided-setup-in-adobe-brand-visibility) — 使用Adobe Brand Visibility部署路由配置。
+* [**选项2：手动设置**](#option-2-manual-setup) — 在AWS控制台中配置路由。
+
+## 选项1：Adobe Brand Visibility中的引导式设置
+
+1. 为要配置的URL打开&#x200B;**CDN配置**。
+2. 在&#x200B;**将优化部署到AI代理**&#x200B;中，根据需要选择&#x200B;**启用**。
+3. 选择&#x200B;**在CloudFront (Beta)中部署路由**。
+4. 输入包含CloudFront分配的12位数AWS帐户ID。
+5. 使用Adobe Brand Visibility生成的链接创建连接器角色。 如果您不是AWS管理员，请复制链接并与可以创建该角色的人共享。
+6. 选择要配置的CloudFront分发、现有源和缓存行为。
+7. 查看建议的更改，然后按照引导式步骤部署并验证配置。
+
+从Adobe Brand Visibility](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)在CloudFront中部署路由![
+
+>[!NOTE]
+>
+>引导式设置可作为符合条件的帐户的早期访问功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)。
+
+## 选项 2：手动设置
+
+使用以下步骤手动配置CloudFront。
+
+### 步骤 1：创建 Edge Optimize 源站
 
 **导航：** AWS 控制台 > CloudFront > 分发 > [您的分发] > 源站选项卡
 
@@ -66,7 +83,7 @@ ht-degree: 98%
 
 ![Cloudfront 源站创建](/help/assets/optimize-at-edge/cloudfront-origin-creation.png)
 
-## 步骤 2：创建查看器请求函数
+### 步骤 2：创建查看器请求函数
 
 **导航：** AWS 控制台 > CloudFront > 函数
 
@@ -88,7 +105,7 @@ ht-degree: 98%
 ![Cloudfront 函数创建](/help/assets/optimize-at-edge/cloudfront-function-creation.png)
 
 
-## 步骤 3：配置缓存策略
+### 步骤 3：配置缓存策略
 
 **导航：** AWS 控制台 > CloudFront > 分发 > [您的分发] > 行为
 
@@ -98,7 +115,7 @@ ht-degree: 98%
 * **场景 B（自定义策略）：**&#x200B;您会看到所选的&#x200B;**缓存策略**&#x200B;带有您或您的团队创建的策略名称（不是 AWS 提供的策略）。
 * **场景 C（托管策略）：**&#x200B;您会看到所选的&#x200B;**缓存策略**&#x200B;带有一个 AWS 提供的名称，如 `CachingOptimized`、`CachingDisabled` 或 `CachingOptimizedForUncompressedObjects`，这些都无法编辑。
 
-### 场景 A：旧版缓存设置
+#### 场景 A：旧版缓存设置
 
 如果您的行为使用旧版缓存设置：
 
@@ -119,7 +136,7 @@ ht-degree: 98%
 
 4. 点击&#x200B;**保存更改**。
 
-### 场景 B：带有自定义缓存策略的非旧版
+#### 场景 B：带有自定义缓存策略的非旧版
 
 如果您的行为已使用一个自定义缓存策略（您创建的策略，而不是 AWS 托管策略）：
 
@@ -129,7 +146,7 @@ ht-degree: 98%
 
 2. 单击&#x200B;**编辑**。
 
-3. 建议将&#x200B;**最小 TTL** 设置为 `0`。不过，如果您当前的最小 TTL 已经很短，则可能无需进行调整。
+3. 建议将&#x200B;**最小 TTL** 设置为 `0`。 但是，如果当前的最小 TTL 已经非常短，可能就不需要再更改。
    ![缓存策略 TTL 设置](/help/assets/optimize-at-edge/cloudfront-cache-policy-ttl.png)
 
 4. 在&#x200B;**缓存键设置** > **标头**&#x200B;中，除了您现有的包含项以外，再添加 `x-edgeoptimize-config` 和 `x-edgeoptimize-url`。
@@ -137,7 +154,7 @@ ht-degree: 98%
 
 5. 点击&#x200B;**保存更改**。
 
-### 场景 C：带有托管 (AWS) 缓存策略的非旧版
+#### 场景 C：带有托管 (AWS) 缓存策略的非旧版
 
 如果您的行为使用 AWS 托管缓存策略（例如 `CachingOptimized`），您就无法进行编辑。 您需要创建一个新的自定义缓存策略，此策略复制现有的托管策略设置，并添加在 Edge Optimize 标头的最上面。
 
@@ -185,12 +202,12 @@ ht-degree: 98%
    3. 从下拉列表中选择 `edgeoptimize-cache`。
    4. 点击&#x200B;**保存更改**。
 
-## 步骤 4：创建 Lambda@Edge 函数（源站请求和响应）
+### 步骤 4：创建 Lambda@Edge 函数（源站请求和响应）
 
 >[!IMPORTANT]
 >**必须在`us-east-1`（弗吉尼亚北部）区域**&#x200B;中创建 Lambda@Edge 函数。 这是 AWS 的要求。 即使函数是在 `us-east-1` 中创建，AWS 仍会自动将其复制到全球所有 CloudFront 边缘位置，因此它会在距离查看器最近的边缘位置执行。 在继续操作之前，请确保您位于 AWS 控制台的 `us-east-1` 区域中。
 
-### 创建 Lambda 函数
+#### 创建 Lambda 函数
 
 **导航：** AWS 控制台 > Lambda
 
@@ -210,7 +227,7 @@ ht-degree: 98%
 
 7. 请注意&#x200B;**配置** > **权限**&#x200B;中显示的&#x200B;**执行角色名称**（例如 `edgeoptimize-origin-role-xxxxx`）。 在以下步骤中您需要此名称。
 
-### 更新执行角色的信任策略
+#### 更新执行角色的信任策略
 
 自动创建的角色只信任 `lambda.amazonaws.com`。 您还必须为 Lambda@Edge 添加 `edgelambda.amazonaws.com`。
 
@@ -225,7 +242,7 @@ ht-degree: 98%
 >[!WARNING]
 >Lambda@Edge 的`edgelambda.amazonaws.com`服务主体是&#x200B;**必填项**。 否则，CloudFront 就无法在边缘位置调用您的函数。
 
-### 修复 CloudWatch 日志权限策略
+#### 修复 CloudWatch 日志权限策略
 
 自动创建的角色带有为常规 Lambda 配置的 `AWSLambdaBasicExecutionRole` 策略，具有错误的 Lambda@Edge 区域和日志组名称。 您需要将其更新。
 
@@ -242,7 +259,7 @@ ht-degree: 98%
 >[!WARNING]
 >ARN 中的区域必须为 `*` — Lambda@Edge 在距离查看器最近的边缘位置执行，因此日志将写入边缘位置区域的 CloudWatch（例如 `ap-south-1`，`eu-west-1`），不一定是 `us-east-1`。 日志组使用一个区域前缀名：`/aws/lambda/us-east-1.FUNCTION_NAME`，其中 `us-east-1` 总是函数的主区域。
 
-### 修复 CloudWatch 日志链接
+#### 修复 CloudWatch 日志链接
 
 默认情况下，Lambda 控制台中的&#x200B;**查看 CloudWatch 日志**&#x200B;快捷链接会指向 `us-east-1` 区域中的 `/aws/lambda/FUNCTION_NAME`，而这并不是 Lambda@Edge 对应的日志组。 请配置一个自定义日志组，使该链接指向正确的日志路径。
 
@@ -263,7 +280,7 @@ ht-degree: 98%
 >[!NOTE]
 >即使完成上述配置，**查看 CloudWatch 日志**&#x200B;链接虽然会打开正确的日志组，但如果您当前位于错误的 AWS 区域，仍可能看不到任何日志数据。 Lambda@Edge 日志会写入实际处理请求的边缘区域（例如 `eu-west-1`、`ap-south-1`），而不是 `us-east-1`。 因此，您仍需要在 CloudWatch 中切换到正确的区域，才能查看相应日志。
 
-### 发布版本
+#### 发布版本
 
 1. 在函数页面上点击&#x200B;**操作**（右上方）> **发布新版本**。
 
@@ -275,7 +292,7 @@ ht-degree: 98%
 4. 复制或记下&#x200B;**函数 ARN** — 您在下一步中需要它。
    ![Lambda ARN](/help/assets/optimize-at-edge/cloudfront-lambda-arn.png)
 
-## 步骤 5：将函数和缓存策略与行为关联起来
+### 步骤 5：将函数和缓存策略与行为关联起来
 
 **导航：** AWS 控制台 > CloudFront > 分发 > [您的分发] > 行为
 
@@ -294,11 +311,11 @@ ht-degree: 98%
 
 4. 点击&#x200B;**保存更改**。
 
-## 允许 Optimize at Edge 通过防火墙规则（可选）
+### 允许 Optimize at Edge 通过防火墙规则（可选）
 
 {{waf-allowlist-setup}}
 
-## 步骤 6：测试配置
+### 步骤 6：测试配置
 
 **1. 测试机器人流量（应被优化）**
 

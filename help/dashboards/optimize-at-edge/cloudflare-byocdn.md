@@ -4,26 +4,15 @@ description: 了解如何在Adobe Brand Visibility中为Edge中的优化配置Cl
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: d095671a-1355-40aa-8b5f-06c33c68080bid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 1921
-ht-degree: 98%
+source-wordcount: 1706
+ht-degree: 82%
 
 ---
 
@@ -70,46 +59,27 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 
 ## 设置选项
 
-有两种方法可以为 Edge Optimize 设置 Cloudflare Worker：
+可通过两种方式为Edge中的优化配置Cloudflare：
 
-* [**选项 1：部署到 Cloudflare（推荐）**](#option-1-deploy-to-cloudflare)——自动创建新的 Worker，并提示您输入必需的环境变量和密码。 如果您当前没有此域的 Cloudflare Worker，请使用此选项。
-* [**选项 2：手动设置**](#option-2-manual-setup)——分步说明了如何自行创建和配置 Worker。 如果您的域当前已配置了一个 Cloudflare Worker，您需要将 Edge Optimize 代码合并到您现有的 Worker 中（请参阅[步骤 2：添加 Worker 代码](#option-2-manual-setup)），或者如果您希望完全控制部署过程，请使用此选项。
+* [**选项1：Adobe Brand Visibility中的引导式设置（推荐）**](#option-1-guided-setup-in-adobe-brand-visibility) — 使用Adobe Brand Visibility部署工作程序、添加路由并验证配置。
+* [**选项2：手动设置**](#option-2-manual-setup) — 提供有关自行创建和配置Worker的分步说明。 如果您已经拥有域的Cloudflare Worker并且需要将Edge优化代码合并到该域中，或者如果您希望完全控制部署，请使用此选项。
 
-无论您选择哪个选项，都必须手动将 Worker 关联到您的域——请参阅[步骤：给您的域添加路由](#add-a-route-to-your-domain)。
+对于手动设置，您必须手动将Worker链接到您的域。 请参阅[向您的域](#add-a-route-to-your-domain)添加路由。
 
-## 选项 1：部署到 Cloudflare
+## 选项1：Adobe Brand Visibility中的引导式设置
 
-此选项使用&#x200B;**部署到 Cloudflare** 按钮自动创建 Worker，并在您的 Cloudflare 帐户中配置必需的环境变量和密码。 如果您要设置新的 Worker，这个方法可以让您快速开始使用。
+1. 为要配置的URL打开&#x200B;**CDN配置**。
+2. 在&#x200B;**将优化部署到AI代理**&#x200B;中，根据需要选择&#x200B;**启用**。
+3. 选择&#x200B;**在Cloudflare**&#x200B;中部署路由。
+4. 选择&#x200B;**连接到Cloudflare OAuth**。 使用可以管理Workers和Worker路由的Cloudflare用户登录，然后批准对正确帐户和区域的访问。 您无需在Adobe Brand Visibility中输入API令牌。
+5. 为站点选择Cloudflare区域。 确保目标主机名具有代理的DNS记录，并且不是由现有的自定义工作进程或重叠的工作进程路由处理。
+6. 按照引导式步骤部署专用的Worker 、添加路由并验证配置。
 
->[!IMPORTANT]
+从Adobe Brand Visibility](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)在Cloudflare中部署路由![
+
+>[!NOTE]
 >
->只有在您的域中当前&#x200B;**没有** Cloudflare Worker 的情况下才使用此选项。 如果您已经有一个 Worker，请使用[选项 2：手动设置](#option-2-manual-setup)将 Edge Optimize 路由逻辑添加到您现有的 Worker。
-
-### 步骤 1：部署 Worker
-
-点击下面的按钮，将 Edge Optimize worker 部署到您的 Cloudflare 帐户：
-
-[![部署到 Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/adobe/llmo-code-samples/tree/main/optimize-at-edge/cloudflare/automation)
-
-### 步骤 2：填写部署表单
-
-点击按钮，打开 Worker 设置页面。 按照下述方法填写表单：
-
-![Cloudflare Workers 设置页面](/help/assets/optimize-at-edge/cloudflare-deploy-form.png)
-
-1. **Git 帐户**——从下拉菜单中选择您的 GitHub 或 GitLab 帐户。 Cloudflare 会将 Worker 代码分支到您帐户中的存储库中。 如果未列出任何帐户，您可以直接从下拉列表中选择 **+ 新 GitHub 连接**&#x200B;或 **+ 新 GitLab 连接**，添加一个新连接。 有关详细信息，请参阅 [Cloudflare Git 集成指南](https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/github-integration/)。
-
-   ![Git 帐户下拉列表中显示了新的 GitHub 连接和新的 GitLab 连接选项](/help/assets/optimize-at-edge/cloudflare-git-connection.png)
-2. **创建专用 Git 存储库**——勾选此项（默认）。
-3. **项目名称**——就用 `edge-optimize-router` 或输入一个您自选的名称。
-4. **EDGE_OPTIMIZE_API_KEY**——粘贴 Adobe 为您提供的 Edge Optimize API 密钥。 这个值存储为一个加密密码。
-5. **EDGE_OPTIMIZE_TARGET_HOST**——输入您网站的域，不含协议（例如 `www.example.com`）。
-6. **构建命令**——留空。
-7. **部署命令**——就用 `npm run deploy`（已预填充）。
-8. **非生产分支的版本**——不勾选。 这是开发人员工作流功能，这个部署中不需要。
-9. 点击&#x200B;**创建并部署**。
-
-Worker 部署完成后，继续[添加指向您的域名的路由](#add-a-route-to-your-domain)，将 Worker 与您的域相关联。 路由未自动配置，必须手动完成。
+>引导式设置可作为符合条件的帐户的早期访问功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)。
 
 ## 选项 2：手动设置
 
@@ -151,7 +121,7 @@ Worker 部署完成后，继续[添加指向您的域名的路由](#add-a-route-
 
 ## 添加指向您的域名的路由 {#add-a-route-to-your-domain}
 
-无论您使用哪个设置选项，都必须手动将 Worker 与您的域相关联。 此步骤会激活您流量中的 Worker。
+如果您使用手动设置，请手动将Worker链接到您的域。 此步骤会针对您的流量激活工作程序。
 
 1. 前往 Worker 的&#x200B;**设置** > **触发器**。
 2. 在&#x200B;**路由**&#x200B;中点击&#x200B;**添加路由**。
