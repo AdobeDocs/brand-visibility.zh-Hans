@@ -25,7 +25,7 @@ ht-degree: 0%
 
 了解LLM Optimizer如何演变为Adobe Brand Visibility，现在可在单个工作流中将Adobe的优化功能与Semrush的市场情报相结合。 客户现在可以从了解他们在AI可见性方面的差距到优先安排机会和部署可提高品牌可见度的优化等无缝转变。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496515/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3496523/?captions=chi_hans&learn=on){transcript=true}
 
 ## 常见问题解答
 
