@@ -18,10 +18,10 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: ecc41f157b55964e9983288085c17098b17507e4
+source-git-commit: 21ddb260da7eaf4374a3a8b39e0cf591e573e5dd
 workflow-type: tm+mt
 source-wordcount: 1234
-ht-degree: 62%
+ht-degree: 59%
 
 ---
 
@@ -87,7 +87,7 @@ ht-degree: 62%
 >[!NOTE]
 >
 > * **免费试用版：** AEM Cloud和Adobe Analytics/Customer Journey Analytics客户可以使用Adobe Brand Visibility的免费试用版。
-> * **在 2026 年 4 月 1 日及之后激活试用版的客户**，最多可使用 100 个提示、1 个域，并可针对单一机会类型在最多 10 个 URL 上部署优化。
+> * **在2026年4月1日或之后激活试用版的客户**&#x200B;最多可以使用100个提示、一个域，并且可以为单个机会类型跨最多50个URL部署优化。
 > * **在 2026 年 4 月 1 日之前激活试用版的客户**，可根据现有条款继续使用最多 200 个提示。
 >
 >超出上述使用限制需另行签署许可协议。 访问权限按“现状”和“可用性”提供，可能随时会修改、限制或终止。 如需了解更多信息，请联系您的客户代表。
