@@ -8,7 +8,7 @@ type: Documentation
 description: 文档品牌可见度。
 mini-toc-levels: 2
 feature-set: LLM Optimizer
-git-repo: https://github.com/AdobeDocs/brand-visibility.en
+git-repo: https://github.com/AdobeDocs/brand-visibility.zh-Hans
 index: true
 recommendations: noDisplay
 source-git-commit: 5c3ed055865948f0764f1fc085a53da3fb75f606
