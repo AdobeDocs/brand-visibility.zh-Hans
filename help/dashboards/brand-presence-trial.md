@@ -4,19 +4,12 @@ description: 了解如何使用品牌存在感仪表板的试用体验，以了�
 feature: Brand Presence
 autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
-subfeature_v2:
-  - id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 3a900863d910f33dc277bdf2b4c6686337913014
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+subfeature_v2: id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 1364
 ht-degree: 90%
@@ -117,7 +110,7 @@ ht-degree: 90%
 * **提及次数**：在该主题或主题/提示词组合下，AI 回答中提及您的品牌的次数。
 * **情绪**：在 AI 回答中与该主题相关的品牌感知情况，按所有周的平均值计算。 仅在您的品牌实际被提及时才会显示数据。
 * **位置**：您的品牌在 AI 回答中的相对突出程度，按所有周的平均值计算。
-* **全部引用**：在该主题或主题/提示组合下，AI 回答中引用的独特来源数量（包括自有品牌引用）。
+* **全部引用**：在该主题或主题/提示词组合下，AI 回答中引用的独特来源数量（包括自有品牌引用）。
 * **自有品牌引用**：在该关键词或关键词/问题组合下，AI 回答中引用您的品牌的次数。
   <!--* **Executions**-->
 
