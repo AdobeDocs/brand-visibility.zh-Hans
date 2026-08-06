@@ -4,11 +4,20 @@ description: 了解如何在Adobe Brand Visibility中为Edge中的优化配置Az
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:54.797Z'
 TQID: 'https://experienceleague.adobe.com/fe-kultqzWQdRdcUjzfNs21UpL6m5zcoAmaQyMMv5kk'
-product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: d1956731-2adb-4bb7-8301-2b239254ac72
+  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+  - id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2:
+  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+  - id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2:
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 770
@@ -39,12 +48,12 @@ Azure Front Door 不支持在边缘节点运行自定义代码。 路由通过&#
 * **源站（基于优先级的故障切换）：**
   * **优先级 1** — `live.edgeoptimize.net`（源站主机标头：`live.edgeoptimize.net`）
   * **优先级 2** — 您的域名终结点（例如 `www.example.com`）。 此配置用于故障切换：如果 Edge Optimize 不可用，请求将路由到您的域名，然后重新进入 Azure Front Door，并由默认源站提供服务。
-* **健康探测：****已启用**
+* **健康探测：**&#x200B;**已启用**
   * 路径：`/health/<your-domain>`（例如，`/health/www.example.com`）
   * 协议：HTTPS
   * 间隔：225 秒
-* **会话关联：****已禁用**
-* **证书主题名称验证：****已启用**
+* **会话关联：**&#x200B;**已禁用**
+* **证书主题名称验证：**&#x200B;**已启用**
 
 ![包含两个基于优先级的源站及健康探测的 Edge Optimize 源站组](/help/assets/optimize-at-edge/azure-front-door-origin-group.png)
 
