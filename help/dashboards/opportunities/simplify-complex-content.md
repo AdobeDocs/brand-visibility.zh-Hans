@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 780
+source-wordcount: 789
 ht-degree: 89%
 
 ---
@@ -44,8 +44,8 @@ ht-degree: 89%
 
 Adobe Brand Visibility会识别接收高代理流量以及内容分数低于可读性阈值的页面，然后建议重写副本。 对于每个页面您都能获得：
 
-**优化后的文本** —— 基于页面现有内容生成的简化文本。
-**预览** — 展示面向代理式流量优化前后的对比效果。
+**改进的文本**：基于页面上已有的内容进行了简化。
+**预览**：之前和之后的代理式流量的效果比较。
 
 受影响的 URL 会显示在&#x200B;**当前建议**&#x200B;选项卡中&#x200B;**包含建议的 URL** 表格中，您可以在此表中展开一行查看每一个建议。
 

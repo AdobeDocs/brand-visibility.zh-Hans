@@ -17,9 +17,9 @@ topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 773
+source-wordcount: 779
 ht-degree: 89%
 
 ---
@@ -51,8 +51,8 @@ Adobe Brand Visibility会根据您的配置和页面结构，标记嵌入媒体�
 
 对于每个页面您都能获得：
 
-**多媒体摘要** —— 根据视频内容生成的结构化摘要。
-**预览** —— 页面优化前后的对比。
+**多媒体摘要**：从视频内容派生的结构化摘要。
+**预览**：之前和之后的页面效果比较。
 
 ![“当前建议”中包含建议的 URL，展开的行中包含内容补丁、实施详细信息和原因](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-expand.png)
 
