@@ -4,23 +4,12 @@ description: 了解用于优化 LLM 的最佳做法，以提升品牌在 AI 搜�
 feature: Best Practices, Agentic Traffic, Brand Presence
 autotag-review: '2026-07-15T17:43:32.482Z'
 TQID: 'https://experienceleague.adobe.com/-6jlC0LzPlLvJwhl07pgeT3BDbzeP-K7LrfyhepJ5UA'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: c898dfb2-0885-42fb-b2af-b2d756752646
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
 workflow-type: tm+mt
 source-wordcount: 1725
 ht-degree: 87%
@@ -179,7 +168,7 @@ LLM 可见度主要体现在您的品牌在 AI 生成的回答中出现的频率
    * 分析品牌出现与未出现的提示。
    * 在[客户配置仪表板](/help/dashboards/customer-configuration.md)中的&#x200B;**其他品牌跟踪**&#x200B;中，将可见度与其他品牌（包括竞争对手）进行对比。
    * 审查品牌在 Reddit、Quora 和 Wikipedia 等用户生成平台上的可见度。 按平台细分（如 ChatGPT、Google AI Mode 等）。
-   * 监测代理式流量，了解 LLM 访问了哪些页面。 代理式流量通常&#x200B;**不会**&#x200B;访问首页，而是访问网站层级中较低的页面。 参阅[代理式流量](/help/assets/overview/agentic-traffic-card.png)仪表板。
+   * 监测代理式流量，了解 LLM 访问了哪些页面。 代理式流量通常&#x200B;**不会**&#x200B;访问首页，而是访问网站层级中较低的页面。 参阅[代理式流量](/help/assets/overview/agentic-traffic-card0.png)仪表板。
 1. 持续监测随时间而变化。
    * 使用时间筛选条件跟踪每周和每月的变化趋势。
    * 关注可见度分数的突增或下降。
