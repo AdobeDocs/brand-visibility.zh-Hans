@@ -20,7 +20,7 @@ topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
 workflow-type: tm+mt
 source-wordcount: 1725
 ht-degree: 87%
@@ -179,7 +179,7 @@ LLM 可见度主要体现在您的品牌在 AI 生成的回答中出现的频率
    * 分析品牌出现与未出现的提示。
    * 在[客户配置仪表板](/help/dashboards/customer-configuration.md)中的&#x200B;**其他品牌跟踪**&#x200B;中，将可见度与其他品牌（包括竞争对手）进行对比。
    * 审查品牌在 Reddit、Quora 和 Wikipedia 等用户生成平台上的可见度。 按平台细分（如 ChatGPT、Google AI Mode 等）。
-   * 监测代理式流量，了解 LLM 访问了哪些页面。 代理式流量通常&#x200B;**不会**&#x200B;访问首页，而是访问网站层级中较低的页面。 参阅[代理式流量](/help/assets/overview/agentic-traffic-card.png)仪表板。
+   * 监测代理式流量，了解 LLM 访问了哪些页面。 代理式流量通常&#x200B;**不会**&#x200B;访问首页，而是访问网站层级中较低的页面。 参阅[代理式流量](/help/assets/overview/agentic-traffic-card0.png)仪表板。
 1. 持续监测随时间而变化。
    * 使用时间筛选条件跟踪每周和每月的变化趋势。
    * 关注可见度分数的突增或下降。
