@@ -109,7 +109,7 @@ AI 可见度只是整体情况的一部分。 要了解您的优化工作是否�
 
 此视频介绍&#x200B;**业务影响**&#x200B;视图，该视图将Adobe Brand Visibility与Adobe Analytics相结合，以显示AI引用的流量如何转化为参与度、转化率和收入 — 帮助您衡量AI存在的真正价值。
 
->[!VIDEO](https://video.tv.adobe.com/v/3492503/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492513/?captions=chi_hans&learn=on){transcript=true}
 
 ## 工作原理 {#how-it-works}
 
