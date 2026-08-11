@@ -2,9 +2,9 @@
 title: Customer Journey Analytics集成
 description: 了解如何将Customer Journey Analytics (CJA)与Adobe Brand Visibility连接起来，以在引荐流量功能板中衡量AI驱动的发现、网站参与和业务成果。
 feature: Referral Traffic
-source-git-commit: 5ea9619702cb802a84c74e990990fa03b545e9d9
+source-git-commit: 5fbf99d1003739eb239cd7ad725c858ba5d7c853
 workflow-type: tm+mt
-source-wordcount: '1525'
+source-wordcount: '1534'
 ht-degree: 9%
 
 ---
@@ -53,6 +53,8 @@ CJA访问权限与Adobe Brand Visibility访问权限分开。 登录的Adobe用�
    使用Adobe Analytics、Google Analytics 4和Customer Journey Analytics的Brands Management中的![Analytics提供程序选取器](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
 1. 如果出现提示，请选择&#x200B;**登录**，并使用在站点的IMS组织中具有CJA访问权限的Adobe ID进行身份验证，然后选择&#x200B;**连接**。 Adobe Brand Visibility会发现可通过您现有的CJA访问权限访问的Adobe数据视图，并在该信息可用时按CJA连接对这些视图进行分组。
+
+   使用“连接”按钮![Customer Journey Analytics连接步骤](/help/dashboards/assets/brands-management-cja-connect.png)
 
 1. 查看建议的&#x200B;**数据视图**。 Adobe Brand Visibility会尽可能预选推荐的数据视图；您可以另选一个数据视图。
 
