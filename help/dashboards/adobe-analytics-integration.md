@@ -17,10 +17,10 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 080ca6ca28d213a151ce524f7fb4056ea0e57c9e
 workflow-type: tm+mt
-source-wordcount: 958
-ht-degree: 68%
+source-wordcount: 1175
+ht-degree: 46%
 
 ---
 
@@ -47,6 +47,15 @@ Adobe Analytics集成将Adobe Brand Visibility与您组织的Adobe Analytics数�
 
 连接流程从[引荐流量](/help/dashboards/referral-traffic.md)仪表板开始，具体如下：
 
+### 开始之前 {#before-you-start}
+
+* Adobe Analytics集成需要付费的Adobe Brand Visibility选件。
+* 使用有权访问Adobe的Adobe Analytics帐户登录，该帐户与您要配置的网站位于同一IMS组织中。
+* 您的Adobe Analytics产品访问权限必须包括要连接的报表包。
+* 您必须具有在Adobe Brand Visibility中管理配置的权限。
+
+您无需创建Adobe Developer Console项目，也不需要提供技术帐户、客户端ID或客户端密钥。 Adobe Brand Visibility使用您现有的Adobe登录来发现您有权访问的Adobe Analytics公司和报表包。
+
 1. 打开[引荐流量](/help/dashboards/referral-traffic.md)仪表板。 默认视图为&#x200B;**流量洞察**。
 
 1. 选择&#x200B;**业务影响**&#x200B;选项卡。 如果尚未连接分析提供商，将显示横幅：**连接以查看业务影响**，并提供&#x200B;**连接到 Analytics** 选项。
@@ -57,22 +66,33 @@ Adobe Analytics集成将Adobe Brand Visibility与您组织的Adobe Analytics数�
 
    使用Adobe Analytics、Google Analytics 4和Customer Journey Analytics的Brands Management中的![Analytics提供程序选取器](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
-1. 在&#x200B;**凭据**&#x200B;下，输入&#x200B;**客户端 ID**&#x200B;和&#x200B;**客户端密钥**，然后选择&#x200B;**验证并继续**。 请注意以下事项：
+1. 选择&#x200B;**与Adobe Analytics连接**。 如果出现提示，请使用有权访问网站的IMS组织和Adobe Analytics报表包的Adobe帐户登录。
 
-   * 仅在两个字段均已填写时，**验证并继续**&#x200B;才可用。
-   * 验证成功后，将加载报告包。
-   * 请使用具有所需报告包访问权限的[技术帐户](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/)的&#x200B;**客户端 ID** 和&#x200B;**客户端密钥**。
+   使用“与Adobe Analytics连接”按钮![Adobe Analytics连接步骤](/help/dashboards/assets/brands-management-analytics-connect.png)
 
-1. 在&#x200B;**配置**&#x200B;下，选择一个&#x200B;**报告包**。
+1. 如果通过您的帐户有多个可用的Adobe Analytics公司，请选择拥有所需报表包的公司，然后选择&#x200B;**继续**。 如果只有一家符合条件的公司可用，Adobe Brand Visibility将跳过此步骤。
 
-   选择报表包后，Adobe Brand Visibility会加载可用于该报表包的&#x200B;**页面URL Dimension**&#x200B;选项。
+   ![Adobe Analytics公司选取器显示可用的公司](/help/dashboards/assets/brands-management-analytics-choose-company.png)
 
-1. 选择一个&#x200B;**页面 URL 维度**（报告包专属维度列表），然后选择&#x200B;**保存并启用**。
+1. 查看建议的&#x200B;**报表包**&#x200B;和&#x200B;**页面URL Dimension**，然后选择&#x200B;**保存并启用**。 请注意以下事项：
 
-   * 在选择报告包并加载维度之前，**页面 URL 维度**&#x200B;将保持禁用状态。
-   * 仅在选择页面 URL 维度后，**保存并启用**&#x200B;才可用。
+   * Adobe Brand Visibility会尽可能预先选择推荐值；您可以更改任一选择。
+   * 标准&#x200B;**页面**&#x200B;维度可用作默认维度。
+   * 如果选择其他报表包，则Adobe Brand Visibility会加载该报表包中可用的页面维度选项。
 
-1. 保存后，配置应显示为&#x200B;**已连接**&#x200B;状态。 您可以通过&#x200B;**前往引荐流量仪表板**&#x200B;返回引荐流量仪表板。 在&#x200B;**业务影响**&#x200B;选项卡上的&#x200B;**引荐流量**&#x200B;中，状态应显示为&#x200B;**已连接到 Adobe Analytics**。
+   ![保存并启用报表包和页面URL维度审核屏幕](/help/dashboards/assets/brands-management-analytics-review-settings.png)
+
+1. 保存后，配置显示&#x200B;**已连接**&#x200B;状态。 您可以通过&#x200B;**前往引荐流量仪表板**&#x200B;返回引荐流量仪表板。 在&#x200B;**业务影响**&#x200B;选项卡上的&#x200B;**引荐流量**&#x200B;中，状态应显示为&#x200B;**已连接到 Adobe Analytics**。
+
+   显示“已连接”状态、报表包和页面URL维度的![Adobe Analytics配置](/help/dashboards/assets/brands-management-analytics-connected.png)
+
+### 如果您的公司或报表包缺失 {#troubleshooting}
+
+连接流反映登录用户现有的Adobe Analytics访问权限；它不授予其他访问权限。
+
+* 确认您使用正确的Adobe帐户和IMS组织登录。
+* 请咨询Adobe Analytics产品管理员或系统管理员，以验证您的产品分配、产品配置文件权限和报表包访问权限。
+* 访问更改后，注销并重新登录（如果需要），然后再次选择&#x200B;**与Adobe Analytics连接**。
 
 ### 连接完成后 {#after-connect}
 

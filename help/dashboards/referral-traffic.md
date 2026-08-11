@@ -16,10 +16,10 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
 workflow-type: tm+mt
-source-wordcount: 711
-ht-degree: 96%
+source-wordcount: 741
+ht-degree: 92%
 
 ---
 
@@ -34,6 +34,11 @@ ht-degree: 96%
 
 >[!NOTE]
 >默认情况下，此仪表板基于&#x200B;**内容传递网络日志**&#x200B;构建流量洞察。 如果您的组织使用的是付费版本，则可以连接 **Adobe Analytics** 或 **Google Analytics 4**（GA4），以添加用于衡量 AI 驱动发现和网站互动的数据。 这些数据将在&#x200B;**业务影响**&#x200B;选项卡中显示。 请注意，如果未集成 Adobe Analytics 或 GA4，此选项卡将不会显示任何数据。 因此，请参阅 [Adobe Analytics 集成](/help/dashboards/adobe-analytics-integration.md)或 [Google Analytics 集成](/help/dashboards/google-analytics-integration.md)了解更多详细信息。
+
+<!-- -->
+
+>[!NOTE]
+>为您的组织启用CJA后，您还可以连接&#x200B;**Customer Journey Analytics** (CJA)以填充&#x200B;**业务影响**&#x200B;选项卡。 有关详细信息，请参阅[Customer Journey Analytics集成](/help/dashboards/customer-journey-analytics-integration.md)。
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
