@@ -1,5 +1,5 @@
 ---
-source-git-commit: c3a7d248d37a6ce4b2c7e4c5ae99dac8f557884e
+source-git-commit: 66f8e4ab4959905042692ca9a89a2e223e52f6b8
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -62,3 +62,4 @@ ht-degree: 0%
 
 * **发送给作者的更改**：已通知作者拉取请求处于待处理状态。
 * **准备合并**：准备由我们的拉取请求审核工作组进行审核。
+
