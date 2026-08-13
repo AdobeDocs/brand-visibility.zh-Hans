@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: 通过Adobe Brand Visibility提升您的品牌知名度。 追踪品牌提及、挖掘洞察，并掌控 AI 驱动的搜索结果。 立即行动，开启您的优化之旅！
 nudge: purple
-source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
+source-git-commit: 6f72440ff8c4c8773e9e5fb7e9af044f63e898eb
 workflow-type: tm+mt
-source-wordcount: '215'
-ht-degree: 80%
+source-wordcount: '221'
+ht-degree: 78%
 
 ---
 
@@ -79,3 +79,5 @@ ht-degree: 80%
   + [Semrush建议](/help/dashboards/semrush-suggestions.md)
   + [引用尝试](/help/dashboards/citation-attempt.md)
   + [合成用户画像](/help/dashboards/synthetic-personas.md)
++ {hide-from-toc}[隐藏的使用v1](hidden-use-v1.md)
++ {hide-from-toc}[隐藏的使用v2](hidden-use-v2.md)
