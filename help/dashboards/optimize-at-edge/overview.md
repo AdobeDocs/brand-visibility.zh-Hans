@@ -24,10 +24,10 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 90799fe9dc000b598a3949822cb4fe7581950bfc
 workflow-type: tm+mt
-source-wordcount: 3167
-ht-degree: 89%
+source-wordcount: 3288
+ht-degree: 86%
 
 ---
 
@@ -243,8 +243,12 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 问：当源站内容更新时会发生什么？
 
-只要底层源页面未发生变化，我们会从缓存中提供对页面的优化版本。 但是如果用于&#x200B;**恢复内容可见性**&#x200B;的来源发生变化，我们的系统就会自动刷新，以确保 AI 代理始终获得最新内容。 这是因为我们采用较低的缓存生存时间（TTL，通常为分钟级），以便在该时间窗口内，网站内容更新会触发新的优化。 对于诸如&#x200B;**添加LLM友好型摘要**&#x200B;之类的内容机会，Adobe Brand Visibility会监控源页面是否有更改。 如检测到变更，系统会暂停优化并标记为需人工审核，以防止代理可见页面与用户可见页面之间出现内容偏差。
+只要底层源页面未发生变化，我们会从缓存中提供对页面的优化版本。 但是如果用于&#x200B;**恢复内容可见性**&#x200B;的来源发生变化，我们的系统就会自动刷新，以确保 AI 代理始终获得最新内容。 这是因为我们采用较低的缓存生存时间（TTL，通常为分钟级），以便在该时间窗口内，网站内容更新会触发新的优化。 对于诸如&#x200B;**添加LLM友好型摘要**&#x200B;之类的内容机会，Adobe Brand Visibility会监控源页面是否有更改。 如检测到变更，系统会暂停优化并标记为需人工审核，以防止代理可见页面与用户可见页面之间出现内容偏差。 为了检测更新，Adobe Brand Visibility依赖于源页面的`Last-Modified` HTTP响应标头。 每次为页面提供优化时，都会检查此标头，以确定自部署建议以来源内容是否发生了更改。 如果`Last-Modified`标头不存在，则会跳过优化，因为没有可靠的信号来检测页面是否已更新。
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
+
+问：我是否需要清除CDN缓存以允许进行优化？
+
+一般而言，不会。 仅当CDN级别的缓存策略强制提供过时内容时，才需要清除，从而绕过Edge中的优化服务。 在这种情况下，部署建议后，请仅清除LLM流量的CDN缓存。
 
 问：Optimize at Edge 是否仅适用于使用 Adobe Edge Delivery Service（EDS）的网站？
 
