@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - CloudFront (BYOCDN)
-description: 了解如何在Adobe Brand Visibility中为Edge中的优化配置CloudFront BYOCDN。
+description: 了解如何在 Adobe Brand Visibility 中为 Optimize at Edge 配置 CloudFront BYOCDN。
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:25.674Z'
 TQID: 'https://experienceleague.adobe.com/yIEUTzlnvOX-WBf276KQcAN8sGYDpZNVibJt024VMWU'
@@ -19,10 +19,10 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 45119f7d209b692de80a24c7865654658acfe7f3
 workflow-type: tm+mt
 source-wordcount: 2557
-ht-degree: 91%
+ht-degree: 98%
 
 ---
 
@@ -37,35 +37,37 @@ ht-degree: 91%
 
 * 服务于您的网站的现有 CloudFront 分发。
 * 用于创建 Lambda 函数、IAM 角色、CloudFront 分发和缓存策略的 AWS IAM 权限。
-* 从Edge UI检索到Adobe Brand Visibility优化API密钥。 有关步骤，请参阅[检索您的 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
+* 从 Adobe Brand Visibility 用户界面获取的 Edge Optimize API 密钥。 有关步骤，请参阅[检索您的 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
 * （可选）要测试暂存路由，请参阅[暂存 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)。
 
 ## 设置选项
 
-可通过两种方式配置CloudFront以便在Edge进行优化：
+可通过以下两种方式为 Optimize at Edge 配置 CloudFront：
 
 * [**选项1：Adobe Brand Visibility中的引导式设置（推荐）**](#option-1-guided-setup-in-adobe-brand-visibility) — 使用Adobe Brand Visibility部署路由配置。
 * [**选项2：手动设置**](#option-2-manual-setup) — 在AWS控制台中配置路由。
 
-## 选项1：Adobe Brand Visibility中的引导式设置
+## 选项 1：在 Adobe Brand Visibility 中进行引导式设置
 
-1. 为要配置的URL打开&#x200B;**CDN配置**。
-2. 在&#x200B;**将优化部署到AI代理**&#x200B;中，根据需要选择&#x200B;**启用**。
-3. 选择&#x200B;**在CloudFront (Beta)中部署路由**。
-4. 输入包含CloudFront分配的12位数AWS帐户ID。
-5. 使用Adobe Brand Visibility生成的链接创建连接器角色。 如果您不是AWS管理员，请复制链接并与可以创建该角色的人共享。
-6. 选择要配置的CloudFront分发、现有源和缓存行为。
+>[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
+
+1. 打开要配置的 URL 对应的&#x200B;**内容传递网络配置**。
+2. 在&#x200B;**向 AI 代理部署优化**&#x200B;中，根据需要选择&#x200B;**启用**。
+3. 选择&#x200B;**在 CloudFront 中部署路由（Beta 版）**。
+4. 输入包含 CloudFront 分配的 12 位 AWS 帐户 ID。
+5. 使用 Adobe Brand Visibility 生成的链接创建连接器角色。 如果您不是 AWS 管理员，请复制该链接并将其分享给能够创建该角色的人员。
+6. 选择要配置的 CloudFront 分配、现有源站和缓存行为。
 7. 查看建议的更改，然后按照引导式步骤部署并验证配置。
 
-从Adobe Brand Visibility![&#128279;](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)在CloudFront中部署路由
+![从 Adobe Brand Visibility 将路由部署到 CloudFront](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
->引导式设置可作为符合条件的帐户的早期访问功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)。
+>符合条件的帐户可以使用抢先体验版的引导式设置功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 选项 2：手动设置
 
-使用以下步骤手动配置CloudFront。
+按照以下步骤手动配置 CloudFront。
 
 ### 步骤 1：创建 Edge Optimize 源站
 

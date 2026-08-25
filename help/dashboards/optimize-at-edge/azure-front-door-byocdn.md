@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - Azure Front Door (BYOCDN)
-description: 了解如何在Adobe Brand Visibility中为Edge中的优化配置Azure前门BYOCDN。
+description: 了解如何在 Adobe Brand Visibility 中为 Optimize at Edge 配置 Azure Front Door BYOCDN。
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:54.797Z'
 TQID: 'https://experienceleague.adobe.com/fe-kultqzWQdRdcUjzfNs21UpL6m5zcoAmaQyMMv5kk'
@@ -19,61 +19,61 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 770
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
 
 # Azure Front Door (BYOCDN)
 
-此配置将代理式流量（来自 AI 机器人和 LLM 用户代理的请求）路由到 Edge Optimize 后端服务（`live.edgeoptimize.net`）。 人类访客和 SEO 机器人仍将照常从您的源站获得响应。 完成设置后，可在响应中查找头部 `x-edgeoptimize-request-id` 以测试配置是否成功。
+此配置将代理式流量（来自 AI 机器人和 LLM 用户代理的请求）路由到 Edge Optimize 后端服务（`live.edgeoptimize.net`）。人类访客和 SEO 机器人仍将照常从您的源站获得响应。完成设置后，可在响应中查找头部 `x-edgeoptimize-request-id` 以测试配置是否成功。
 
-Azure Front Door 不支持在边缘节点运行自定义代码。 路由通过&#x200B;**规则集**&#x200B;和专用于 Edge Optimize 的&#x200B;**源站组**&#x200B;共同进行配置。 故障切换由 Azure Front Door 基于优先级的源站组健康探测机制负责处理。
+Azure Front Door 不支持在边缘节点运行自定义代码。路由通过&#x200B;**规则集**&#x200B;和专用于 Edge Optimize 的&#x200B;**源站组**&#x200B;共同进行配置。故障切换由 Azure Front Door 基于优先级的源站组健康探测机制负责处理。
 
 **先决条件**
 
 在配置 Azure Front Door 路由规则之前，请确保您已具备以下条件：
 
 * 拥有 Azure Front Door 配置文件的访问权限。
-* 从Edge UI检索到Adobe Brand Visibility优化API密钥。 有关步骤，请参阅[检索您的 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
+* 从 Adobe Brand Visibility 用户界面获取的 Edge Optimize API 密钥。有关步骤，请参阅[检索您的 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
 * （可选）要测试暂存路由，请参阅[暂存 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)。
 
 ## 步骤 1：为 Edge Optimize 创建源站组
 
-您的 Azure Front Door 配置文件中已包含一个指向源站的默认源站组。 请为 Edge Optimize 创建一个&#x200B;**新**&#x200B;的源站组：
+您的 Azure Front Door 配置文件中已包含一个指向源站的默认源站组。请为 Edge Optimize 创建一个&#x200B;**新**&#x200B;的源站组：
 
 * **名称：**`edge-optimize-origin-group`
 * **源站（基于优先级的故障切换）：**
   * **优先级 1** — `live.edgeoptimize.net`（源站主机标头：`live.edgeoptimize.net`）
-  * **优先级 2** — 您的域名终结点（例如 `www.example.com`）。 此配置用于故障切换：如果 Edge Optimize 不可用，请求将路由到您的域名，然后重新进入 Azure Front Door，并由默认源站提供服务。
-* **健康探测：**&#x200B;**已启用**
+  * **优先级 2** — 您的域名终结点（例如 `www.example.com`）。此配置用于故障切换：如果 Edge Optimize 不可用，请求将路由到您的域名，然后重新进入 Azure Front Door，并由默认源站提供服务。
+* **健康探测：****已启用**
   * 路径：`/health/<your-domain>`（例如，`/health/www.example.com`）
   * 协议：HTTPS
   * 间隔：225 秒
-* **会话关联：**&#x200B;**已禁用**
-* **证书主题名称验证：**&#x200B;**已启用**
+* **会话关联：****已禁用**
+* **证书主题名称验证：****已启用**
 
 ![包含两个基于优先级的源站及健康探测的 Edge Optimize 源站组](/help/assets/optimize-at-edge/azure-front-door-origin-group.png)
 
 >[!NOTE]
 >
->在 Azure 门户中，`edge-optimize-origin-group` 源站组会显示 **&quot;Unassociated&quot;**（未关联）警告。 这是预期行为，因为该源站组是通过规则集的路由覆盖进行引用，而不是直接由路由引用。
+>在 Azure 门户中，`edge-optimize-origin-group` 源站组会显示 **&quot;Unassociated&quot;**（未关联）警告。这是预期行为，因为该源站组是通过规则集的路由覆盖进行引用，而不是直接由路由引用。
 
 ## 步骤 2：配置路由
 
-通常，在创建 Azure Front Door 配置文件时会自动创建一条默认路由。 规则集（步骤 3）会针对代理式流量覆盖源站组配置，因此无需为 Edge Optimize 单独创建路由。
+通常，在创建 Azure Front Door 配置文件时会自动创建一条默认路由。规则集（步骤 3）会针对代理式流量覆盖源站组配置，因此无需为 Edge Optimize 单独创建路由。
 
 ## 步骤 3：创建规则集
 
-依次进入&#x200B;**规则集** > **添加规则集**，并将其命名为 `EORouting`。 按照以下顺序添加三个规则。
+依次进入&#x200B;**规则集** > **添加规则集**，并将其命名为 `EORouting`。按照以下顺序添加三个规则。
 
 ![显示请求头清理和机器人路由规则的 EORouting 规则集](/help/assets/optimize-at-edge/azure-front-door-ruleset-routing.png)
 
 ### 规则 1：StripIncomingEOHeaders01
 
-删除传入请求中的 Edge Optimize 请求头，以防止伪造请求。 无需设置条件，适用于所有请求。 停止继续评估：**关**。
+删除传入请求中的 Edge Optimize 请求头，以防止伪造请求。无需设置条件，适用于所有请求。停止继续评估：**关**。
 
 **操作**，删除以下每个请求头：
 
@@ -84,13 +84,13 @@ Azure Front Door 不支持在边缘节点运行自定义代码。 路由通过&#
 
 ### 规则 2：EOGPTBotRootGET03
 
-将访问 HTML 页面路径的机器人请求路由至 Edge Optimize。 停止继续评估：**开启**。
+将访问 HTML 页面路径的机器人请求路由至 Edge Optimize。停止继续评估：**开启**。
 
 **条件**（必须全部满足）：
 
 * 请求方法：**等于** `GET`
 * 请求路径：**正则表达式**`(^$|^.*/$|(^|.*/)[^./]+$|^.*\.html$)`（匹配网站根路径、以 `/` 结尾的路径、无扩展名的页面路径以及 `.html` 路径）
-* User-Agent：**包含以下任意值：** `chatgpt-user`、`gptbot`、`oai-searchbot`、`adobeedgeoptimize-ai`、`perplexitybot`、`perplexity-user`、`claudebot`、`claude-user`、`claude-searchbot`。 将字符串转换设置为&#x200B;**转换为小写**。
+* User-Agent：**包含以下任意值：** `chatgpt-user`、`gptbot`、`oai-searchbot`、`adobeedgeoptimize-ai`、`perplexitybot`、`perplexity-user`、`claudebot`、`claude-user`、`claude-searchbot`。将字符串转换设置为&#x200B;**转换为小写**。
 * `x-edgeoptimize-monitor`：**不包含** `1`
 * `x-edgeoptimize-request`：**不包含** `failover`或 `1`
 
@@ -104,7 +104,7 @@ Azure Front Door 不支持在边缘节点运行自定义代码。 路由通过&#
 
 ### 规则 3：HealthProbeRewrite03
 
-重写 Azure Front Door 的健康探测请求，使其访问您的源站时使用 `/`，而不是 `/health/<domain>`。 这样，Azure Front Door 无需在您的源站配置专用健康检查端点，即可监控 Edge Optimize 的可用性。 停止继续评估：**开启**。
+重写 Azure Front Door 的健康探测请求，使其访问您的源站时使用 `/`，而不是 `/health/<domain>`。这样，Azure Front Door 无需在您的源站配置专用健康检查端点，即可监控 Edge Optimize 的可用性。停止继续评估：**开启**。
 
 ![健康探测重写规则](/help/assets/optimize-at-edge/azure-front-door-ruleset-healthprobe.png)
 
@@ -122,7 +122,7 @@ Azure Front Door 不支持在边缘节点运行自定义代码。 路由通过&#
 
 ## 步骤 4：将规则集关联到路由
 
-打开您的路由，滚动到页面底部的&#x200B;**规则**&#x200B;部分，然后从下拉列表中选择 `EORouting` 规则集。 如果您已有其他规则集，请使用&#x200B;**移至顶部**&#x200B;将 `EORouting` 调整到 **#1** 的位置。 Optimize at Edge 规则仅会拦截代理式流量和 Edge Optimize 回环请求，其他所有流量都会不受影响地继续经过您的其他规则进行处理。 保存配置，并等待其生效（约需 20 分钟）。
+打开您的路由，滚动到页面底部的&#x200B;**规则**&#x200B;部分，然后从下拉列表中选择 `EORouting` 规则集。如果您已有其他规则集，请使用&#x200B;**移至顶部**&#x200B;将 `EORouting` 调整到 **#1** 的位置。Optimize at Edge 规则仅会拦截代理式流量和 Edge Optimize 回环请求，其他所有流量都会不受影响地继续经过您的其他规则进行处理。保存配置，并等待其生效（约需 20 分钟）。
 
 ## 允许 Optimize at Edge 通过防火墙规则（可选）
 
@@ -157,7 +157,7 @@ curl -svo /dev/null https://www.example.com/page.html \
   --header "user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
 ```
 
-响应&#x200B;**不**&#x200B;应包含 `x-edgeoptimize-request-id` 头部。 页面内容和响应时间应保持与启用 Optimize at Edge 之前时完全相同。
+响应&#x200B;**不**&#x200B;应包含 `x-edgeoptimize-request-id` 头部。页面内容和响应时间应保持与启用 Optimize at Edge 之前时完全相同。
 
 **3. 如何区分这两种场景**
 

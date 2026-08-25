@@ -1,6 +1,6 @@
 ---
 title: Adobe Brand Visibility
-description: 通过Adobe Brand Visibility（以前称为LLM Optimizer）提升您的品牌。 跟踪提及次数、发掘见解并赢得AI驱动的搜索。 立即开始优化！
+description: 借助 Adobe Brand Visibility（原 LLM Optimizer）提升您的品牌影响力。跟踪品牌提及、发掘洞察，在 AI 驱动的搜索中脱颖而出。立即开始优化！
 autotag-review: '2026-07-15T17:53:08.251Z'
 TQID: 'https://experienceleague.adobe.com/75QCJ6I-rVCzPHJgzuRrgSC8EG-zwyx7TgAEoADZVqQ'
 product_v2:
@@ -20,22 +20,22 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5c3ed055865948f0764f1fc085a53da3fb75f606
-workflow-type: tm+mt
-source-wordcount: 702
-ht-degree: 62%
+workflow-type: ht
+source-wordcount: 688
+ht-degree: 100%
 
 ---
 
 # Adobe Brand Visibility
 
-Adobe Brand Visibility是一个用于创新型引擎优化的创新型人工智能优先应用程序，旨在帮助品牌公司在人工智能驱动的搜索环境中增强可见性、准确性和影响力。 该产品提供品牌在 AI 生成的回答中的存在感洞察，给出可执行的内容优化建议，并自动实施优化修复。
+Adobe Brand Visibility 是一款以生成式 AI 为核心的生成式引擎优化应用程序，旨在帮助品牌提升其在 AI 驱动的搜索环境中的可见度、准确性和影响力。该产品提供品牌在 AI 生成的回答中的存在感洞察，给出可执行的内容优化建议，并自动实施优化修复。
 
 
 >[!NOTE]
 >
->LLM Optimizer已演变为Adobe Brand Visibility，在单个工作流程中将Adobe的优化功能与Semrush的市场情报相结合。 客户现在可以从了解他们在AI可见性方面的差距到优先安排机会和部署可提高品牌可见度的优化等无缝转变。
+>LLM Optimizer 已升级为 Adobe Brand Visibility，将 Adobe 的优化功能与 Semrush 的市场情报整合到一个工作流程中。客户现在可以顺畅地从了解自身存在的 AI 可见度差距，转向确定机会的优先级并部署优化措施，从而提升品牌可见度。
 
-## Adobe Brand Visibility入门
+## Adobe Brand Visibility 入门
 
 <!--
 CARDS
@@ -65,8 +65,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./overview/overview.md" title="Adobe Brand Visibility概述" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-overview.png" alt="Adobe Brand Visibility概述"
+                    <a href="./overview/overview.md" title="Adobe Brand Visibility 概述" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-overview.png" alt="Adobe Brand Visibility 概述"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -74,9 +74,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./overview/overview.md" target="_blank" rel="referrer" title="Adobe Brand Visibility概述">Adobe Brand Visibility概述</a>
+                        <a href="./overview/overview.md" target="_blank" rel="referrer" title="Adobe Brand Visibility 概述">Adobe Brand Visibility 概述</a>
                     </p>
-                    <p class="is-size-6">了解Adobe Brand Visibility如何提高AI驱动型搜索的品牌可见度。</p>
+                    <p class="is-size-6">了解 Adobe Brand Visibility 如何提升品牌在 AI 驱动的搜索中的可见度。</p>
                 </div>
                 <a href="./overview/overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解详情</span>
@@ -99,7 +99,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./overview/quick-start.md" target="_blank" rel="referrer" title="快速入门指南">快速入门指南</a>
                     </p>
-                    <p class="is-size-6">了解如何快速启动并运行Adobe Brand Visibility。</p>
+                    <p class="is-size-6">了解如何快速开始使用 Adobe Brand Visibility。</p>
                 </div>
                 <a href="./overview/quick-start.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解详情</span>
@@ -111,8 +111,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./overview/whats-new.md" title="Adobe Brand Visibility的新增功能" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="Adobe Brand Visibility的新增功能"
+                    <a href="./overview/whats-new.md" title="Adobe Brand Visibility 新增功能" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="Adobe Brand Visibility 新增功能"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -120,9 +120,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./overview/whats-new.md" target="_blank" rel="referrer" title="Adobe Brand Visibility的新增功能">Adobe Brand Visibility的新增功能</a>
+                        <a href="./overview/whats-new.md" target="_blank" rel="referrer" title="Adobe Brand Visibility 新增功能">Adobe Brand Visibility 新增功能</a>
                     </p>
-                    <p class="is-size-6">以下是LLM Optimizer在Adobe Brand Visibility中的演变方式。</p>
+                    <p class="is-size-6">了解 LLM Optimizer 如何演变为 Adobe Brand Visibility。</p>
                 </div>
                 <a href="./overview/whats-new.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解详情</span>
@@ -133,7 +133,7 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-## 了解有关Adobe Brand Visibility的更多信息
+## 深入了解 Adobe Brand Visibility
 
 <!--
 CARDS
@@ -175,7 +175,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./overview/best-practices-topics-prompts.md" target="_blank" rel="referrer" title="设置类别、主题、提示词及其他品牌跟踪的最佳做法">设置类别、主题、提示词及其他品牌跟踪的最佳做法</a>
                     </p>
-                    <p class="is-size-6">了解如何配置Adobe Brand Visibility以进行量身定制的品牌监控和战略内容分析。</p>
+                    <p class="is-size-6">了解如何配置 Adobe Brand Visibility，以根据您的需求开展品牌监测和战略性内容分析。</p>
                 </div>
                 <a href="./overview/best-practices-topics-prompts.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解详情</span>
@@ -187,8 +187,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./tutorials/best-practices.md" title="使用Adobe Brand Visibility优化LLM的最佳实践" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/best-practices/abv-new-category.png" alt="使用Adobe Brand Visibility优化LLM的最佳实践"
+                    <a href="./tutorials/best-practices.md" title="使用 Adobe Brand Visibility 进行 LLM 优化的最佳做法" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/best-practices/abv-new-category.png" alt="使用 Adobe Brand Visibility 进行 LLM 优化的最佳做法"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -196,9 +196,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        使用Adobe Brand Visibility进行LLM优化的<a href="./tutorials/best-practices.md" target="_blank" rel="referrer" title="使用Adobe Brand Visibility优化LLM的最佳实践">最佳实践</a>
+                        <a href="./tutorials/best-practices.md" target="_blank" rel="referrer" title="使用 Adobe Brand Visibility 进行 LLM 优化的最佳做法">使用 Adobe Brand Visibility 进行 LLM 优化的最佳做法</a>
                     </p>
-                    <p class="is-size-6">了解Adobe Brand Visibility如何帮助您在AI 搜索和探索中提升品牌权威性。</p>
+                    <p class="is-size-6">了解 Adobe Brand Visibility 如何帮助您提升品牌在 AI 搜索和发现中的权威性。</p>
                 </div>
                 <a href="./tutorials/best-practices.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解详情</span>
@@ -261,7 +261,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./dashboards/optimize-at-edge/overview.md" target="_blank" rel="referrer" title="Optimize at Edge">Optimize at Edge</a>
                     </p>
-                    <p class="is-size-6">了解如何在Adobe Brand Visibility中提供优化，而无需进行任何所需的创作更改。</p>
+                    <p class="is-size-6">了解如何在无需进行任何创作更改的情况下，通过 Adobe Brand Visibility 部署优化。</p>
                 </div>
                 <a href="./dashboards/optimize-at-edge/overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解详情</span>

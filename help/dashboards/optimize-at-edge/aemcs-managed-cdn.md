@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - AEM 云服务托管的内容传递网络 (Fastly)
-description: 了解如何在Adobe Brand Visibility中为Edge优化配置AEM Cloud Service Managed CDN (Fastly)。
+description: 了解如何在 Adobe Brand Visibility 中为 Optimize at Edge 配置 AEM Cloud Service 托管内容传递网络 (Fastly)。
 feature: Opportunities
 autotag-review: '2026-07-15T16:49:32.275Z'
 TQID: 'https://experienceleague.adobe.com/2-IzfF1iTEzW-gpqPA-t3mffRuhMxaKi1Dp0A62IZ9U'
@@ -21,10 +21,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
-ht-degree: 84%
+ht-degree: 100%
 
 ---
 
@@ -49,7 +49,7 @@ ht-degree: 84%
 
 要开始将代理式流量路由到 Edge Optimize，请执行以下操作：
 
-1. 转到&#x200B;**品牌管理**&#x200B;并单击&#x200B;**CDN**&#x200B;标签。
+1. 转到&#x200B;**品牌管理**，然后单击&#x200B;**内容传递网络**&#x200B;标签。
 
    ![品牌管理——内容传递网络日志转发](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -71,7 +71,7 @@ ht-degree: 84%
 
    要随时禁用路由，请返回到&#x200B;**内容传递网络配置**&#x200B;选项卡，在&#x200B;**将优化部署到 AI 代理**&#x200B;部分中点击&#x200B;**禁用**。
 
-此外，如果您在上述步骤中需要任何帮助，请联系您的 Adobe 帐户团队或 `llmo-at-edge@adobe.com`。
+此外，如果您在上述步骤中需要任何帮助，请联系您的 Adobe 帐户团队或 `abv-at-edge@adobe.com`。
 
 ## 故障排除
 
@@ -81,9 +81,9 @@ ht-degree: 84%
 
 使用下面的列表确定错误，按照说明进行操作。
 
-1. **用户没有Adobe Brand Visibility产品访问权限**
+1. **用户没有 Adobe Brand Visibility 产品访问权限**
 
-   **原因：**&#x200B;用户帐户的Adobe IMS配置文件中没有Adobe Brand Visibility产品上下文。 付费客户配置内容传递网络路由时需要这个。
+   **原因：**&#x200B;用户帐户的 Adobe IMS 轮廓中没有 Adobe Brand Visibility 产品上下文。 付费客户配置内容传递网络路由时需要这个。
 
    **推荐：**&#x200B;验证您的组织管理员是否已在 Adobe Admin Console 中为您分配了 **Adobe LLM Optimizer 用户**&#x200B;产品配置文件。
 
@@ -101,7 +101,7 @@ ht-degree: 84%
 
 4. **探查网站时出错**
 
-   **原因：** Adobe Brand Visibility在路由设置期间无法访问您的网站。 如果网站已关闭、不可到达或请求超时，就可能会发生这种情况。
+   **原因：**&#x200B;在路由设置过程中，Adobe Brand Visibility 无法访问您的网站。 如果网站已关闭、不可到达或请求超时，就可能会发生这种情况。
 
    **推荐：**&#x200B;验证您的网站可公开访问并能返回有效响应，然后重试。
 
@@ -109,15 +109,15 @@ ht-degree: 84%
 
    **原因：**&#x200B;在设置过程中探查时，网站返回了意外的 HTTP 状态（不是 2xx 或 301）。
 
-   **建议：**&#x200B;验证您的网站是否针对Adobe Brand Visibility中注册的基本URL返回了成功的响应(2xx)，然后重试。
+   **建议：**&#x200B;确认您的网站针对 Adobe Brand Visibility 中注册的基本 URL 返回成功响应 (2xx)，然后重试。
 
 6. **与上游 IMS 服务的身份验证失败**
 
    **原因：**&#x200B;会话可能已过期，或在路由请求过程中与 Adobe IMS 身份验证时出现问题。
 
-   **建议：**&#x200B;注销Adobe Brand Visibility并重新登录，然后再次尝试启用路由。
+   **建议：**&#x200B;退出 Adobe Brand Visibility，然后重新登录并再次尝试启用路由。
 
-如果问题仍然存在，请联系您的 Adobe 帐户团队或 `llmo-at-edge@adobe.com`。
+如果问题仍然存在，请联系您的 Adobe 帐户团队或 `abv-at-edge@adobe.com`。
 
 ## （可选）验证设置
 
@@ -157,9 +157,9 @@ ht-degree: 84%
    | `x-edgeoptimize-request-id` | 存在——包含唯一的请求 ID | 不存在 |
    | `x-edgeoptimize-fo` | 仅在发生故障转移的情况下存在（值：`1`） | 不存在 |
 
-4. **检查Adobe Brand Visibility中的路由状态**
+4. **在 Adobe Brand Visibility 中检查路由状态**
 
-   您还可以在Adobe Brand Visibility UI中确认路由。 转到&#x200B;**品牌管理**&#x200B;并单击&#x200B;**CDN**&#x200B;标签。 当路由激活时，**将优化部署到 AI 代理**&#x200B;部分显示&#x200B;**已完成**。
+   您还可以在 Adobe Brand Visibility 用户界面中确认路由状态。 转到&#x200B;**品牌管理**，然后单击&#x200B;**内容传递网络**&#x200B;标签。 当路由激活时，**将优化部署到 AI 代理**&#x200B;部分显示&#x200B;**已完成**。
 
    ![将优化部署到 AI 代理——已完成](/help/assets/optimize-at-edge/cs-fastly-disable-button.png)
 

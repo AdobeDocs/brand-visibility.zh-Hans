@@ -21,28 +21,28 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 381
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
 
 # 日志转发：CloudFront (AWS CLI) {#log-forwarding-cloudfront-cli}
 
-本页详细说明了如何将 CloudFront 的内容传递网络日志转发到 Adobe 的 S3 存储桶，以收集代理式流量数据。 您将使用Adobe Brand Visibility CDN配置页面载入Adobe Brand Visibility。 完成加入过程后，请按照此页面上提供的步骤，使用[步骤 2](#step-2-cli) 中的 [AWS 命令&#x200B;&#x200B;行界面](https://aws.amazon.com/cli/)配置日志转发。
+本页详细说明了如何将 CloudFront 的内容传递网络日志转发到 Adobe 的 S3 存储桶，以收集代理式流量数据。您将使用 Adobe Brand Visibility 的内容传递网络配置页面完成 Adobe Brand Visibility 的加入。完成加入过程后，请按照此页面上提供的步骤，使用[步骤 2](#step-2-cli) 中的 [AWS 命令&#x200B;&#x200B;行界面](https://aws.amazon.com/cli/)配置日志转发。
 
 >[!NOTE]
 >
-> 本指南介绍了如何使用 [AWS 命令行界面](https://aws.amazon.com/cli/)配置日志转发。 如果要使用 **CloudFront UI** 配置日志转发，请参阅[日志转发：CloudFront](/help/overview/log-forwarding/cloudfront.md)。
+> 本指南介绍了如何使用 [AWS 命令行界面](https://aws.amazon.com/cli/)配置日志转发。如果要使用 **CloudFront UI** 配置日志转发，请参阅[日志转发：CloudFront](/help/overview/log-forwarding/cloudfront.md)。
 
-## 步骤1：在Adobe Brand Visibility中载入 {#step-1}
+## 步骤 1：加入 Adobe Brand Visibility {#step-1}
 
-在Adobe Brand Visibility页面[https://abv.adobe.com/](https://abv.adobe.com/)上：
+在 Adobe Brand Visibility 页面 [https://abv.adobe.com/](https://abv.adobe.com/) 中：
 
 1. 转到&#x200B;**品牌管理**。
 
-1. 单击&#x200B;**CDN**&#x200B;标签。
+1. 单击&#x200B;**内容传递网络**&#x200B;标签。
 
    ![品牌管理——内容传递网络日志转发](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -72,7 +72,7 @@ ht-degree: 82%
 
 ### 配置 AWS CLI 凭据
 
-设置 AWS CLI 凭据 MAC。 打开 ~/.aws/credentials，然后输入以下变量的值：
+设置 AWS CLI 凭据 MAC。打开 ~/.aws/credentials，然后输入以下变量的值：
 
 ```text
 [LLMO]
@@ -102,7 +102,7 @@ aws sts get-caller-identity --profile LLMO
 
 ### 初始化变量
 
-将 `REPLACEME123@AdobeOrg` 替换为您组织的 Adobe IMS 组织 ID，然后执行以下命令。 此命令的输出 ID 将被称为 `TRANSFORM_IMS_ID`。
+将 `REPLACEME123@AdobeOrg` 替换为您组织的 Adobe IMS 组织 ID，然后执行以下命令。此命令的输出 ID 将被称为 `TRANSFORM_IMS_ID`。
 
 ```bash
 echo "REPLACEME123@AdobeOrg" | sed 's/@AdobeOrg$//' | tr '[:upper:]' '[:lower:]'
@@ -156,4 +156,4 @@ aws logs create-delivery \
   --record-fields 'date' 'time' 'x-edge-location' 'cs-method' 'cs(Host)' 'cs-uri-stem' 'sc-status' 'cs(Referer)' 'cs(User-Agent)' 'time-to-first-byte' 'sc-content-type' 'x-host-header'
 ```
 
-&lt;！ — 如果文档或产品值发生更改，请将`--record-fields`和`--s3-delivery-configuration`与Adobe Brand Visibility CDN配置页面上显示的字段列表和路径后缀对齐。—>
+&lt;!--如果文档或产品值发生变化，请确保 `--record-fields` 和 `--s3-delivery-configuration` 与 Adobe Brand Visibility 内容传递网络配置页面中显示的字段列表和路径后缀保持一致。-->

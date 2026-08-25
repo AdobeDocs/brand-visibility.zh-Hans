@@ -1,6 +1,6 @@
 ---
 title: 检索您的 API 密钥
-description: 如何从Adobe Brand Visibility检索生产和暂存的Edge优化API密钥。
+description: 了解如何从 Adobe Brand Visibility 获取生产环境和暂存环境的 Edge Optimize API 密钥。
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:12.505Z'
 TQID: 'https://experienceleague.adobe.com/X3vIzxrlaqJ5Mx3K8rOpX2QqgGyxT6p8qfdLzTWC1gQ'
@@ -17,21 +17,21 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 334
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
 
 # 检索您的 API 密钥
 
-在配置CDN之前，请从Adobe Brand Visibility UI检索Edge优化API密钥。 实时流量需要&#x200B;**生产** API 密钥。 或者，您也可以先检索&#x200B;**暂存** API 密钥，先在一个暂存主机名上测试路由。
+配置内容传递网络之前，请先从 Adobe Brand Visibility 用户界面获取 Edge Optimize API 密钥。 实时流量需要&#x200B;**生产** API 密钥。 或者，您也可以先检索&#x200B;**暂存** API 密钥，先在一个暂存主机名上测试路由。
 
 ## 生产 API 密钥
 
-1. 转到&#x200B;**品牌管理**&#x200B;并单击&#x200B;**CDN**&#x200B;标签。
+1. 转到&#x200B;**品牌管理**，然后单击&#x200B;**内容传递网络**&#x200B;标签。
 
    ![品牌管理——内容传递网络日志转发](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -50,7 +50,7 @@ ht-degree: 85%
    >[!NOTE]
    >对话框可能会显示设置未完成。 在路由验证完成之前，这是正常的。您仍然可以复制 API 密钥，使您的 IT 或内容传递网络团队可以完成配置。
 
-如果您在上述步骤中需要任何帮助，请联系您的 Adobe 帐户团队或 `llmo-at-edge@adobe.com`。
+如果您在上述步骤中需要任何帮助，请联系您的 Adobe 帐户团队或 `abv-at-edge@adobe.com`。
 
 ## 暂存 API 密钥（可选）
 
@@ -63,7 +63,7 @@ ht-degree: 85%
 
 **步骤**
 
-1. 转到&#x200B;**品牌管理**&#x200B;并单击&#x200B;**CDN**&#x200B;标签。
+1. 转到&#x200B;**品牌管理**，然后单击&#x200B;**内容传递网络**&#x200B;标签。
 2. 在&#x200B;**将优化部署到 AI 代理**&#x200B;中选择&#x200B;**添加暂存域**（如果已配置了暂存域，就选择&#x200B;**暂存域**）。
 3. 输入包含 `https://` 在内的完整暂存 URL，然后选择&#x200B;**设置域**。
 4. 从确认对话框中复制&#x200B;**暂存** API 密钥。
@@ -72,7 +72,7 @@ ht-degree: 85%
 
 使用暂存 API 密钥在您的暂存环境中部署相同的路由规则。
 
-如果您需要帮助，请联系 `llmo-at-edge@adobe.com`。
+如果您需要帮助，请联系 `abv-at-edge@adobe.com`。
 
 ## 后续步骤
 

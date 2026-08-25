@@ -1,6 +1,6 @@
 ---
 title: 仪表板概述
-description: 本文介绍了Adobe Brand Visibility（以前为LLM Optimizer）中的每个功能板。 单击每个链接以了解有关其功能的更多信息。
+description: 本文介绍 Adobe Brand Visibility（原 LLM Optimizer）中的各个仪表板。单击各个链接，详细了解相应功能。
 feature: Onboarding
 autotag-review: '2026-07-15T17:49:14.691Z'
 TQID: 'https://experienceleague.adobe.com/tF7WvqcuYsu--kShNo215zbbVg1fFQg-TXLH-YHQw0c'
@@ -16,18 +16,18 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 715
-ht-degree: 78%
+ht-degree: 100%
 
 ---
 
 
 # 仪表板概述
 
-欢迎查看仪表板概述。 Adobe Brand Visibility中的功能板可帮助营销人员跨AI 搜索平台跟踪品牌可见度和情绪，识别优化机会，并实施规范性更改以提高引用次数和性能。
+欢迎查看仪表板概述。Adobe Brand Visibility 中的仪表板可帮助营销人员跟踪品牌在各 AI 搜索平台上的可见度和情感倾向、识别优化机会，并实施规范性更改，以改善引用情况和表现。
 
-关键视图包括AI可见性、提示管理、品牌可见度、代理和引荐流量、URL检查器、机会、品牌管理和Collaboration。
+主要视图包括“AI 可见度”、“提示词管理”、“品牌可见度”、“代理式流量和引荐流量”、“URL 检查器”、“机会”、“品牌管理”和“协作”。
 
 <!--
 CARDS
@@ -93,8 +93,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./ai-visibility.md" title="AI可见性功能板" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-visibility-overview.png" alt="AI可见性功能板"
+                    <a href="./ai-visibility.md" title="AI 可见度仪表板" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-visibility-overview.png" alt="AI 可见度仪表板"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -102,9 +102,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./ai-visibility.md" target="_blank" rel="referrer" title="AI可见性功能板">AI可见性仪表板</a>
+                        <a href="./ai-visibility.md" target="_blank" rel="referrer" title="AI 可见度仪表板">AI 可见度仪表板</a>
                     </p>
-                    <p class="is-size-6">由Semrush提供支持的AI可见性，为您提供即时基准，并让您看到围绕品牌的实际需求。</p>
+                    <p class="is-size-6">由 Semrush 提供支持的“AI 可见度”可即时为您提供基准数据，并帮助您了解围绕您品牌的实际需求。</p>
                 </div>
                 <a href="./ai-visibility.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解详情</span>
@@ -116,8 +116,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./prompt-management.md" title="提示管理仪表板" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-prompt-strategy.png" alt="提示管理仪表板"
+                    <a href="./prompt-management.md" title="提示词管理仪表板" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-prompt-strategy.png" alt="提示词管理仪表板"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -125,9 +125,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./prompt-management.md" target="_blank" rel="referrer" title="提示管理仪表板">提示管理仪表板</a>
+                        <a href="./prompt-management.md" target="_blank" rel="referrer" title="提示词管理仪表板">提示词管理仪表板</a>
                     </p>
-                    <p class="is-size-6">“提示策略”仪表板建议使用提示，“提示库”仪表板允许您管理提示。</p>
+                    <p class="is-size-6">“提示词策略”仪表板会推荐提示词，而“提示词库”仪表板则可用于管理您的提示词。</p>
                 </div>
                 <a href="./prompt-management.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解详情</span>
@@ -139,8 +139,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./brand-visibility-overview.md" title="品牌可见度功能板" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="品牌可见度功能板"
+                    <a href="./brand-visibility-overview.md" title="品牌可见度仪表板" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="品牌可见度仪表板"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -148,7 +148,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="品牌可见度功能板">品牌可见度仪表板</a>
+                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="品牌可见度仪表板">品牌可见度仪表板</a>
                     </p>
                     <p class="is-size-6">跟踪您的品牌在各类 LLM 搜索平台中的呈现方式，包括情绪分析以及与其他品牌的对标。</p>
                 </div>
@@ -288,7 +288,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./customer-configuration.md" target="_blank" rel="referrer" title="品牌管理仪表板">品牌管理仪表板</a>
                     </p>
-                    <p class="is-size-6">允许组织管理Adobe Brand Visibility中的品牌并配置CDN和集成。</p>
+                    <p class="is-size-6">支持组织在 Adobe Brand Visibility 中管理品牌，并配置内容传递网络和集成。</p>
                 </div>
                 <a href="./customer-configuration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解详情</span>

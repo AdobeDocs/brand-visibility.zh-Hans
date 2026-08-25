@@ -1,135 +1,135 @@
 ---
-title: Customer Journey Analytics集成
-description: 了解如何将Customer Journey Analytics (CJA)与Adobe Brand Visibility连接起来，以在引荐流量功能板中衡量AI驱动的发现、网站参与和业务成果。
+title: Customer Journey Analytics 集成
+description: 了解如何将 Customer Journey Analytics (CJA) 与 Adobe Brand Visibility 连接，以便在“引荐流量”仪表板中衡量 AI 驱动的发现、网站参与度和业务成果。
 feature: Referral Traffic
 source-git-commit: 5fbf99d1003739eb239cd7ad725c858ba5d7c853
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1534'
-ht-degree: 9%
+ht-degree: 100%
 
 ---
 
 
-# Customer Journey Analytics集成
+# Customer Journey Analytics 集成
 
-Customer Journey Analytics (CJA)集成将Adobe Brand Visibility与您组织的CJA数据连接起来，以便您可以衡量AI驱动的发现如何转化为实际的网站参与、转化和业务成果。 配置集成后，**业务影响**&#x200B;选项卡下的&#x200B;**引荐流量**&#x200B;仪表板中提供了数据。
+Customer Journey Analytics (CJA) 集成可将 Adobe Brand Visibility 与您组织的 CJA 数据连接起来，从而帮助您衡量 AI 驱动的发现如何转化为实际的网站参与、转化和业务成果。完成集成配置后，您可以在&#x200B;**引荐流量**&#x200B;仪表板的&#x200B;**业务影响**&#x200B;选项卡中查看相关数据。
 
-通过连接CJA，您可以了解：
+连接 CJA 后，您可以了解：
 
-* 从AI平台访问的页面上的参与。
-* 与AI转接相关的流量和转化趋势。
-* 收入和商业结果（当这些字段在所选数据视图中可用时）。
-* GEO和AI可见性优化工作的下游影响。
+* 用户在通过 AI 平台访问的页面上的参与情况。
+* 与 AI 引荐相关的流量和转化趋势。
+* 如果所选数据视图中提供相应字段，还可以了解收入和商务成果。
+* GEO 和 AI 可见度优化工作所产生的后续影响。
 
 ## 可用性 {#availability}
 
-为您的组织启用CJA集成后，该集成即可用。 如果可用，**Customer Journey Analytics**&#x200B;将与Adobe Analytics和GA4一起显示在&#x200B;**Brands Management > Analytics**&#x200B;下的Analytics-provider选取器中。
+为您的组织启用 CJA 集成后，即可使用此集成。启用后，**Customer Journey Analytics** 会与 Adobe Analytics 和 GA4 一同显示在&#x200B;**品牌管理 > Analytics** 下的分析提供商选择器中。
 
-CJA访问权限与Adobe Brand Visibility访问权限分开。 登录的Adobe用户必须具有有效的CJA权限，并有权访问与所选Adobe Brand Visibility站点位于同一IMS组织内的所需数据视图。
+CJA 访问权限与 Adobe Brand Visibility 访问权限相互独立。已登录的 Adobe 用户必须拥有有效的 CJA 使用权限，并且有权访问所需的数据视图；该数据视图必须与所选 Adobe Brand Visibility 网站位于同一 IMS 组织中。
 
 ## 开始之前 {#before-you-begin}
 
 要完成连接，您需要：
 
-* 具有活动Customer Journey Analytics访问权限的Adobe ID。
-* 访问要连接的CJA数据视图。
-* 在与选定Adobe Brand Visibility站点相同的IMS组织中访问。
-* 在Adobe Brand Visibility中管理配置的权限（否则，配置可见，但其操作被禁用）。
+* 拥有有效 Customer Journey Analytics 访问权限的 Adobe ID。
+* 您要连接的 CJA 数据视图的访问权限。
+* 所选 Adobe Brand Visibility 网站所属同一 IMS 组织中的访问权限。
+* 在 Adobe Brand Visibility 中管理配置的权限（否则您可以看到相关配置，但无法执行其中的操作）。
 
-您&#x200B;**不**&#x200B;需要创建Adobe Developer Console项目、配置服务器到服务器凭据、提供技术帐户或输入客户端ID或客户端密钥。 Adobe Brand Visibility使用您现有的Adobe登录来发现您已访问的CJA数据视图 — 无需单独的OAuth窗口或同意来回。
+您&#x200B;**无需**&#x200B;创建 Adobe Developer Console 项目、配置服务器到服务器凭据、提供技术帐户，也无需输入客户端 ID 或客户端密钥。Adobe Brand Visibility 会使用您现有的 Adobe 登录信息来查找您已有权访问的 CJA 数据视图，无需打开单独的 OAuth 窗口，也无需额外完成授权确认流程。
 
-## 将Customer Journey Analytics连接到引荐流量功能板 {#connect}
+## 将 Customer Journey Analytics 连接到“引荐流量”仪表板 {#connect}
 
 连接流程从[引荐流量](/help/dashboards/referral-traffic.md)仪表板开始，具体如下：
 
-1. 在Adobe Brand Visibility中打开&#x200B;**引荐流量**。 默认视图为&#x200B;**流量洞察**。
+1. 在 Adobe Brand Visibility 中打开&#x200B;**引荐流量**。默认视图为&#x200B;**流量洞察**。
 
-1. 选择&#x200B;**业务影响**&#x200B;选项卡。 如果尚未连接分析提供商，将显示横幅：**连接以查看业务影响**，并提供&#x200B;**连接到 Analytics** 选项。
+1. 选择&#x200B;**业务影响**&#x200B;选项卡。如果尚未连接分析提供商，将显示横幅：**连接以查看业务影响**，并提供&#x200B;**连接到 Analytics** 选项。
 
-   ![引荐流量，包含“连接”的“业务影响”选项卡以查看业务影响横幅](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
+   ![引荐流量的“业务影响”选项卡，其中显示“连接以查看业务影响”横幅](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
 
-1. 选择&#x200B;**连接到Analytics**，这将自动将您路由到&#x200B;**品牌管理> Analytics**。 在Analytics提供程序选取器中，选择&#x200B;**连接Customer Journey Analytics**。
+1. 选择&#x200B;**连接到 Analytics**，系统会自动将您转到&#x200B;**品牌管理 > Analytics**。在“Analytics 提供商”选择器中，选择&#x200B;**连接 Customer Journey Analytics**。
 
-   使用Adobe Analytics、Google Analytics 4和Customer Journey Analytics的Brands Management中的![Analytics提供程序选取器](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
+   ![品牌管理中的 Analytics 提供商选择器，其中包含 Adobe Analytics、Google Analytics 4 和 Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
-1. 如果出现提示，请选择&#x200B;**登录**，并使用在站点的IMS组织中具有CJA访问权限的Adobe ID进行身份验证，然后选择&#x200B;**连接**。 Adobe Brand Visibility会发现可通过您现有的CJA访问权限访问的Adobe数据视图，并在该信息可用时按CJA连接对这些视图进行分组。
+1. 如果系统提示，请选择&#x200B;**登录**，并使用在该网站所属 IMS 组织中拥有 CJA 访问权限的 Adobe ID 进行身份验证，然后选择&#x200B;**连接**。Adobe Brand Visibility 会根据您现有的 Adobe 访问权限查找可用的 CJA 数据视图，并在相关信息可用时按 CJA 连接对这些数据视图进行分组。
 
-   使用“连接”按钮![Customer Journey Analytics连接步骤](/help/dashboards/assets/brands-management-cja-connect.png)
+   ![Customer Journey Analytics 连接步骤，其中包含“连接”按钮](/help/dashboards/assets/brands-management-cja-connect.png)
 
-1. 查看建议的&#x200B;**数据视图**。 Adobe Brand Visibility会尽可能预选推荐的数据视图；您可以另选一个数据视图。
+1. 查看建议的&#x200B;**数据视图**。Adobe Brand Visibility 会尽可能预先选择推荐的数据视图；您也可以选择其他数据视图。
 
-   ![按CJA连接分组的数据视图选取器](/help/dashboards/assets/brands-management-cja-select-data-view.png)
+   ![按 CJA 连接分组的数据视图选择器](/help/dashboards/assets/brands-management-cja-select-data-view.png)
 
-1. 查看建议的&#x200B;**字段映射**。 CJA组件ID因数据视图而异，因此Adobe Brand Visibility将选定数据视图的维度和量度映射到Business Impact使用的字段。 确认每个所需的映射：
+1. 查看建议的&#x200B;**字段映射**。由于 CJA 组件 ID 会因数据视图而异，因此 Adobe Brand Visibility 会将所选数据视图中的维度和量度映射到“业务影响”所使用的字段。确认所有必需的映射：
 
-   * 必需的维度：**页面URL**、**反向链接域**、**国家/地区**&#x200B;和&#x200B;**设备类型**。
-   * 必需的量度：**页面查看次数**、**访问次数**&#x200B;和&#x200B;**访客数**。
-   * （可选）包括数据视图中可用的其他字段，如“收入”、“订购”、“件数”、“购物车”、“结账”、“逗留时间”、“登入次数”、“退出次数”和“跳出次数”。
+   * 必需维度：**页面 URL**、**反向链接域**、**国家/地区**&#x200B;和&#x200B;**设备类型**。
+   * 必需量度：**页面查看次数**、**访问次数**&#x200B;和&#x200B;**访客数**。
+   * 您还可以选择包含数据视图中可用的其他字段，例如收入、订单数、件数、购物车数、结账次数、逗留时间、进入次数、退出次数和跳出次数。
 
-   ![业务影响字段和CJA组件之间的必填字段映射](/help/dashboards/assets/brands-management-cja-review-required-mapping.png)
+   ![“业务影响”字段与 CJA 组件之间的必填字段映射](/help/dashboards/assets/brands-management-cja-review-required-mapping.png)
 
-1. 选择&#x200B;**保存并启用**。 保存后，配置显示&#x200B;**已连接**&#x200B;状态。 选择&#x200B;**转到引荐流量信息板**&#x200B;以返回&#x200B;**引荐流量>业务影响**。
+1. 选择&#x200B;**保存并启用**。保存后，配置会显示&#x200B;**已连接**&#x200B;状态。选择&#x200B;**转到引荐流量仪表板**，返回&#x200B;**引荐流量 > 业务影响**。
 
-   ![Adobe Brand Visibility配置显示Customer Journey Analytics的“已连接”状态](/help/dashboards/assets/brands-management-cja-connected.png)
+   ![Adobe Brand Visibility 配置，其中显示 Customer Journey Analytics 的“已连接”状态](/help/dashboards/assets/brands-management-cja-connected.png)
 
 >[!NOTE]
 >
->建议的数据视图和字段映射是建议性的。 在保存之前查看它们，尤其是当数据视图使用自定义XDM组件名称时。
+>建议的数据视图和字段映射仅供参考。保存前请仔细检查这些建议，尤其是在数据视图使用自定义 XDM 组件名称时。
 
 ### 连接完成后 {#after-connect}
 
-* 首次启用时，Adobe Brand Visibility会回填&#x200B;**过去四个完整的日历周**&#x200B;和&#x200B;**当前日历周到前一天**。
+* 首次启用时，Adobe Brand Visibility 会回填&#x200B;**过去四个完整日历周**&#x200B;以及&#x200B;**当前日历周截至前一天**&#x200B;的数据。
 * 回填完成后，数据将按&#x200B;**每日**&#x200B;更新，每次拉取&#x200B;**前一整天**&#x200B;的数据。
-* 更新现有CJA配置时（例如，更改数据视图），Adobe Brand Visibility会刷新当前日历周，同时保留以前加载的历史周。
+* 更新现有 CJA 配置时（例如更改数据视图），Adobe Brand Visibility 会刷新当前日历周的数据，同时保留之前已加载的历史周数据。
 
 >[!NOTE]
 >
->初始回填可能需要几个小时。 数据到达后，业务影响仪表板将开始逐步填充；回填运行时，无需执行任何操作。
+>初始数据回填可能需要几个小时。随着数据陆续传入，“业务影响”仪表板会逐步显示数据；回填期间无需执行任何操作。
 
 ## 工作原理 {#how-it-works}
 
 ### 连接模型
 
-该连接使用您现有的Adobe IMS登录在所选站点的IMS组织中确认有效的CJA访问权限，并发现您有资格使用的数据视图。 Adobe管理的凭据在Adobe Brand Visibility后端执行计划的CJA API读取；您从不创建或提交凭据，并且Adobe访问令牌未保留在摄取计划中。 该连接不授予新的CJA访问权限，它只会公开您已有的数据视图。
+该连接会使用您现有的 Adobe IMS 登录信息，确认您在所选网站所属的 IMS 组织中拥有有效的 CJA 访问权限，并查找您有权使用的数据视图。由 Adobe 管理的凭据会在 Adobe Brand Visibility 后端执行计划的 CJA API 数据读取；您无需创建或提交凭据，并且您的 Adobe 访问令牌不会持久保存在数据摄取计划中。该连接不会授予新的 CJA 访问权限，只会显示您已有权访问的数据视图。
 
 ### 数据视图和字段映射
 
-CJA数据视图可以在不同的XDM组件ID下公开相同的业务概念，因此Adobe Brand Visibility建议在设置期间从选定数据视图的组件映射到稳定的业务影响架构。 在启用集成之前，必须确认所需的映射。
+CJA 数据视图可能会使用不同的 XDM 组件 ID 来表示同一业务概念，因此在设置过程中，Adobe Brand Visibility 会建议将所选数据视图中的组件映射到稳定的“业务影响”架构。必须确认所有必需的映射，才能启用该集成。
 
-| 业务影响字段 | 在安装期间选择的CJA组件 |
+| 业务影响字段 | 设置过程中选择的 CJA 组件 |
 | --- | --- |
-| 页面 URL | 包含页面URL或页面标识符的Dimension |
-| 反向链接域 | 包含反向链接主机或域的Dimension |
-| 国家/地区 | 包含访客国家/地区的Dimension |
-| 设备类型 | 包含设备类别或类型的Dimension |
+| 页面 URL | 包含页面 URL 或页面标识符的维度 |
+| 反向链接域 | 包含反向链接主机或域的维度 |
+| 国家/地区 | 包含访客所在国家/地区的维度 |
+| 设备类型 | 包含设备类别或类型的维度 |
 | 页面浏览量 | 表示页面查看次数的量度 |
-| 访问次数 | 表示访问或会话的量度 |
-| 访客 | 表示访客的量度 |
+| 访问次数 | 表示访问次数或会话数的指标 |
+| 访客 | 表示访客数的量度 |
 
-仅在选定数据视图中启用和可用时，才会包含可选映射（收入、订单、件数、购物车、结账、逗留时间、登入次数、退出次数、跳出次数和类似字段）。
+可选映射（收入、订单数、件数、购物车数、结账次数、逗留时间、进入次数、退出次数、跳出次数及类似字段）仅在已启用且所选数据视图中提供相应字段时才会包含。
 
 ### LLM 流量的识别方式
 
-Adobe Brand Visibility使用映射的&#x200B;**反向链接域**&#x200B;维度识别来自受支持AI平台的流量。 与Adobe Analytics集成不同，此流程不依赖于Adobe Analytics的反向链接类型分类。 支持的反向链接域列表由Adobe维护，并且可能会随着时间的推移而扩展。
+Adobe Brand Visibility 使用映射的&#x200B;**反向链接域**&#x200B;维度来识别来自受支持 AI 平台的流量。与 Adobe Analytics 集成不同，此流程不依赖 Adobe Analytics 的“反向链接类型”分类。受支持的引荐域列表由 Adobe 维护，并可能会随着时间的推移不断扩展。
 
 ### 摄取的数据 {#data-ingested}
 
-每个计划拉取都会检索已配置字段映射的汇总CJA报表数据。
+每次计划的数据提取都会根据已配置的字段映射获取汇总的 CJA 报告数据。
 
-**必需的维度**
+**必需维度**
 
-* 选定的页面URL维度
+* 所选页面 URL 维度
 * 反向链接域
 * 国家/地区
 * 设备类型
 
-**必需的量度**
+**必需量度**
 
 * 页面浏览量
 * 访问次数
 * 访客
 
-**可选量度（映射并启用时）**
+**已映射并启用的可选量度**
 
 * 进入次数
 * 退出次数
@@ -145,55 +145,55 @@ Adobe Brand Visibility使用映射的&#x200B;**反向链接域**&#x200B;维度�
 * 收入
 * 销售数量
 
-字段可用性取决于所选的CJA数据视图。 从不从CJA请求未映射的可选字段。
+字段是否可用取决于所选的 CJA 数据视图。对于未映射的可选字段，Adobe Brand Visibility 不会向 CJA 请求相应数据。
 
-### Adobe Brand Visibility如何使用此数据
+### Adobe Brand Visibility 如何使用这些数据
 
-此数据集支持以下各项的业务影响见解：
+此数据集为以下“业务影响”洞察提供数据支持：
 
-* 页面级别的LLM引用性能。
-* 跨AI源的反向链接性能。
-* 国家和设备趋势。
-* 参与和商务结果（当这些字段映射时）。
+* 页面级 LLM 反向链接表现。
+* 不同 AI 来源的反向链接表现。
+* 国家/地区和设备趋势。
+* 在已映射相应字段的情况下，提供用户参与和商务成果。
 * 每日和每周流量趋势。
 
 ## 常见问题解答 {#faq}
 
-问：我需要技术帐户、客户端ID还是客户端密钥？
+问：我是否需要技术帐户、客户端 ID 或客户端密钥？
 
-不。 使用现有的Adobe登录。 Adobe Brand Visibility管理用于计划CJA API读取的凭据。
+不需要。使用您现有的 Adobe 登录信息即可。Adobe Brand Visibility 会管理用于计划执行 CJA API 数据读取的凭据。
 
-问：连接是否打开单独的OAuth窗口？
+问：连接时是否会打开单独的 OAuth 窗口？
 
-不。 CJA载入使用已在Adobe Brand Visibility中处于活动状态的Adobe会话。
+不会。CJA 加入会使用 Adobe Brand Visibility 中当前已激活的 Adobe 会话。
 
-问：为何提供程序选取器中缺少Customer Journey Analytics？
+问：为什么提供商选择器中没有 Customer Journey Analytics？
 
-必须为您的组织启用集成。 如果它应该可用但未显示，请联系您的Adobe代表或支持团队。
+必须先为您的组织启用此集成。如果该集成本应可用但未显示，请联系您的 Adobe 代表或支持团队。
 
-问：为什么我的数据视图丢失？
+问：为什么找不到我的数据视图？
 
-确认登录的Adobe ID具有活动的CJA访问权限，数据视图与选定的Adobe Brand Visibility站点属于同一个IMS组织，并且您可以直接在CJA中访问该数据视图。 访问更改后，根据需要注销并重新登录，然后重新选择&#x200B;**连接**。
+请确认已登录的 Adobe ID 拥有有效的 CJA 访问权限，该数据视图与所选 Adobe Brand Visibility 网站属于同一 IMS 组织，并且您可以直接在 CJA 中访问该数据视图。访问权限发生更改后，如有需要，请退出并重新登录，然后再次选择&#x200B;**连接**。
 
-问：为何禁用“保存并启用”？
+问：为什么“保存并启用”处于禁用状态？
 
-每个所需的维度和量度都必须具有映射，并且您需要权限才能在Adobe Brand Visibility中管理配置。
+必须为每个必需的维度和量度配置映射，并且您需要拥有在 Adobe Brand Visibility 中管理配置的权限。
 
 问：我可以更改建议的字段映射吗？
 
-是。 为方便起见，已预填建议 — 在保存之前，请为任何字段选择其他兼容的CJA组件。 不能忽略必填字段；可以启用或禁用可选字段。
+可以。为方便起见，系统会预先填充建议的映射；保存前，您可以为任何字段选择其他兼容的 CJA 组件。必填字段不能省略；可选字段可以启用或禁用。
 
 问：会收集或存储哪些数据？
 
-请参阅上面的[摄取的数据](#data-ingested)。 Adobe Brand Visibility检索在设置期间选择的维度和量度的汇总CJA报表结果，它不会通过此集成请求原始事件级行。
+请参阅上文的[摄取的数据](#data-ingested)。Adobe Brand Visibility 会获取设置过程中所选维度和量度对应的 CJA 汇总报告结果，而不会通过此集成请求原始事件级数据行。
 
-问：是否摄取用户标识符？
+问：是否会摄取用户标识符？
 
-不。 Adobe Brand Visibility不会通过此集成请求ECID、IP地址、Cookie ID或设备ID。
+不会。Adobe Brand Visibility 不会通过此集成请求 ECID、IP 地址、Cookie ID 或设备 ID。
 
-问：是否已摄取完整URL、查询字符串或页面内容？
+问：是否会摄取完整 URL、查询字符串或页面内容？
 
-为所选页面URL维度返回的值取决于您的CJA数据视图的配置方式 — 它可能包含完整URL、路径、页面名称或其他页面标识符。 绝不会引入页面内容本身。
+所选“页面 URL”维度返回的值取决于 CJA 数据视图的配置方式，其中可能包含完整 URL、路径、页面名称或其他页面标识符。页面内容本身不会被摄取。
 
 问：数据多久更新一次？
 
@@ -201,8 +201,8 @@ Adobe Brand Visibility使用映射的&#x200B;**反向链接域**&#x200B;维度�
 
 问：是否会回填历史数据？
 
-是。 首次设置会回填过去四个完整的日历周以及前一天中的当前日历周。 另请参阅[完成连接后](#after-connect)。
+是。首次设置时，会回填过去四个完整日历周以及当前日历周截至前一天的数据。另请参阅[完成连接后](#after-connect)。
 
-问：我可以在以后更改数据视图吗？
+问：以后可以更改数据视图吗？
 
-是。 从连接的摘要中选择&#x200B;**重新配置**，选择其他数据视图，查看其字段映射，然后再次保存。
+可以。在已连接摘要中选择&#x200B;**重新配置**，选择其他数据视图，检查其字段映射，然后再次保存。

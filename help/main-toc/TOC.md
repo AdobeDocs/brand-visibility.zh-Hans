@@ -1,12 +1,12 @@
 ---
 user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
-user-guide-description: 通过Adobe Brand Visibility提升您的品牌知名度。 追踪品牌提及、挖掘洞察，并掌控 AI 驱动的搜索结果。 立即行动，开启您的优化之旅！
+user-guide-description: 借助 Adobe Brand Visibility 提升您的品牌影响力。 追踪品牌提及、挖掘洞察，并掌控 AI 驱动的搜索结果。 立即行动，开启您的优化之旅！
 color: red
 source-git-commit: 2c6f450b5287d5d99d0da4bf2f063f6dac551c35
 workflow-type: tm+mt
 source-wordcount: '221'
-ht-degree: 78%
+ht-degree: 100%
 
 ---
 
@@ -14,9 +14,9 @@ ht-degree: 78%
 # Adobe Brand Visibility {#using}
 
 + [Adobe Brand Visibility](/help/home.md)
-+ Adobe Brand Visibility Essentials{#essentials}
-  + [Adobe Brand Visibility的新增功能](/help/overview/whats-new.md)
-  + [Adobe Brand Visibility概述](/help/overview/overview.md)
++ Adobe Brand Visibility 基础知识{#essentials}
+  + [Adobe Brand Visibility 新增功能](/help/overview/whats-new.md)
+  + [Adobe Brand Visibility 概述](/help/overview/overview.md)
   + [快速入门](/help/overview/quick-start.md)
   + [最佳做法](/help/tutorials/best-practices.md)
   + [类别、主题、提示词及其他跟踪对象的最佳做法](/help/overview/best-practices-topics-prompts.md)
@@ -26,8 +26,8 @@ ht-degree: 78%
   + [提示词管理](/help/dashboards/prompt-management.md)
   + 品牌可见度{#brand-visibility}
     + [品牌可见度概述](/help/dashboards/brand-visibility-overview.md)
-    + [品牌存在感（由Semrush提供支持）](/help/dashboards/brand-presence-semrush.md)
-    + [品牌存在感（试用）](/help/dashboards/brand-presence-trial.md)
+    + [品牌存在感（由 Semrush 提供支持）](/help/dashboards/brand-presence-semrush.md)
+    + [品牌存在感（试用版）](/help/dashboards/brand-presence-trial.md)
   + [代理式流量](/help/dashboards/agentic-traffic.md)
   + [引荐流量](/help/dashboards/referral-traffic.md)
   + [URL 检查器](/help/dashboards/url-inspector.md)
@@ -71,13 +71,13 @@ ht-degree: 78%
     + [CloudFront (BYOCDN)](/help/dashboards/optimize-at-edge/cloudfront-byocdn.md)
     + [Azure Front Door (BYOCDN)](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
     + [Apache HTTP 服务器](/help/dashboards/optimize-at-edge/apache-http-server.md)
-  + [碰撞测量引擎](/help/dashboards/opportunities/impact-measurement-engine.md)
+  + [影响衡量引擎](/help/dashboards/opportunities/impact-measurement-engine.md)
   + [访问控制](/help/dashboards/access-control.md)
   + [Adobe Analytics 集成](/help/dashboards/adobe-analytics-integration.md)
   + [Google Analytics 集成](/help/dashboards/google-analytics-integration.md)
-  + [Customer Journey Analytics集成](/help/dashboards/customer-journey-analytics-integration.md)
-  + [Semrush建议](/help/dashboards/semrush-suggestions.md)
+  + [Customer Journey Analytics 集成](/help/dashboards/customer-journey-analytics-integration.md)
+  + [Semrush 建议](/help/dashboards/semrush-suggestions.md)
   + [引用尝试](/help/dashboards/citation-attempt.md)
   + [合成用户画像](/help/dashboards/synthetic-personas.md)
-+ {hide-from-toc}[隐藏的使用v1](hidden-use-v1.md)
-+ {hide-from-toc}[隐藏的使用v2](hidden-use-v2.md)
++ {hide-from-toc}[隐藏用途 v1](hidden-use-v1.md)
++ {hide-from-toc}[隐藏用途 v2](hidden-use-v2.md)

@@ -1,6 +1,6 @@
 ---
 title: 日志转发 - CloudFront
-description: 了解如何将CDN日志从CloudFront转发到Adobe的S3存储段，以便在Adobe Brand Visibility中收集代理流量数据。
+description: 了解如何将内容传递网络日志从 CloudFront 转发到 Adobe 的 S3 存储桶，以便在 Adobe Brand Visibility 中收集代理式流量数据。
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:47:22.372Z'
 TQID: 'https://experienceleague.adobe.com/0aPeInYmcNRZLHUdABG2cEpT-dXb6GhEMoNUqMLMusY'
@@ -20,24 +20,24 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 473
-ht-degree: 67%
+ht-degree: 100%
 
 ---
 
 
 # 日志转发：CloudFront {#log-forwarding-cloudfront}
 
-本页介绍如何将 CloudFront 的内容传递网络日志转发到 Adobe 的 S3 存储桶，以便收集代理式流量数据。 您将使用Adobe Brand Visibility CDN配置页面载入Adobe Brand Visibility。 完成加入流程后，请按照本页提供的步骤，在 CloudFront 仪表板控制台中配置日志转发。
+本页介绍如何将 CloudFront 的内容传递网络日志转发到 Adobe 的 S3 存储桶，以便收集代理式流量数据。您将使用 Adobe Brand Visibility 的内容传递网络配置页面完成 Adobe Brand Visibility 的加入。完成加入流程后，请按照本页提供的步骤，在 CloudFront 仪表板控制台中配置日志转发。
 
-## 步骤1：在Adobe Brand Visibility中载入 {#step-1}
+## 步骤 1：加入 Adobe Brand Visibility {#step-1}
 
-在Adobe Brand Visibility页面[https://abv.adobe.com/](https://abv.adobe.com/)上：
+在 Adobe Brand Visibility 页面 [https://abv.adobe.com/](https://abv.adobe.com/) 中：
 
 1. 转到&#x200B;**品牌管理**。
 
-1. 单击&#x200B;**CDN**&#x200B;标签。
+1. 单击&#x200B;**内容传递网络**&#x200B;标签。
 
    ![品牌管理——内容传递网络日志转发](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -71,17 +71,17 @@ ht-degree: 67%
 
 1. 选择&#x200B;**添加**，然后选择接收日志的服务，此处选择 **Amazon S3**。
 
-1. 在&#x200B;**目标**&#x200B;中，选择或创建资源。 输入&#x200B;**存储段名称**，您可以从Adobe Brand Visibility CDN配置页面复制该值。
+1. 在&#x200B;**目标**&#x200B;中，选择或创建资源。输入&#x200B;**存储桶名称**，您可以从 Adobe Brand Visibility 内容传递网络配置页面复制该值。
 
    ![CloudFront 存储桶名称](/help/overview/assets/log-forwarding/cloudfront/cloudfront-bucket-name.png)
 
 1. 配置&#x200B;**其他设置**：
 
-   - **字段选择** — 选择日志文件字段。 请参阅Adobe Brand Visibility CDN配置页面上的必填字段。
+   - **字段选择** — 选择日志文件字段。请查看 Adobe Brand Visibility 内容传递网络配置页面上的必填字段。
 
      ![CloudFront 字段选择](/help/overview/assets/log-forwarding/cloudfront/cloudfront-field-selection.png)
 
-   - **分区** — 从Adobe Brand Visibility配置页面复制&#x200B;**路径后缀**。
+   - **分区** — 从 Adobe Brand Visibility 配置页面复制&#x200B;**路径后缀**。
 
      ![CloudFront 分区](/help/overview/assets/log-forwarding/cloudfront/cloudfront-partitioning.png)
 
@@ -95,13 +95,13 @@ ht-degree: 67%
 
 ## 启用跨帐户传递的标准日志记录 {#cross-account}
 
-**源帐户**（具有CloudFront分发）将访问日志发送到&#x200B;**目标帐户**（ Adobe Brand Visibility CDN配置页面中显示的S3存储段）。 两个帐户都必须具备相应权限。
+**源帐户**（包含 CloudFront 分配）会将访问日志发送到&#x200B;**目标帐户**（即 Adobe Brand Visibility 内容传递网络配置页面中显示的 S3 存储桶）。两个帐户都必须具备相应权限。
 
-例如：源帐户 `111111111111` 将日志发送到目标帐户 `222222222222` 中的 S3 存储桶。 您可以使用 [AWS 命令行界面](https://aws.amazon.com/cli/)。
+例如：源帐户 `111111111111` 将日志发送到目标帐户 `222222222222` 中的 S3 存储桶。您可以使用 [AWS 命令行界面](https://aws.amazon.com/cli/)。
 
 >[!NOTE]
 >
->在以下命令中，将投放目标ARN值(`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`)替换为Adobe Brand Visibility配置页面中的&#x200B;**投放目标ARN**&#x200B;的值。
+>在以下命令中，请将传递目标 ARN 值（`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`）替换为 Adobe Brand Visibility 配置页面中的&#x200B;**传递目标 ARN** 值。
 
 ![传递目标 ARN](/help/overview/assets/log-forwarding/cloudfront/cloudfront-delivery-destination-arn.png)
 
@@ -126,5 +126,5 @@ ht-degree: 67%
 
 1. **验证：**
 
-   - 在&#x200B;**源**&#x200B;帐户中：CloudFront 控制台 > 您的分配 > **记录**&#x200B;选项卡。 在&#x200B;**类型**&#x200B;下，您应看到 S3 跨帐户日志传递。
-   - 在&#x200B;**目标**&#x200B;帐户中：S3 控制台 > 存储桶。 您应能看到前缀（例如 `MyLogPrefix`）以及该文件夹中的日志。
+   - 在&#x200B;**源**&#x200B;帐户中：CloudFront 控制台 > 您的分配 > **记录**&#x200B;选项卡。在&#x200B;**类型**&#x200B;下，您应看到 S3 跨帐户日志传递。
+   - 在&#x200B;**目标**&#x200B;帐户中：S3 控制台 > 存储桶。您应能看到前缀（例如 `MyLogPrefix`）以及该文件夹中的日志。

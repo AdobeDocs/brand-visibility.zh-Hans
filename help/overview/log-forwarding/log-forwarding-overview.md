@@ -1,6 +1,6 @@
 ---
 title: BYOCDN 日志转发概述
-description: 了解如何在Adobe Brand Visibility中将CDN日志从您的提供商转发到Adobe的S3存储段，以进行代理流量数据收集。
+description: 了解如何将内容传递网络日志从您的提供商转发到 Adobe 的 S3 存储桶，以便在 Adobe Brand Visibility 中收集代理式流量数据。
 feature: Agentic Traffic
 autotag-review: '2026-07-15T18:07:52.453Z'
 TQID: 'https://experienceleague.adobe.com/iN1Tm-7j2FTQ1UodWvCZpOSy0FnQEyMkBMZIL9z3t38'
@@ -20,21 +20,21 @@ topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 218
-ht-degree: 64%
+ht-degree: 100%
 
 ---
 
 
 # BYOCDN 日志转发概述 {#cdn-log-forwarding}
 
-客户管理的CDN (BYOCDN)的日志转发是将CDN访问日志发送到Adobe的Amazon S3存储桶以便Adobe Brand Visibility可以收集和分析代理流量数据的过程。 如果未进行内容传递网络日志转发，[代理式流量](/help/dashboards/agentic-traffic.md)仪表板将无法显示相关量度。
+客户管理的内容传递网络 (BYOCDN) 日志转发是指将您的内容传递网络访问日志发送到 Adobe 的 Amazon S3 存储桶，以便 Adobe Brand Visibility 收集和分析代理式流量数据。如果未进行内容传递网络日志转发，[代理式流量](/help/dashboards/agentic-traffic.md)仪表板将无法显示相关量度。
 
 以下指南均遵循相同的两阶段流程：
 
-1. 在Adobe Brand Visibility中&#x200B;**载入** — 在[CDN配置](/help/dashboards/customer-configuration.md)页面上注册您的CDN以生成所需的S3凭据和路径详细信息。
-2. **配置您的内容传递网络** — 使用这些信息在内容传递网络提供商控制台中创建日志转发任务（或手动上传日志）。 对于 CloudFront，您只能使用控制台或通过 **AWS CLI** 完成传递设置；请参阅 [CloudFront (AWS CLI)](/help/overview/log-forwarding/cloudfront-cli.md)。
+1. **加入 Adobe Brand Visibility** — 在[内容传递网络配置](/help/dashboards/customer-configuration.md)页面注册您的内容传递网络，以生成所需的 S3 凭据和路径详细信息。
+2. **配置您的内容传递网络** — 使用这些信息在内容传递网络提供商控制台中创建日志转发任务（或手动上传日志）。对于 CloudFront，您只能使用控制台或通过 **AWS CLI** 完成传递设置；请参阅 [CloudFront (AWS CLI)](/help/overview/log-forwarding/cloudfront-cli.md)。
 
 ## 内容传递网络提供商 {#cdn-providers}
 

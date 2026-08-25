@@ -1,6 +1,6 @@
 ---
 title: 日志转发 - 其他（手动上传）
-description: 了解在使用不受支持的CDN提供商时，如何在Adobe Brand Visibility中手动将CDN日志上传到Adobe的S3存储段，以收集代理流量数据。
+description: 了解在使用不受支持的内容传递网络提供商时，如何手动将内容传递网络日志上传到 Adobe 的 S3 存储桶，以便在 Adobe Brand Visibility 中收集代理式流量数据。
 feature: Agentic Traffic
 autotag-review: '2026-07-15T18:08:55.588Z'
 TQID: 'https://experienceleague.adobe.com/tuB95AJnFbB4O0o2BYHiRP-W0RTxzMeMLNg-5OjF-8s'
@@ -21,16 +21,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 674
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
 
 # 日志转发：其他（手动上传） {#log-forwarding-other}
 
-**其他BYOCDN**&#x200B;配置方法是一个通用选项，适用于希望在以下情况下向Adobe Brand Visibility提供CDN日志的客户：
+**其他 BYOCDN** 配置方法是一种通用选项，适用于在以下情况下希望向 Adobe Brand Visibility 提供内容传递网络日志的客户：
 
 - 优先采用&#x200B;**手动上传** — 例如，运维团队定期导出日志并上传。
 - **使用临时自动化流程** — 如一次性脚本、计划导出或无服务器任务。
@@ -38,13 +38,13 @@ ht-degree: 89%
 
 该方法模拟“持续转发”模式：日志生成后上传至指定的 S3 位置，并最终由数据接入管道自动处理。
 
-## 步骤1：在Adobe Brand Visibility中载入 {#step-1}
+## 步骤 1：加入 Adobe Brand Visibility {#step-1}
 
-在[Adobe Brand Visibility](https://abv.adobe.com/)：
+在 [Adobe Brand Visibility](https://abv.adobe.com/) 中：
 
 1. 转到&#x200B;**品牌管理**。
 
-1. 单击&#x200B;**CDN**&#x200B;标签。
+1. 单击&#x200B;**内容传递网络**&#x200B;标签。
 
    ![品牌管理——内容传递网络日志转发](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -68,7 +68,7 @@ ht-degree: 89%
 
 ### 所需日志格式（JSON Lines） {#log-format}
 
-日志必须以换行分隔的 JSON 格式上传（**每行一个 JSON 对象**）。 每一行日志必须包含以下字段，且字段名称必须&#x200B;**与下方完全一致**。
+日志必须以换行分隔的 JSON 格式上传（**每行一个 JSON 对象**）。每一行日志必须包含以下字段，且字段名称必须&#x200B;**与下方完全一致**。
 
 #### 字段逐项说明 {#schema}
 
@@ -82,7 +82,7 @@ ht-degree: 89%
 | **request_referer** | 字符串 | HTTP 请求标头中的反向链接字段（可为空）。 | `"https://chatgpt.com"` |
 | **response_status** | 整数 | HTTP 响应状态代码。 | `200` |
 | **response_content_type** | 字符串 | HTTP 响应标头中的 Content-Type 字段。 | `"text/html; charset=utf-8"` |
-| **time_to_first_byte** | 整数 | 从建立与服务器连接到开始下载网页内容之间的时间，单位为&#x200B;**毫秒**。 如果未知或不可用，请设置为 0。 | `42` |
+| **time_to_first_byte** | 整数 | 从建立与服务器连接到开始下载网页内容之间的时间，单位为&#x200B;**毫秒**。如果未知或不可用，请设置为 0。 | `42` |
 
 #### 示例日志行 {#example}
 
@@ -100,7 +100,7 @@ ht-degree: 89%
 
 - 字段名称必须&#x200B;**完全**&#x200B;匹配（包括大小写和拼写）。
 - 数据类型必须正确，具体如下：
-  - **时间戳**&#x200B;必须为符合 **ISO 8601** 格式的字符串。 类 UNIX 时间戳可能无法正常解析。
+  - **时间戳**&#x200B;必须为符合 **ISO 8601** 格式的字符串。类 UNIX 时间戳可能无法正常解析。
   - **response_status** 必须为整数。
   - **time_to_first_byte** 必须为整数，单位为毫秒。
   - 字符串必须为有效的 JSON 字符串。

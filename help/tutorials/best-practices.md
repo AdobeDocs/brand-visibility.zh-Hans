@@ -1,6 +1,6 @@
 ---
-title: Adobe Brand Visibility最佳实践
-description: 了解用于优化 LLM 的最佳做法，以提升品牌在 AI 搜索中的可见度。 提供用于对标和优化内容的洞察。
+title: Adobe Brand Visibility 最佳做法
+description: 了解用于优化 LLM 的最佳做法，以提升品牌在 AI 搜索中的可见度。提供用于对标和优化内容的洞察。
 feature: Best Practices, Agentic Traffic, Brand Presence
 autotag-review: '2026-07-15T17:43:32.482Z'
 TQID: 'https://experienceleague.adobe.com/-6jlC0LzPlLvJwhl07pgeT3BDbzeP-K7LrfyhepJ5UA'
@@ -21,20 +21,20 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1725
-ht-degree: 87%
+ht-degree: 100%
 
 ---
 
 
-# Adobe Brand Visibility最佳实践
+# Adobe Brand Visibility 最佳做法
 
-LLM 优化，也称生成式引擎优化（GEO）、答案引擎优化（AEO）或 AI 优化（AIO），是指让您的品牌和内容在 AI 生成回答中具备可见性、可信度和可检索性的方式，涵盖 ChatGPT、Perplexity、Copilot、Gemini 及其他 LLM 驱动的助手。
+LLM 优化，也称生成式引擎优化（GEO）、答案引擎优化（AEO）或 AI 优化（AIO），是指让您的品牌和内容在 AI 生成回答中具备可见度、可信度和可检索性的方式，涵盖 ChatGPT、Perplexity、Copilot、Gemini 及其他 LLM 驱动的助手。
 
-如果传统 SEO 帮助您赢得搜索首页排名，那么 LLM 优化则帮助您赢得 AI 引用和答案引擎中的可见度。 通过Adobe Brand Visibility，您可以衡量并提升品牌在应答引擎中的可见性。
+如果传统 SEO 帮助您赢得搜索首页排名，那么 LLM 优化则帮助您赢得 AI 引用和答案引擎中的可见度。Adobe Brand Visibility 可帮助您衡量并提升品牌在答案引擎中的可见度。
 
-本文介绍了使用Adobe Brand Visibility在AI驱动的搜索环境中衡量和增强可见性和影响力的最佳实践。
+本文介绍使用 Adobe Brand Visibility 衡量并提升您在 AI 驱动的搜索环境中的可见度和影响力的最佳做法。
 
 * [LLM 与 SEO：关键差异](#key-differences)
 * [战略营销活动规划](#strategic-campaign-planning)
@@ -67,15 +67,15 @@ LLM 优化，也称生成式引擎优化（GEO）、答案引擎优化（AEO）�
 
 LLM 优化的其他注意事项：
 
-* 内容的新鲜度至关重要：LLM 会优先考虑最近更新的内容。 （搜索引擎在处理时效性查询时也会优先考虑这一点，但更依赖其他因素。）
+* 内容的新鲜度至关重要：LLM 会优先考虑最近更新的内容。（搜索引擎在处理时效性查询时也会优先考虑这一点，但更依赖其他因素。）
 * 通过第三方获得的提及和引用至关重要。
 
 ## 战略营销活动规划
 
 构建成功的 LLM 优化营销活动包括：
 
-* 识别与客户意图一致的高价值主题。 将提示意图与业务目标和客户需求对齐。
-* 识别对其他品牌（包括竞争对手）的提及，以发现差距和机会。 重点关注引用了其他品牌的提示，这表明存在品牌纳入的机会。
+* 识别与客户意图一致的高价值主题。将提示意图与业务目标和客户需求对齐。
+* 识别对其他品牌（包括竞争对手）的提及，以发现差距和机会。重点关注引用了其他品牌的提示，这表明存在品牌纳入的机会。
 * 通过主题聚类按意图对提示进行分组：利用主题和搜索字段对相似的用户目标进行聚类，以进行可见度对标。
 * 使用 EEAT（经验、专业性、权威性、可信度）和 YMYL（Your Money or Your Life）标准评估品牌可信度。
 
@@ -100,22 +100,22 @@ LLM 可见度主要体现在您的品牌在 AI 生成的回答中出现的频率
 
 ## 站内优化 - 强化自有内容
 
-站内优化可提升自有内容在 LLM 中的可见度。 这包括在您的网站和数字资产上采取的措施，以改善 LLM 对品牌的理解、访问和引用方式。
+站内优化可提升自有内容在 LLM 中的可见度。这包括在您的网站和数字资产上采取的措施，以改善 LLM 对品牌的理解、访问和引用方式。
 
 >[!TIP]
 >
->Adobe Brand Visibility在[Opportunities](/help/dashboards/opportunities-overview.md)仪表板中为您建议了现场和异地优化机会。 这些优化机会均针对您的网站。 其中许多建议都可以使用Adobe Brand Visibility直接部署到您的站点。
+>Adobe Brand Visibility 会在[机会](/help/dashboards/opportunities-overview.md)仪表板中为您提供站内和站外优化机会建议。这些优化机会均针对您的网站。其中许多建议可以使用 Adobe Brand Visibility 直接部署到您的网站。
 
 以下是一些优化最佳做法：
 
 1. 确保技术可访问性
 
    * 检查 robots.txt 和内容传递网络设置，确保 AI 代理可以抓取您的网站。
-   * 使用 URL 检查器识别遭到阻止或无法访问的页面。 请参阅 [URL 检查器](/help/dashboards/url-inspector.md)。
+   * 使用 URL 检查器识别遭到阻止或无法访问的页面。请参阅 [URL 检查器](/help/dashboards/url-inspector.md)。
 
 2. 更新并结构化内容
 
-   * 定期更新页面内容的 10 –– 15%。 LLM 优先考虑内容的新鲜度。
+   * 定期更新页面内容的 10 –– 15%。LLM 优先考虑内容的新鲜度。
    * 添加对权威来源的引用和参考资料。
    * 使用结构化标题（H1、H2、H3），以提升解析效果。
 
@@ -132,11 +132,11 @@ LLM 可见度主要体现在您的品牌在 AI 生成的回答中出现的频率
 
 ## 站外优化 - 扩展品牌影响范围
 
-站外优化通过影响 LLM 经常引用的第三方内容来源，提升品牌在 AI 生成的回答中的可见度。 这是在自有资产之外采取的措施，用于影响 LLM 如何发现并引用您的品牌。
+站外优化通过影响 LLM 经常引用的第三方内容来源，提升品牌在 AI 生成的回答中的可见度。这是在自有资产之外采取的措施，用于影响 LLM 如何发现并引用您的品牌。
 
 >[!TIP]
 >
->Adobe Brand Visibility在[Opportunities](/help/dashboards/opportunities-overview.md)仪表板中为您建议了现场和异地优化机会。 这些优化机会均针对您的网站。 其中许多建议都可以使用Adobe Brand Visibility直接部署到您的站点。
+>Adobe Brand Visibility 会在[机会](/help/dashboards/opportunities-overview.md)仪表板中为您提供站内和站外优化机会建议。这些优化机会均针对您的网站。其中许多建议可以使用 Adobe Brand Visibility 直接部署到您的网站。
 
 
 主要站外渠道：
@@ -150,7 +150,7 @@ LLM 可见度主要体现在您的品牌在 AI 生成的回答中出现的频率
 最佳做法：
 
 * 多元化您的站外布局。
-* 使用Adobe Brand Visibility监控引用情况。 查看[品牌可见度视图](/help/dashboards/brand-visibility-overview.md)。
+* 使用 Adobe Brand Visibility 监测引用情况。请参阅[品牌可见度视图](/help/dashboards/brand-visibility-overview.md)。
 * 更新过时内容，并寻求新的纳入机会。
 * 与公关和社交媒体团队协作。
 * 确保发布内容客观、中立且具有信息价值。
@@ -159,7 +159,7 @@ LLM 可见度主要体现在您的品牌在 AI 生成的回答中出现的频率
 
 ## 衡量 LLM 可见度并跟踪变化
 
-了解您的品牌在 AI 生成回答中的呈现方式，是开展 LLM 优化的关键。 Adobe Brand Visibility提供了一种结构化方式，用于衡量可见性、基准性能以及跟踪随时间推移的改进情况
+了解您的品牌在 AI 生成回答中的呈现方式，是开展 LLM 优化的关键。Adobe Brand Visibility 提供了一种结构化方法，可用于衡量可见度、对表现进行基准比较，并跟踪一段时间内的改进情况。
 
 请跟踪以下关键量度：
 
@@ -168,50 +168,50 @@ LLM 可见度主要体现在您的品牌在 AI 生成的回答中出现的频率
 * **情绪：**&#x200B;品牌提及是正面、中性还是负面。
 * **位置：**&#x200B;您的品牌在回答中的出现位置（例如开头、中间或结尾）。
 
-这些量度综合形成&#x200B;**可见度**&#x200B;分数，用于衡量品牌在 LLM 回答中的可见度强度。 查看[品牌可见度视图](/help/dashboards/brand-visibility-overview.md)。
+这些量度综合形成&#x200B;**可见度**&#x200B;分数，用于衡量品牌在 LLM 回答中的可见度强度。请参阅[品牌可见度视图](/help/dashboards/brand-visibility-overview.md)。
 
 ### 跟踪策略
 
 以下步骤可帮助您监测进展：
 
 1. 对当前可见度进行基准对标。
-   * 识别您的品牌被提及和引用的频率和位置，以及Adobe Brand Visibility中的情绪。 查看[品牌可见度视图](/help/dashboards/brand-visibility-overview.md)。
+   * 使用 Adobe Brand Visibility 了解您的品牌被提及和引用的频率及具体位置，以及相关的情绪分析。请参阅[品牌可见度视图](/help/dashboards/brand-visibility-overview.md)。
    * 分析品牌出现与未出现的提示。
    * 在[客户配置仪表板](/help/dashboards/customer-configuration.md)中的&#x200B;**其他品牌跟踪**&#x200B;中，将可见度与其他品牌（包括竞争对手）进行对比。
-   * 审查品牌在 Reddit、Quora 和 Wikipedia 等用户生成平台上的可见度。 按平台细分（如 ChatGPT、Google AI Mode 等）。
-   * 监测代理式流量，了解 LLM 访问了哪些页面。 代理式流量通常&#x200B;**不会**&#x200B;访问首页，而是访问网站层级中较低的页面。 参阅[代理式流量](/help/assets/overview/agentic-traffic-card0.png)仪表板。
+   * 审查品牌在 Reddit、Quora 和 Wikipedia 等用户生成平台上的可见度。按平台细分（如 ChatGPT、Google AI Mode 等）。
+   * 监测代理式流量，了解 LLM 访问了哪些页面。代理式流量通常&#x200B;**不会**&#x200B;访问首页，而是访问网站层级中较低的页面。参阅[代理式流量](/help/assets/overview/agentic-traffic-card0.png)仪表板。
 1. 持续监测随时间而变化。
    * 使用时间筛选条件跟踪每周和每月的变化趋势。
    * 关注可见度分数的突增或下降。
    * 分析情绪趋势，了解品牌感知变化。
 1. 将可见度与流量、互动和转化进行关联分析。
-   * 使用归因功能，将可见度提升与流量、互动和转化建立关联。 Adobe Brand Visibility中的归因功能可帮助您将可见性量度（提及次数、引用次数、情绪）方面的改进与网站流量、用户参与度和转化率等实际业务结果联系起来。 这有助于验证优化工作的投资回报率（ROI）。
+   * 使用归因功能，将可见度提升与流量、互动和转化建立关联。Adobe Brand Visibility 中的归因功能可帮助您将可见度量度（提及、引用、情绪分析）的改善与网站流量、用户参与度和转化等实际业务成果关联起来。这有助于验证优化工作的投资回报率（ROI）。
    * 跟踪代理式流量和引荐流量的变化，以验证优化的 ROI。
 1. 优化您的内容
-   * 使用Adobe Brand Visibility的[机会仪表板](/help/dashboards/opportunities-overview.md)识别您的网站并做出特别推荐的即时更改。 请参阅[机会](/help/dashboards/opportunities-overview.md)（然后衡量优化结果）。 定期审查“机会”板块，并根据提供的建议采取行动。
+   * 使用 Adobe Brand Visibility 的[机会仪表板](/help/dashboards/opportunities-overview.md)识别专门针对您网站的建议，并立即实施相应更改。请参阅[机会](/help/dashboards/opportunities-overview.md)（然后衡量优化结果）。定期审查“机会”板块，并根据提供的建议采取行动。
    * 优先处理可见度下降的页面。
    * 更新网站及其他内容，使其更符合您希望覆盖的提示。
    * 在页面中添加 FAQ，回答用户可能提出的常见问题。
-   * 确保内容易于 LLM 发现和读取。 修复遭到阻止的页面或网站代码问题等技术问题。
+   * 确保内容易于 LLM 发现和读取。修复遭到阻止的页面或网站代码问题等技术问题。
    * 确保在 Wikipedia 和 Reddit 等平台上的内容贡献保持客观、非商业化，并具备实际价值。
-   * 使用Adobe Brand Visibility跟踪您的可见性随时间的变化。
+   * 使用 Adobe Brand Visibility 跟踪您的品牌可见度随时间的变化。
    * 如果发现其他品牌（包括竞争对手）的提及频率更高，请及时调整策略以保持领先。
    * 持续更新内容，使其符合用户正在搜索和关注的问题。
 1. 根据洞察调整[站外](#offsite-optimization---expanding-your-brand-footprint)和[站内](#onsite-optimization---strengthening-your-owned-content)优化策略。
 
 >[!NOTE]
 >
->确保内容对 LLM 可见且可访问。 您可以使用 Chrome 插件查看 AI 代理可查看的内容。
+>确保内容对 LLM 可见且可访问。您可以使用 Chrome 插件查看 AI 代理可查看的内容。
 
 ## 理解代理式流量
 
-代理式流量是指来自 AI 代理（如 ChatGPT、Google AI Mode/Overviews、Copilot 或 Perplexity）的访问。 这些代理会抓取您的网站内容，用于生成回答。
+代理式流量是指来自 AI 代理（如 ChatGPT、Google AI Mode/Overviews、Copilot 或 Perplexity）的访问。这些代理会抓取您的网站内容，用于生成回答。
 
 代理式流量主要以两种形式呈现：零点击体验和无点击可见度。
 
 ### 零点击体验
 
-在传统搜索中，用户通常点击进入网站以获取内容。 但在使用 LLM 时，用户通常会直接在聊天界面或搜索引擎结果页面中获得完整答案，而无需访问您的网站。 这称为“零点击体验”。
+在传统搜索中，用户通常点击进入网站以获取内容。但在使用 LLM 时，用户通常会直接在聊天界面或搜索引擎结果页面中获得完整答案，而无需访问您的网站。这称为“零点击体验”。
 
 这对您的品牌意味着：
 
@@ -219,9 +219,9 @@ LLM 可见度主要体现在您的品牌在 AI 生成的回答中出现的频率
 2. 用户无需点击您的链接即可获取所需信息。
 3. 您网站的可见度和影响力将不再直接与流量挂钩。
 
-因此，即使分析数据显示访问量减少，您的品牌仍可能在 AI 生成的回答中保持高度可见性和影响力。
+因此，即使分析数据显示访问量减少，您的品牌仍可能在 AI 生成的回答中保持高度可见度和影响力。
 
-### 无点击的可见性
+### 无点击的可见度
 
 代理式流量是指 AI 机器人访问您的网站，以收集信息用于训练或回答提示。
 
@@ -245,7 +245,7 @@ LLM 可见度主要体现在您的品牌在 AI 生成的回答中出现的频率
 * 通过检查 robots.txt 和内容传递网络设置，确保内容具有可抓取性。
 * 使用 [URL 检查器](/help/dashboards/url-inspector.md)分析 URL 表现。
 * 在[代理式流量仪表板](/help/dashboards/agentic-traffic.md)中访问内容传递网络日志，以跟踪机器人行为。
-* 对流量进行分段分析，以了解业务成效。 请参阅[类别、主题和提示词的最佳做法](/help/overview/best-practices-topics-prompts.md)。
+* 对流量进行分段分析，以了解业务成效。请参阅[类别、主题和提示词的最佳做法](/help/overview/best-practices-topics-prompts.md)。
 
 以下是建议监控的量度：
 

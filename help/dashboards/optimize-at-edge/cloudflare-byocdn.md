@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - Cloudflare (BYOCDN)
-description: 了解如何在Adobe Brand Visibility中为Edge中的优化配置Cloudflare BYOCDN。
+description: 了解如何在 Adobe Brand Visibility 中为 Optimize at Edge 配置 Cloudflare BYOCDN。
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
@@ -20,10 +20,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 1706
-ht-degree: 82%
+ht-degree: 99%
 
 ---
 
@@ -38,7 +38,7 @@ ht-degree: 82%
 
 * 具有 Cloudflare 帐户，并且在您的域中启用了 Workers。
 * 可以在 Cloudflare 中访问您的域的 DNS 设置。
-* 从Edge UI检索到Adobe Brand Visibility优化API密钥。 有关步骤，请参阅[检索您的 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
+* 从 Adobe Brand Visibility 用户界面获取的 Edge Optimize API 密钥。 有关步骤，请参阅[检索您的 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
 * （可选）要测试暂存路由，请参阅[暂存 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)。
 
 ## 如何进行路由
@@ -70,27 +70,27 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 
 ## 设置选项
 
-可通过两种方式为Edge中的优化配置Cloudflare：
+可通过以下两种方式为 Optimize at Edge 配置 Cloudflare：
 
-* [**选项1：Adobe Brand Visibility中的引导式设置（推荐）**](#option-1-guided-setup-in-adobe-brand-visibility) — 使用Adobe Brand Visibility部署工作程序、添加路由并验证配置。
-* [**选项2：手动设置**](#option-2-manual-setup) — 提供有关自行创建和配置Worker的分步说明。 如果您已经拥有域的Cloudflare Worker并且需要将Edge优化代码合并到该域中，或者如果您希望完全控制部署，请使用此选项。
+* [**选项 1：在 Adobe Brand Visibility 中进行引导式设置（推荐）**](#option-1-guided-setup-in-adobe-brand-visibility) — 使用 Adobe Brand Visibility 部署 Worker、添加路由并验证配置。
+* [**选项 2：手动设置**](#option-2-manual-setup) — 提供分步说明，指导您自行创建和配置 Worker。 如果您已为该域设置 Cloudflare Worker，需要将 Edge Optimize 代码合并到其中，或者希望完全掌控部署过程，请使用此选项。
 
-对于手动设置，您必须手动将Worker链接到您的域。 请参阅[向您的域](#add-a-route-to-your-domain)添加路由。
+如果采用手动设置，您必须手动将 Worker 关联到您的域。 请参阅[向您的域添加路由](#add-a-route-to-your-domain)。
 
-## 选项1：Adobe Brand Visibility中的引导式设置
+## 选项 1：在 Adobe Brand Visibility 中进行引导式设置
 
-1. 为要配置的URL打开&#x200B;**CDN配置**。
-2. 在&#x200B;**将优化部署到AI代理**&#x200B;中，根据需要选择&#x200B;**启用**。
-3. 选择&#x200B;**在Cloudflare**&#x200B;中部署路由。
-4. 选择&#x200B;**连接到Cloudflare OAuth**。 使用可以管理Workers和Worker路由的Cloudflare用户登录，然后批准对正确帐户和区域的访问。 您无需在Adobe Brand Visibility中输入API令牌。
-5. 为站点选择Cloudflare区域。 确保目标主机名具有代理的DNS记录，并且不是由现有的自定义工作进程或重叠的工作进程路由处理。
-6. 按照引导式步骤部署专用的Worker 、添加路由并验证配置。
+1. 打开要配置的 URL 对应的&#x200B;**内容传递网络配置**。
+2. 在&#x200B;**向 AI 代理部署优化**&#x200B;中，根据需要选择&#x200B;**启用**。
+3. 选择&#x200B;**在 Cloudflare 中部署路由**。
+4. 选择&#x200B;**使用 Cloudflare OAuth 连接**。 使用有权管理 Worker 和 Worker 路由的 Cloudflare 用户帐户登录，然后批准对正确帐户和区域的访问权限。 您无需在 Adobe Brand Visibility 中输入 API 令牌。
+5. 选择该网站对应的 Cloudflare 区域。 确保目标主机名具有已代理的 DNS 记录，并且未由现有的自定义 Worker 或重叠的 Worker 路由处理。
+6. 按照引导式步骤部署专用 Worker、添加路由并验证配置。
 
-从Adobe Brand Visibility![&#128279;](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)在Cloudflare中部署路由
+![从 Adobe Brand Visibility 将路由部署到 Cloudflare](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
->引导式设置可作为符合条件的帐户的早期访问功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)。
+>符合条件的帐户可以使用抢先体验版的引导式设置功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 选项 2：手动设置
 
@@ -132,7 +132,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 
 ## 添加指向您的域名的路由 {#add-a-route-to-your-domain}
 
-如果您使用手动设置，请手动将Worker链接到您的域。 此步骤会针对您的流量激活工作程序。
+如果您使用手动设置，请手动将 Worker 关联到您的域。 此步骤会为您的流量启用 Worker。
 
 1. 前往 Worker 的&#x200B;**设置** > **触发器**。
 2. 在&#x200B;**路由**&#x200B;中点击&#x200B;**添加路由**。

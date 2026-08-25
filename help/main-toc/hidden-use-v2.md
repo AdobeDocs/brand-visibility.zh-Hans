@@ -1,20 +1,20 @@
 ---
-title: 隐藏的测试v2标记
-description: UGP-15919的隐藏测试
+title: 隐藏测试 v2 标记
+description: UGP-15919 的隐藏测试
 solution: Target
 usetq: true
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
 source-git-commit: dc9eadc156a3ae44ebba2680fbeb5bb8846524c6
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 21
-ht-degree: 0%
+ht-degree: 100%
 
 ---
 
-# 隐藏的测试v2标记
+# 隐藏测试 v2 标记
 
-在本文中，我们使用以下元数据：
+本文使用以下元数据：
 
 ```
 solution: Target
