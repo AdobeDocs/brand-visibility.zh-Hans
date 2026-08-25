@@ -1,27 +1,18 @@
 ---
 title: Optimize at Edge - Akamai (BYOCDN)
-description: 了解如何在Adobe Brand Visibility中为Edge中的优化配置Akamai BYOCDN。
+description: 了解如何在 Adobe Brand Visibility 中为 Optimize at Edge 配置 Akamai BYOCDN。
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
 source-wordcount: 1218
-ht-degree: 65%
+ht-degree: 96%
 
 ---
 
@@ -35,54 +26,54 @@ ht-degree: 65%
 在配置 Akamai 属性管理器规则之前，请确保您已具备以下条件：
 
 * 可以为您的域访问 Akamai 属性管理器。
-* 从Edge UI检索到Adobe Brand Visibility优化API密钥。 有关步骤，请参阅[检索您的 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
+* 从 Adobe Brand Visibility 用户界面获取的 Edge Optimize API 密钥。 有关步骤，请参阅[检索您的 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
 * （可选）要测试暂存路由，请参阅[暂存 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)。
 
 ## 设置选项
 
-可通过两种方式在Edge上为Akamai配置以进行优化：
+可通过以下两种方式为 Optimize at Edge 配置 Akamai：
 
-* [**选项1：Adobe Brand Visibility中的引导式设置（推荐）**](#option-1-guided-setup-in-adobe-brand-visibility) — 使用Adobe Brand Visibility部署路由配置。
-* [**选项2：手动设置**](#option-2-manual-setup) — 在Akamai属性管理器中配置路由。
+* [**选项 1：在 Adobe Brand Visibility 中进行引导式设置（推荐）**](#option-1-guided-setup-in-adobe-brand-visibility) — 使用 Adobe Brand Visibility 部署路由配置。
+* [**选项 2：手动设置**](#option-2-manual-setup) — 在 Akamai Property Manager 中配置路由。
 
-## 选项1：Adobe Brand Visibility中的引导式设置
+## 选项 1：在 Adobe Brand Visibility 中进行引导式设置
 
-引导式设置要求您自己的Akamai帐户中具有Akamai EdgeGrid API客户端，该客户端具有&#x200B;**属性管理器(PAPI) — 读 — 写**&#x200B;目标属性的组和合同访问权限，以及在Akamai暂存和生产环境中激活属性版本的权限。 Adobe Brand Visibility仅将这些凭据用于设置，不会存储它们。
+引导式设置要求您在自己的 Akamai 帐户中拥有一个 Akamai EdgeGrid API 客户端，该客户端需具备对目标属性所属组和合同的 **Property Manager (PAPI) — 读写**&#x200B;权限，以及在 Akamai 暂存环境和生产环境中激活属性版本的权限。 Adobe Brand Visibility 仅在设置过程中使用这些凭据，不会存储这些凭据。
 
-### 准备Akamai EdgeGrid API客户端
+### 准备 Akamai EdgeGrid API 客户端
 
-如果您还没有合适的API客户端，请在Akamai控制中心创建一个：
+如果您还没有合适的 API 客户端，请在 Akamai Control Center 中创建一个：
 
-1. 打开&#x200B;**管理>身份和访问**。
-2. 在&#x200B;**用户和API客户端**&#x200B;上，选择&#x200B;**创建API客户端**。
-3. 选择&#x200B;**我自己**，然后选择&#x200B;**高级**。 将客户端限制为&#x200B;**属性管理器(PAPI) — READ-WRITE**，仅保留目标组和合同，并确认在暂存和生产环境中激活的权限。
-4. 创建客户端，然后立即下载或复制凭据文件。 您需要客户端密钥、API主机、访问令牌和客户端令牌。 客户端密钥只显示一次。
+1. 打开&#x200B;**管理 > 身份和访问权限**。
+2. 在&#x200B;**用户和 API 客户端**&#x200B;中，选择&#x200B;**创建 API 客户端**。
+3. 选择&#x200B;**我自己**，然后选择&#x200B;**高级**。 将客户端权限限制为 **Property Manager (PAPI) — 读取-写入**，仅保留目标组和合同，并确认其拥有在暂存环境和生产环境中激活的权限。
+4. 创建客户端，然后立即下载或复制凭据文件。 您需要客户端密钥、API 主机、访问令牌和客户端令牌。 客户端密钥仅显示一次。
 
-![在Akamai Identity and Access Management中创建API客户端](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
+![在 Akamai Identity and Access Management 中创建 API 客户端](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
 
-![将API客户端限制为属性管理器(PAPI)读写](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
+![将 API 客户端的权限限制为 Property Manager (PAPI) 的“读取-写入”权限](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
 
 >[!NOTE]
 >
->将凭据文件存储在组织批准的密码管理器中。 Adobe Brand Visibility不存储这些凭据；这些凭据将保留在您的浏览器会话中，并在您关闭部署仪表板时清除。
+>将凭据文件存储在您组织批准的机密信息管理工具中。 Adobe Brand Visibility 不会存储这些凭据；这些凭据仅保留在您的浏览器会话中，并会在您关闭部署仪表板时被清除。
 
 ### 部署路由配置
 
-1. 为要配置的URL打开&#x200B;**CDN配置**。
-2. 在&#x200B;**将优化部署到AI代理**&#x200B;中，根据需要选择&#x200B;**启用**。
-3. 选择&#x200B;**在Akamai (Beta)中部署路由**。
-4. 粘贴EdgeGrid凭据文件，或分别输入客户端密钥、API主机、访问令牌和客户端令牌，然后连接。
-5. 选择Akamai资产，审查建议的更改，然后按照引导式步骤进行部署。 在激活新资产版本之前获得批准。
+1. 打开要配置的 URL 对应的&#x200B;**内容传递网络配置**。
+2. 在&#x200B;**向 AI 代理部署优化**&#x200B;中，根据需要选择&#x200B;**启用**。
+3. 选择&#x200B;**在 Akamai 中部署路由（Beta 版）**。
+4. 粘贴 EdgeGrid 凭据文件，或者分别输入客户端密钥、API 主机、访问令牌和客户端令牌，然后进行连接。
+5. 选择 Akamai 属性，查看建议的更改，然后按照引导式步骤进行部署。 激活新的属性版本之前，请先获得批准。
 
-从Adobe Brand Visibility在Akamai中![部署路由](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
+![从 Adobe Brand Visibility 将路由部署到 Akamai](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
->引导式设置可作为符合条件的帐户的早期访问功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
+>符合条件的帐户可以使用抢先体验版的引导式设置功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 选项 2：手动设置
 
-使用以下步骤可手动配置Akamai属性管理器规则。
+按照以下步骤手动配置 Akamai Property Manager 规则。
 
 **配置**
 

@@ -1,33 +1,18 @@
 ---
 title: Optimize at Edge
-description: 了解如何在CDN边缘的Adobe Brand Visibility中提供优化，而无需任何所需的创作更改。
+description: 了解如何在无需进行任何创作更改的情况下，通过 Adobe Brand Visibility 在内容传递网络边缘部署优化。
 feature: Opportunities
 autotag-review: '2026-07-15T18:10:00.249Z'
 TQID: 'https://experienceleague.adobe.com/nRq5punuSnNb4XXIJzkO1NGF66tsyN1rdt-O9dd8tmU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: e9001ce2-5245-4a8e-8601-dd958009072f
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021id: a6256a78-8814-462c-9627-86699b39cee1id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64fid: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: e9001ce2-5245-4a8e-8601-dd958009072fid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
 source-wordcount: 3288
-ht-degree: 86%
+ht-degree: 96%
 
 ---
 
@@ -38,11 +23,11 @@ ht-degree: 86%
 
 ## 什么是 Optimize at Edge？
 
-Edge中的优化是Adobe Brand Visibility中一项基于边缘的部署功能，可为LLM用户代理提供对人工智能友好的更改。 在当前语境中，“Edge”指的是在内容传递网络层应用优化。 由于优化是在内容传递网络层交付，因此无需在内容管理系统（CMS）中进行任何创作更改，您的来源 CMS 保持不变。 这种分离方式使您能够在不更改现有发布工作流程的情况下提升 LLM 可见度。 该功能仅针对代理式流量，不会影响真人用户或 SEO 机器人。 当Adobe Brand Visibility检测到优化页面的机会时，用户可以直接在CDN边缘部署修补程序。
+Optimize at Edge 是 Adobe Brand Visibility 中一项基于边缘的部署功能，可向 LLM 用户代理提供对 AI 更友好的更改。 在当前语境中，“Edge”指的是在内容传递网络层应用优化。 由于优化是在内容传递网络层交付，因此无需在内容管理系统（CMS）中进行任何创作更改，您的来源 CMS 保持不变。 这种分离方式使您能够在不更改现有发布工作流程的情况下提升 LLM 可见度。 该功能仅针对代理式流量，不会影响真人用户或 SEO 机器人。 当 Adobe Brand Visibility 检测到页面优化机会时，用户可以直接在内容传递网络边缘部署修复。
 
 相比需要复杂工程投入的传统修复方式，Optimize at Edge 是一种更快速、更精简的替代方案。 如前所述，在完成一次性设置后，应用更改无需进行平台改动或经历漫长的开发周期。 您可以在数分钟内发布改进，而无需开发人员参与。 这是一种无需编写代码即可为 AI 代理优化网站的方式。
 
-Optimize at Edge 专为营销、SEO、内容和数字战略团队中的业务用户设计。 它可以让商业用户完成Adobe Brand Visibility的整个历程：识别机会、了解建议并轻松部署修复。 借助 Optimize at Edge 功能，用户可以预览更改，在内容传递网络边缘快速部署，并验证优化是否已生效。 可以在Adobe Brand Visibility生态系统中跟踪性能。
+Optimize at Edge 专为营销、SEO、内容和数字战略团队中的业务用户设计。 借助此功能，业务用户可以在 Adobe Brand Visibility 中完成整个流程：识别机会、了解建议并轻松部署修复。 借助 Optimize at Edge 功能，用户可以预览更改，在内容传递网络边缘快速部署，并验证优化是否已生效。 可以在 Adobe Brand Visibility 生态系统中跟踪优化表现。
 
 ### 主要优势
 
@@ -60,14 +45,14 @@ Optimize at Edge 专为营销、SEO、内容和数字战略团队中的业务用
 
 <!--You should reach out to either your Adobe account team or the FDE team to start the onboarding process. Your IT or CDN team is also required to complete the pre-requisites and setup process. Additionally, you can also contact `llmo-at-edge@adobe.com` for further onboarding assistance.-->
 
-在您的Adobe Brand Visibility帐户中开始载入流程：
+在您的 Adobe Brand Visibility 帐户中开始加入流程：
 
 1. 转到&#x200B;**品牌管理**。
 
    ![品牌管理——内容传递网络日志转发](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
-1. 单击&#x200B;**CDN**&#x200B;标签并完成配置。
-1. 对于AEM Cloud Service托管的Fastly客户，路由设置是自助式的，可以直接在Adobe Brand Visibility UI中完成。 对于使用其他内容传递网络提供商的客户，需由您的 IT/内容传递网络团队完成相关设置和前置条件配置。 您也可以参考下方提供的内容传递网络示例指南以获取更多指导。
+1. 单击&#x200B;**内容传递网络**&#x200B;标签并完成配置。
+1. 对于使用 AEM Cloud Service 托管 Fastly 的客户，路由设置支持自助完成，可直接在 Adobe Brand Visibility 用户界面中进行配置。 对于使用其他内容传递网络提供商的客户，需由您的 IT/内容传递网络团队完成相关设置和前置条件配置。 您也可以参考下方提供的内容传递网络示例指南以获取更多指导。
 
 >[!NOTE]
 >请参阅下方逐步指南，了解完整的加入流程。 如遇指南未覆盖的问题，可联系 `abv-at-edge@adobe.com`。
@@ -78,7 +63,7 @@ Optimize at Edge 专为营销、SEO、内容和数字战略团队中的业务用
 * 确保页面在域名或内容传递网络层级未设置访问限制。
 * 在内容传递网络中添加 Optimize at Edge 路由规则。
 * 如果您的内容传递网络有 WAF 或 Bot Manager 规则，请将 `*AdobeEdgeOptimize/1.0*` 用户代理列入允许列表。 如果需要其他验证，请配置 `x-edgeoptimize-fetcher-key` 标头。 下面的每个 BYOCDN 指南都包含了这些步骤。
-* 在Adobe Brand Visibility界面中，确认在Edge上优化路由。
+* 在 Adobe Brand Visibility 界面中确认 Optimize at Edge 路由。
 
 下图说明了请求如何通过 Optimize at Edge 流过 BYOCDN 设置：
 
@@ -103,7 +88,7 @@ Optimize at Edge 专为营销、SEO、内容和数字战略团队中的业务用
 
 >[!NOTE]
 >
->如果您的CDN提供商未在上面列出，或者您在Adobe Brand Visibility UI中未找到您的域或电子邮件，请联系`abv-at-edge@adobe.com`以获取载入帮助。 完成设置配置后，您可以在Adobe Brand Visibility中部署有关优化at Edge机会的建议。
+>如果上面未列出您的内容传递网络提供商，或者您在 Adobe Brand Visibility 用户界面中找不到您的域或电子邮件地址，请联系 `abv-at-edge@adobe.com` 获取接入帮助。 完成设置配置后，您可以在 Adobe Brand Visibility 中部署针对 Optimize at Edge 优化机会的建议。
 
 上述每个内容传递网络设置指南的最后都包含详细的验证步骤，以确认代理式流量被正确路由以及人工流量不受影响。
 
@@ -125,15 +110,15 @@ Optimize at Edge 专为营销、SEO、内容和数字战略团队中的业务用
 
 [AI 内容可见度检查器](https://chromewebstore.google.com/detail/ai-content-visibility-che/jbjngahjjdgonbeinjlepfamjdmdcbcc)扩展会显示 LLM 可以访问多少网页内容以及哪些内容仍然隐藏。 该工具为免费、独立的诊断工具，无需产品许可证或额外设置。
 
-只需单击一次，即可评估任意网站的机器可读性。 您可以查看人工智能代理所看到的内容与人类用户所看到的内容的并排比较，并估计使用Adobe Brand Visibility可以恢复的内容量。 请参阅 [AI 能读取您的网站吗？](https://business.adobe.com/cn/blog/introducing-the-llm-optimizer-chrome-extension) 页面以了解更多信息。
+只需单击一次，即可评估任意网站的机器可读性。 您可以并排比较 AI 代理与人类用户所看到的内容，并估算使用 Adobe Brand Visibility 可以恢复多少内容。 请参阅 [AI 能读取您的网站吗？](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) 页面以了解更多信息。
 
 ## 优化机会详解
 
 在下文各章节中，您可查看每项受 Optimize at Edge 支持的优化机会的更多详细信息。
 
-### 恢复内容可见性
+### 恢复内容可见度
 
-此优化机会会标记因客户端渲染导致关键内容对 AI 代理不可见的页面。 对于每个识别出的页面，它会明确指出 AI 代理视图中缺失的内容，突出显示可见性缺口，并支持您直接应用更改以恢复隐藏内容。 当您通过 Optimize at Edge 部署该优化机会时，将向 LLM 用户代理提供预渲染、针对 AI 优化的页面版本，使其无需执行 JavaScript 即可访问完整上下文。
+此优化机会会标记因客户端渲染导致关键内容对 AI 代理不可见的页面。 对于每个识别出的页面，它会明确指出 AI 代理视图中缺失的内容，突出显示可见度缺口，并支持您直接应用更改以恢复隐藏内容。 当您通过 Optimize at Edge 部署该优化机会时，将向 LLM 用户代理提供预渲染、针对 AI 优化的页面版本，使其无需执行 JavaScript 即可访问完整上下文。
 这可确保页面对 AI 代理实现完整可见。 在该预渲染 HTML 的基础上，还会叠加其他增强优化。
 
 >[!IMPORTANT]
@@ -181,7 +166,7 @@ Optimize at Edge 专为营销、SEO、内容和数字战略团队中的业务用
 
 针对每个优化机会，您可以在边缘层进行预览、编辑、部署、实时查看和回滚操作。
 
->[!VIDEO](https://video.tv.adobe.com/v/3477994/?captions=chi_hans&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3477983/?learn=on&enablevpops)
 
 ### 预览
 
@@ -215,7 +200,7 @@ Optimize at Edge 专为营销、SEO、内容和数字战略团队中的业务用
 
 ## 其他资源
 
-有关Edge优化功能的更多详细信息，请参阅以下播放列表[Adobe Brand Visibility — 在Edge上优化](https://www.youtube.com/playlist?list=PLzbVcr6JHocVSMWBCaCw4xxjQ_VFVvFh0)。
+有关 Optimize at Edge 功能的更多详细信息，请参阅以下播放列表：[Adobe Brand Visibility — Optimize at Edge](https://www.youtube.com/playlist?list=PLzbVcr6JHocVSMWBCaCw4xxjQ_VFVvFh0)。
 
 ## 常见问题解答
 
@@ -223,9 +208,9 @@ Optimize at Edge 专为营销、SEO、内容和数字战略团队中的业务用
 
 可以，试用用户可使用一个优化机会，并最多在 10 个页面上部署。 默认机会为“恢复内容可见度”，可使 AI 代理访问页面内容的完整版本。
 
-问：Edge中的优化功能面向哪些AI平台？
+问：Optimize at Edge 面向哪些 AI 平台？
 
-在Edge进行优化为ChatGPT、Perplexity和Claude提供了受支持的机会，涵盖了最大、最具影响力的LLM流量份额。 随着AI生态系统的发展，我们将继续评估对其他平台的支持，这些平台将提供有意义的客户价值。
+Optimize at Edge 会向 ChatGPT、Perplexity 和 Claude 提供受支持的优化内容，覆盖 LLM 流量中占比最大且影响最显著的部分。 随着 AI 生态系统不断发展，我们将继续评估对其他平台提供支持，以确保能够为客户带来切实价值。
 
 <!--
 Q. What does "Edge" in Optimize at Edge mean?
@@ -243,7 +228,7 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 问：当源站内容更新时会发生什么？
 
-只要底层源页面未发生变化，我们会从缓存中提供对页面的优化版本。 但是如果用于&#x200B;**恢复内容可见性**&#x200B;的来源发生变化，我们的系统就会自动刷新，以确保 AI 代理始终获得最新内容。 这是因为我们采用较低的缓存生存时间（TTL，通常为分钟级），以便在该时间窗口内，网站内容更新会触发新的优化。 对于诸如&#x200B;**添加LLM友好型摘要**&#x200B;之类的内容机会，Adobe Brand Visibility会监控源页面是否有更改。 如检测到变更，系统会暂停优化并标记为需人工审核，以防止代理可见页面与用户可见页面之间出现内容偏差。 为了检测更新，Adobe Brand Visibility依赖于源页面的`Last-Modified` HTTP响应标头。 每次为页面提供优化时，都会检查此标头，以确定自部署建议以来源内容是否发生了更改。 如果`Last-Modified`标头不存在，则会跳过优化，因为没有可靠的信号来检测页面是否已更新。
+只要底层源页面未发生变化，我们会从缓存中提供对页面的优化版本。 但是如果用于&#x200B;**恢复内容可见性**&#x200B;的来源发生变化，我们的系统就会自动刷新，以确保 AI 代理始终获得最新内容。 这是因为我们采用较低的缓存生存时间（TTL，通常为分钟级），以便在该时间窗口内，网站内容更新会触发新的优化。 对于&#x200B;**添加适合 LLM 的摘要**&#x200B;等内容优化机会，Adobe Brand Visibility 会监测源页面是否发生变化。 如检测到变更，系统会暂停优化并标记为需人工审核，以防止代理可见页面与用户可见页面之间出现内容偏差。 为了检测更新，Adobe Brand Visibility依赖于源页面的`Last-Modified` HTTP响应标头。 每次为页面提供优化时，都会检查此标头，以确定自部署建议以来源内容是否发生了更改。 如果`Last-Modified`标头不存在，则会跳过优化，因为没有可靠的信号来检测页面是否已更新。
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
 问：我是否需要清除CDN缓存以允许进行优化？

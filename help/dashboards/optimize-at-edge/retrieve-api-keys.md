@@ -1,37 +1,29 @@
 ---
 title: 检索您的 API 密钥
-description: 如何从Adobe Brand Visibility检索生产和暂存的Edge优化API密钥。
+description: 了解如何从 Adobe Brand Visibility 获取生产环境和暂存环境的 Edge Optimize API 密钥。
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:12.505Z'
 TQID: 'https://experienceleague.adobe.com/X3vIzxrlaqJ5Mx3K8rOpX2QqgGyxT6p8qfdLzTWC1gQ'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 334
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
 
 # 检索您的 API 密钥
 
-在配置CDN之前，请从Adobe Brand Visibility UI检索Edge优化API密钥。 实时流量需要&#x200B;**生产** API 密钥。 或者，您也可以先检索&#x200B;**暂存** API 密钥，先在一个暂存主机名上测试路由。
+配置内容传递网络之前，请先从 Adobe Brand Visibility 用户界面获取 Edge Optimize API 密钥。 实时流量需要&#x200B;**生产** API 密钥。 或者，您也可以先检索&#x200B;**暂存** API 密钥，先在一个暂存主机名上测试路由。
 
 ## 生产 API 密钥
 
-1. 转到&#x200B;**品牌管理**&#x200B;并单击&#x200B;**CDN**&#x200B;标签。
+1. 转到&#x200B;**品牌管理**，然后单击&#x200B;**内容传递网络**&#x200B;标签。
 
    ![品牌管理——内容传递网络日志转发](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -63,7 +55,7 @@ ht-degree: 85%
 
 **步骤**
 
-1. 转到&#x200B;**品牌管理**&#x200B;并单击&#x200B;**CDN**&#x200B;标签。
+1. 转到&#x200B;**品牌管理**，然后单击&#x200B;**内容传递网络**&#x200B;标签。
 2. 在&#x200B;**将优化部署到 AI 代理**&#x200B;中选择&#x200B;**添加暂存域**（如果已配置了暂存域，就选择&#x200B;**暂存域**）。
 3. 输入包含 `https://` 在内的完整暂存 URL，然后选择&#x200B;**设置域**。
 4. 从确认对话框中复制&#x200B;**暂存** API 密钥。
