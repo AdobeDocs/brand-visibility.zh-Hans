@@ -1,28 +1,28 @@
 ---
 source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '159'
-ht-degree: 4%
+ht-degree: 100%
 
 ---
 # 代码片段
 
-## 在Adobe Brand Visibility中检查路由状态 {#verify-routing-status-in-ui}
+## 在 Adobe Brand Visibility 中检查路由状态 {#verify-routing-status-in-ui}
 
-也可以在Adobe Brand Visibility UI中查看流量路由的状态。 导航到&#x200B;**客户配置**&#x200B;并选择&#x200B;**CDN配置**&#x200B;选项卡。
+您还可以在 Adobe Brand Visibility 用户界面中检查流量路由状态。转到&#x200B;**客户配置**，然后选择&#x200B;**内容传递网络配置**&#x200B;选项卡。
 
 ![将优化部署到 AI 代理——已完成](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick.png)
 
-## 允许通过防火墙规则在Edge中优化（可选） {#waf-allowlist-setup}
+## 通过防火墙规则允许 Optimize at Edge（可选） {#waf-allowlist-setup}
 
-如果您的CDN使用WAF或机器人管理器：
+如果您的内容传递网络使用 WAF 或 Bot Manager：
 
-* 在WAF或机器人管理器中允许列表`*AdobeEdgeOptimize/1.0*`用户代理，以便Edge上的优化服务可以获取您的源内容。
-* 如果您的防火墙需要用户代理以外的其他验证，请生成密钥（例如，`openssl rand -hex 32`）并：
-  * 将带有密码的`x-edgeoptimize-fetcher-key`添加到您的路由规则中其他`x-edgeoptimize-*`标头旁边。
-  * 添加WAF或机器人管理器规则，以允许请求`x-edgeoptimize-fetcher-key`与同一密码匹配。
-* 在Edge中优化会按原样转发此标头 — 您拥有完整的密钥生命周期。
+* 在 WAF 或 Bot Manager 中将 `*AdobeEdgeOptimize/1.0*` 用户代理加入允许列表，以便 Optimize at Edge 服务可以获取您的源站内容。
+* 如果您的防火墙除了用户代理之外还要求进行其他验证，请生成一个密钥（例如 `openssl rand -hex 32`），然后：
+  * 在路由规则中，将包含该密钥的 `x-edgeoptimize-fetcher-key` 与其他 `x-edgeoptimize-*` 标头一并添加。
+  * 添加一条 WAF 或 Bot Manager 规则，以允许 `x-edgeoptimize-fetcher-key` 与同一密钥匹配的请求。
+* Optimize at Edge 会按原样转发此标头，而密钥的整个生命周期由您自行管理。
 
 ## 返回概述 {#return-to-overview}
 
-要进一步了解Edge优化，包括可用的机会、自动优化工作流和常见问题，请返回[Edge优化概述](/help/dashboards/optimize-at-edge/overview.md)。
+要详细了解 Optimize at Edge，包括可用的优化机会、自动优化工作流程和常见问题，请返回 [Optimize at Edge 概述](/help/dashboards/optimize-at-edge/overview.md)。

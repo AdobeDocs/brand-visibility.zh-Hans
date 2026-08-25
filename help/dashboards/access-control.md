@@ -1,32 +1,25 @@
 ---
 title: 访问控制
-description: 了解产品分配用户和组织用户在Adobe Brand Visibility中的差异、只读用户在UI中看到的内容以及管理员如何在Adobe Admin Console中分配访问权限。
+description: 了解 Adobe Brand Visibility 中已分配产品的用户与组织用户有何区别、只读用户可以在用户界面中看到哪些内容，以及管理员如何在 Adobe Admin Console 中分配访问权限。
 feature: Customer Configuration
 autotag-review: '2026-07-15T16:44:26.227Z'
 TQID: 'https://experienceleague.adobe.com/km1BB-gqTl1U92LhHxbXtoH4MTA2tLXS3mPx5u9rEoQ'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: d622681e-b12a-44e4-b49f-91c12f18b52b
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: d622681e-b12a-44e4-b49f-91c12f18b52b
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 619
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
 
 # 访问控制
 
-Adobe Brand Visibility支持基于用户角色的基本访问控制。 此功能仅提供给&#x200B;**付费客户**，可根据请求启用。 不提供给试用版客户。
+Adobe Brand Visibility 支持基于用户画像的基本访问控制。此功能仅提供给&#x200B;**付费客户**，可根据请求启用。不提供给试用版客户。
 
 >[!IMPORTANT]
 >
@@ -44,7 +37,7 @@ Adobe Brand Visibility支持基于用户角色的基本访问控制。 此功能
 
 ## 组织用户 {#organizational-users}
 
-组织用户是&#x200B;**未**&#x200B;分配给产品的标准用户。 如果您是组织用户，则对[Adobe Brand Visibility功能板](/help/dashboards/dashboards-overview.md)和相关视图具有&#x200B;**只读**&#x200B;访问权限。 以下限制适用。
+组织用户是&#x200B;**未**&#x200B;分配给产品的标准用户。如果您是组织用户，则拥有 [Adobe Brand Visibility 仪表板](/help/dashboards/dashboards-overview.md)及相关视图的&#x200B;**只读**&#x200B;访问权限。以下限制适用。
 
 ### 客户配置 {#customer-configuration-restrictions}
 
@@ -93,7 +86,7 @@ Adobe Brand Visibility支持基于用户角色的基本访问控制。 此功能
 对于这些页面：
 
 * 如果用户没有部署访问权限，**部署优化**&#x200B;就会隐藏。
-* 一条内嵌警报说明必须具有部署访问权限。 消息类似于：*需要部署访问权限。您没有部署优化或管理建议的权限。 请联系您的管理员，请求访问权限。*
+* 一条内嵌警报说明必须具有部署访问权限。消息类似于：*需要部署访问权限。您没有部署优化或管理建议的权限。请联系您的管理员，请求访问权限。*
 * 包含部署操作的固定底边栏已隐藏。
 
   ![需要部署访问权限情况下的内嵌警报](/help/dashboards/assets/access-control-deploy-alert.png)
@@ -115,13 +108,13 @@ Adobe Brand Visibility支持基于用户角色的基本访问控制。 此功能
 
 ## 将产品分配给用户或组 {#assign-product}
 
-贵组织的&#x200B;**系统管理员**&#x200B;可以使用[Adobe Admin Console](https://adminconsole.adobe.com/)将Adobe Brand Visibility分配给用户或组。
+您组织的&#x200B;**系统管理员**&#x200B;可以使用 [Adobe Admin Console](https://adminconsole.adobe.com/) 将 Adobe Brand Visibility 分配给用户或用户组。
 
 1. 使用具有组织的管理权限的帐户登录 [Adobe Admin Console](https://adminconsole.adobe.com/)。
-1. 将Adobe Brand Visibility产品配置文件（或您组织的等效产品权利）分配给应接收产品分配权能的用户或组。
+1. 将 Adobe Brand Visibility 产品轮廓（或您组织中对应的产品授权）分配给需要获得产品分配功能的用户或用户组。
 
 有关详细步骤，请参阅[在 Admin Console 中管理产品](https://helpx.adobe.com/cn/enterprise/using/manage-products.html)和[管理用户组](https://helpx.adobe.com/cn/enterprise/using/user-groups.html)。
 
 >[!NOTE]
 >
->不同发行版本的 Adobe Admin Console 中的屏幕流可能会不一样。 如果上述选项与您的控制台不匹配，请使用 Adobe Admin Console 中的产品内帮助链接，或者联系您的 Adobe 帐户团队。
+>不同发行版本的 Adobe Admin Console 中的屏幕流可能会不一样。如果上述选项与您的控制台不匹配，请使用 Adobe Admin Console 中的产品内帮助链接，或者联系您的 Adobe 帐户团队。
