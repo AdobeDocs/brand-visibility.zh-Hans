@@ -4,24 +4,15 @@ description: 了解如何在Adobe Brand Visibility中为Edge中的优化配置Ak
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
-source-wordcount: 1170
-ht-degree: 66%
+source-wordcount: 1218
+ht-degree: 65%
 
 ---
 
@@ -78,7 +69,7 @@ ht-degree: 66%
 
 >[!NOTE]
 >
->引导式设置可作为符合条件的帐户的早期访问功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)。
+>引导式设置可作为符合条件的帐户的早期访问功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 选项 2：手动设置
 
@@ -165,44 +156,64 @@ ht-degree: 66%
 
 ### &#x200B;9. 站点故障转移
 
-站点故障转移配置包含两个部分：一是在 Optimize at Edge 主路由规则中配置故障转移行为；二是配置一个同级规则，在发生回退时添加响应头。
+网站故障转移配置包含两个部分：故障转移行为（在 optimize-at-edge 主路由规则中配置）和一个单独的故障转移测试头规则。
 
-#### 9a. 配置站点故障转移行为
+#### 9a. 站点故障转移行为（位于主边缘优化路由规则内）
 
 在 Optimize at Edge 主路由规则中，创建一个名为&#x200B;**站点故障切换行为**&#x200B;的子规则。 将其设置为&#x200B;**匹配任意条件**，并添加以下条件：
 
 * **响应状态代码**&#x200B;位于 `400` 到 `599` 范围内。
 * **源站超时**&#x200B;为 `Yes`。
 
-![站点故障切换](/help/assets/optimize-at-edge/akamai-step9-failover.png)
+将站点故障转移行为和高级XML代码段添加到该子规则中。
 
-![配置站点故障切换行为](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
+>[!IMPORTANT]
+>
+>此步骤中的 XML 代码片段需要&#x200B;**高级**&#x200B;行为。 在某些 Akamai 环境中，此行为不可用于自助编辑。 如果您看不到&#x200B;**高级**&#x200B;选项，请联系您的 Akamai 帐户团队或 Akamai 支持部门，以启用所需的配置。
 
-#### 9b. 配置故障转移响应标头规则
+![网站故障转移](/help/assets/optimize-at-edge/akamai-step9-failover.png)
+
+通过高级 XML 添加值为 `fo` 的请求头 `x-edgeoptimize-request`：
+
+```
+<forward:availability.fail-action2>
+<add-header>
+<status>on</status>
+<name>x-edgeoptimize-request</name>
+<value>fo</value>
+</add-header>
+</forward:availability.fail-action2>
+```
+
+![故障转移行为](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
+
+#### 9b. 故障转移测试标头规则（同级规则）
 
 >[!IMPORTANT]
 >
 >将 **EdgeOptimize 故障转移测试头**&#x200B;规则作为路由规则的&#x200B;**同级**（在同一级别）创建——**而不是**&#x200B;嵌套在路由规则中。 在 Akamai 属性管理器规则树中，层级结构应如下所示：
 >
 >```
->▼ Optimize at Edge                         ← parent rule group
->   ▼ Optimize at Edge Routing               ← routing child
->       Site Failover Behavior                 ← nested child
->   EdgeOptimize Failover - Test Header      ← sibling of routing child
+>▼ Optimize at Edge                          ← parent rule
+>   ▼ Optimize at Edge Routing                ← routing rule
+>           Site Failover Behavior                ← child of the routing rule
+>   EdgeOptimize Failover - Test Header       ← sibling of the routing rule
 >```
 >
->当 Akamai 为原始主机名重新创建失败的请求时，会评估此同级规则。 路由规则中的 API-key 条件可防止该请求再次被发送至 Edge Optimize。
+>这可确保故障转移测试头规则会评估&#x200B;**所有**&#x200B;路由规则，而不仅仅评估一个。
 >
 >此外，应确保 **Optimize at Edge 路由**&#x200B;规则不会被任何后来匹配的，会更改源站、缓存行为或相同请求的缓存 ID 的规则所覆盖。 如果其他匹配规则重置了这些行为，Optimize at Edge 路由或缓存可能就无法按预期工作。
 
-![配置故障切换响应头规则](/help/assets/optimize-at-edge/akamai-step9-failover-header.png)
+如果请求头的 `x-edgeoptimize-request` 值为 `fo`，传出响应头 `x-edgeoptimize-fo` 就应设置为 `true`。
 
-网站故障转移可确保当 Edge Optimize 返回错误或发生超时时，Akamai 会为您的原始主机名重新创建请求，从而使访客仍能收到网站的正常响应。
+![故障转移规则](/help/assets/optimize-at-edge/akamai-step9-failover-rules.png)
+
+网站故障转移可确保在 Edge Optimize 返回 `4XX` 或 `5XX` 错误的情况下，请求会自动路由回到您的默认源站，从而确保最终用户仍会收到响应。
 
 | 场景 | 行为 |
 | --- | --- |
-| Edge Optimize 返回 `2XX` 或 `3XX` | 返回经过优化的响应。 响应中会包含 `x-edgeoptimize-request-id`。 |
-| Edge Optimize 返回 `4XX`-`5XX`，或源站发生超时 | 系统会针对原始主机名重新创建该请求。 响应中会包含 `x-edgeoptimize-fo: true`。 |
+| Edge Optimize 返回 `2XX` | 优化后的响应返回给客户端。 |
+| Edge Optimize 返回 `4XX` 或 `5XX` | 请求被路由回到默认源站。 |
 
 ## 验证设置
 
