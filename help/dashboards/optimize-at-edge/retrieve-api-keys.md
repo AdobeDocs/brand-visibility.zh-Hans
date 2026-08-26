@@ -17,9 +17,9 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
+source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
-source-wordcount: 334
+source-wordcount: 332
 ht-degree: 100%
 
 ---
@@ -35,9 +35,9 @@ ht-degree: 100%
 
    ![品牌管理——内容传递网络日志转发](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
-2. 找到&#x200B;**将优化部署到 AI 代理**&#x200B;部分。 勾选&#x200B;**启用优化引擎**&#x200B;复选框。
+2. 找到&#x200B;**将优化部署到 AI 代理**&#x200B;部分。 点击&#x200B;**启用**&#x200B;按钮。
 
-   ![将优化部署到 AI 代理——待处理](/help/assets/optimize-at-edge/byocdn-deploy-optimizations-pending.png)
+   ![将优化部署到 AI 代理——待处理](/help/assets/optimize-at-edge/cs-fastly-enable-button.png)
 
 3. 在确认对话框中选择&#x200B;**启用**。
 
