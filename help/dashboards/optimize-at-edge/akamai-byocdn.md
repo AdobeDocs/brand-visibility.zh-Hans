@@ -4,24 +4,15 @@ description: 了解如何在 Adobe Brand Visibility 中为 Optimize at Edge 配�
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
 workflow-type: tm+mt
-source-wordcount: 1218
-ht-degree: 96%
+source-wordcount: 1252
+ht-degree: 95%
 
 ---
 
@@ -46,6 +37,8 @@ ht-degree: 96%
 * [**选项 2：手动设置**](#option-2-manual-setup) — 在 Akamai Property Manager 中配置路由。
 
 ## 选项 1：在 Adobe Brand Visibility 中进行引导式设置
+
+>[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
 
 引导式设置要求您在自己的 Akamai 帐户中拥有一个 Akamai EdgeGrid API 客户端，该客户端需具备对目标属性所属组和合同的 **Property Manager (PAPI) — 读写**&#x200B;权限，以及在 Akamai 暂存环境和生产环境中激活属性版本的权限。 Adobe Brand Visibility 仅在设置过程中使用这些凭据，不会存储这些凭据。
 
@@ -133,7 +126,7 @@ ht-degree: 96%
 ### &#x200B;5. 修改传入请求标头
 
 将以下传入请求标头：
-`x-edgeoptimize-api-key` 设置为从 LLMO 检索到的 API 密钥
+`x-edgeoptimize-api-key`到从Adobe Brand Visibility检索到的API密钥
 `x-edgeoptimize-config` 设置为 `LLMCLIENT=TRUE;`
 `x-edgeoptimize-url` 设置为 `{{builtin.AK_URL}}`
 
@@ -262,6 +255,8 @@ curl -svo /dev/null https://www.example.com/page.html \
 | `x-edgeoptimize-request-id` | 存在——包含唯一的请求 ID | 不存在 |
 | `x-edgeoptimize-fo` | 仅在发生故障转移的情况下存在（值：`true`） | 不存在 |
 
-{{verify-routing-status-in-ui}}
+您还可以在 Adobe Brand Visibility 用户界面中检查流量路由状态。 转到&#x200B;**客户配置**，然后选择&#x200B;**内容传递网络配置**&#x200B;选项卡。
+
+![将优化部署到 AI 代理——已完成](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-akamai.png)
 
 {{return-to-overview}}
