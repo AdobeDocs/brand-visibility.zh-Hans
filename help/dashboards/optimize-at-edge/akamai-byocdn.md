@@ -47,7 +47,7 @@ ht-degree: 95%
 
 ## 选项 1：在 Adobe Brand Visibility 中进行引导式设置
 
->[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497595/?captions=chi_hans&quality=12&learn=on){transcript=true}
 
 引导式设置要求您在自己的 Akamai 帐户中拥有一个 Akamai EdgeGrid API 客户端，该客户端需具备对目标属性所属组和合同的 **Property Manager (PAPI) — 读写**&#x200B;权限，以及在 Akamai 暂存环境和生产环境中激活属性版本的权限。 Adobe Brand Visibility 仅在设置过程中使用这些凭据，不会存储这些凭据。
 
