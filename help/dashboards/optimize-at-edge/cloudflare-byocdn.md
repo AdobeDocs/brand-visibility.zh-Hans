@@ -20,9 +20,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
+source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
 workflow-type: tm+mt
-source-wordcount: 1706
+source-wordcount: 1738
 ht-degree: 99%
 
 ---
@@ -78,6 +78,8 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 如果采用手动设置，您必须手动将 Worker 关联到您的域。 请参阅[向您的域添加路由](#add-a-route-to-your-domain)。
 
 ## 选项 1：在 Adobe Brand Visibility 中进行引导式设置
+
+>[!VIDEO](https://video.tv.adobe.com/v/3502232/?captions=chi_hans&quality=12&learn=on){transcript=true}
 
 1. 打开要配置的 URL 对应的&#x200B;**内容传递网络配置**。
 2. 在&#x200B;**向 AI 代理部署优化**&#x200B;中，根据需要选择&#x200B;**启用**。
@@ -303,6 +305,8 @@ curl -svo /dev/null https://www.example.com/page.html \
 | `x-edgeoptimize-request-id` | 存在——包含唯一的请求 ID | 不存在 |
 | `x-edgeoptimize-fo` | 仅在发生故障转移的情况下存在（值：`1`） | 不存在 |
 
-{{verify-routing-status-in-ui}}
+您还可以在 Adobe Brand Visibility 用户界面中检查流量路由状态。 转到&#x200B;**客户配置**，然后选择&#x200B;**内容传递网络配置**&#x200B;选项卡。
+
+![将优化部署到 AI 代理——已完成](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudflare.png)
 
 {{return-to-overview}}
