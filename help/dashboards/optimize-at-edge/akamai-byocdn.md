@@ -4,24 +4,15 @@ description: 了解如何在 Adobe Brand Visibility 中为 Optimize at Edge 配�
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
 workflow-type: tm+mt
 source-wordcount: 1252
-ht-degree: 95%
+ht-degree: 99%
 
 ---
 
@@ -47,7 +38,7 @@ ht-degree: 95%
 
 ## 选项 1：在 Adobe Brand Visibility 中进行引导式设置
 
->[!VIDEO](https://video.tv.adobe.com/v/3497595/?captions=chi_hans&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
 
 引导式设置要求您在自己的 Akamai 帐户中拥有一个 Akamai EdgeGrid API 客户端，该客户端需具备对目标属性所属组和合同的 **Property Manager (PAPI) — 读写**&#x200B;权限，以及在 Akamai 暂存环境和生产环境中激活属性版本的权限。 Adobe Brand Visibility 仅在设置过程中使用这些凭据，不会存储这些凭据。
 
@@ -80,7 +71,7 @@ ht-degree: 95%
 
 >[!NOTE]
 >
->符合条件的帐户可以使用抢先体验版的引导式设置功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
+>符合条件的帐户可以使用抢先体验版的引导式设置功能。 如需加入方面的帮助，请联系您的 Adobe 客户团队，或发送电子邮件至 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 选项 2：手动设置
 
@@ -169,14 +160,14 @@ ht-degree: 95%
 
 网站故障转移配置包含两个部分：故障转移行为（在 optimize-at-edge 主路由规则中配置）和一个单独的故障转移测试头规则。
 
-#### 9a. 站点故障转移行为（位于主边缘优化路由规则内）
+#### 9a. 网站故障转移行为（在 optimize-at-edge 主路由规则中）
 
 在 Optimize at Edge 主路由规则中，创建一个名为&#x200B;**站点故障切换行为**&#x200B;的子规则。 将其设置为&#x200B;**匹配任意条件**，并添加以下条件：
 
 * **响应状态代码**&#x200B;位于 `400` 到 `599` 范围内。
 * **源站超时**&#x200B;为 `Yes`。
 
-将站点故障转移行为和高级XML代码段添加到该子规则中。
+将站点故障转移行为和高级 XML 代码段添加到该子规则中。
 
 >[!IMPORTANT]
 >
@@ -198,7 +189,7 @@ ht-degree: 95%
 
 ![故障转移行为](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9b. 故障转移测试标头规则（同级规则）
+#### 9b. 故障转移测试头规则（同级规则）
 
 >[!IMPORTANT]
 >
