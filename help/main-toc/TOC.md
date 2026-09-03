@@ -3,9 +3,9 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: 借助 Adobe Brand Visibility 提升您的品牌影响力。 追踪品牌提及、挖掘洞察，并掌控 AI 驱动的搜索结果。 立即行动，开启您的优化之旅！
 color: red
-source-git-commit: dcc8af3b2faa3aa9ea7530ee7a9b2487fbcb7c40
+source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
 workflow-type: tm+mt
-source-wordcount: '223'
+source-wordcount: '225'
 ht-degree: 100%
 
 ---
@@ -29,6 +29,7 @@ ht-degree: 100%
     + [品牌可见度概述](/help/dashboards/brand-visibility-overview.md)
     + [品牌存在感（由 Semrush 提供支持）](/help/dashboards/brand-presence-semrush.md)
     + [品牌存在感（试用版）](/help/dashboards/brand-presence-trial.md)
+    + [品牌声明](/help/dashboards/brand-claims.md)
   + [代理式流量](/help/dashboards/agentic-traffic.md)
   + [引荐流量](/help/dashboards/referral-traffic.md)
   + [URL 检查器](/help/dashboards/url-inspector.md)
