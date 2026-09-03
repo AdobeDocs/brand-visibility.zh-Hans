@@ -27,7 +27,7 @@ topic_v2:
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
 source-wordcount: 3288
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
@@ -125,7 +125,7 @@ Optimize at Edge 专为营销、SEO、内容和数字战略团队中的业务用
 
 [AI 内容可见度检查器](https://chromewebstore.google.com/detail/ai-content-visibility-che/jbjngahjjdgonbeinjlepfamjdmdcbcc)扩展会显示 LLM 可以访问多少网页内容以及哪些内容仍然隐藏。 该工具为免费、独立的诊断工具，无需产品许可证或额外设置。
 
-只需单击一次，即可评估任意网站的机器可读性。 您可以并排比较 AI 代理与人类用户所看到的内容，并估算使用 Adobe Brand Visibility 可以恢复多少内容。 请参阅 [AI 能读取您的网站吗？](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) 页面以了解更多信息。
+只需单击一次，即可评估任意网站的机器可读性。 您可以并排比较 AI 代理与人类用户所看到的内容，并估算使用 Adobe Brand Visibility 可以恢复多少内容。 请参阅 [AI 能读取您的网站吗？](https://business.adobe.com/cn/blog/introducing-the-llm-optimizer-chrome-extension) 页面以了解更多信息。
 
 ## 优化机会详解
 
@@ -243,12 +243,12 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 问：当源站内容更新时会发生什么？
 
-只要底层源页面未发生变化，我们会从缓存中提供对页面的优化版本。 但是如果用于&#x200B;**恢复内容可见性**&#x200B;的来源发生变化，我们的系统就会自动刷新，以确保 AI 代理始终获得最新内容。 这是因为我们采用较低的缓存生存时间（TTL，通常为分钟级），以便在该时间窗口内，网站内容更新会触发新的优化。 对于&#x200B;**添加适合 LLM 的摘要**&#x200B;等内容优化机会，Adobe Brand Visibility 会监测源页面是否发生变化。 如检测到变更，系统会暂停优化并标记为需人工审核，以防止代理可见页面与用户可见页面之间出现内容偏差。 为了检测更新，Adobe Brand Visibility依赖于源页面的`Last-Modified` HTTP响应标头。 每次为页面提供优化时，都会检查此标头，以确定自部署建议以来源内容是否发生了更改。 如果`Last-Modified`标头不存在，则会跳过优化，因为没有可靠的信号来检测页面是否已更新。
+只要底层源页面未发生变化，我们会从缓存中提供对页面的优化版本。 但是如果用于&#x200B;**恢复内容可见性**&#x200B;的来源发生变化，我们的系统就会自动刷新，以确保 AI 代理始终获得最新内容。 这是因为我们采用较低的缓存生存时间（TTL，通常为分钟级），以便在该时间窗口内，网站内容更新会触发新的优化。 对于&#x200B;**添加适合 LLM 的摘要**&#x200B;等内容优化机会，Adobe Brand Visibility 会监测源页面是否发生变化。 如检测到变更，系统会暂停优化并标记为需人工审核，以防止代理可见页面与用户可见页面之间出现内容偏差。 为了检测更新，Adobe Brand Visibility 依赖于源页面的 `Last-Modified` HTTP 响应标头。 每次为页面提供优化时，都会检查此标头，以确定自部署建议以来源内容是否发生了更改。 如果 `Last-Modified` 标头不存在，则会跳过优化，因为没有可靠的信号来检测页面是否已更新。
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
-问：我是否需要清除CDN缓存以允许进行优化？
+问：我是否需要清除内容传递网络缓存以允许进行优化？
 
-一般而言，不会。 仅当CDN级别的缓存策略强制提供过时内容时，才需要清除，从而绕过Edge中的优化服务。 在这种情况下，部署建议后，请仅清除LLM流量的CDN缓存。
+一般而言，不会。 仅当内容传递网络级别的缓存策略强制提供过时内容时，才需要清除，从而绕过 Edge 中的优化服务。 在这种情况下，部署建议后，请仅清除 LLM 流量的内容传递网络缓存。
 
 问：Optimize at Edge 是否仅适用于使用 Adobe Edge Delivery Service（EDS）的网站？
 

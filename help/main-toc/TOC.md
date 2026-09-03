@@ -3,9 +3,9 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: 借助 Adobe Brand Visibility 提升您的品牌影响力。 追踪品牌提及、挖掘洞察，并掌控 AI 驱动的搜索结果。 立即行动，开启您的优化之旅！
 color: red
-source-git-commit: 2c6f450b5287d5d99d0da4bf2f063f6dac551c35
+source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
 workflow-type: tm+mt
-source-wordcount: '221'
+source-wordcount: '225'
 ht-degree: 100%
 
 ---
@@ -20,6 +20,7 @@ ht-degree: 100%
   + [快速入门](/help/overview/quick-start.md)
   + [最佳做法](/help/tutorials/best-practices.md)
   + [类别、主题、提示词及其他跟踪对象的最佳做法](/help/overview/best-practices-topics-prompts.md)
+  + [发行说明](/help/overview/release-notes.md)
 + 仪表板{#dashboards}
   + [仪表板概述](/help/dashboards/dashboards-overview.md)
   + [AI 可见度](/help/dashboards/ai-visibility.md)
@@ -28,6 +29,7 @@ ht-degree: 100%
     + [品牌可见度概述](/help/dashboards/brand-visibility-overview.md)
     + [品牌存在感（由 Semrush 提供支持）](/help/dashboards/brand-presence-semrush.md)
     + [品牌存在感（试用版）](/help/dashboards/brand-presence-trial.md)
+    + [品牌声明](/help/dashboards/brand-claims.md)
   + [代理式流量](/help/dashboards/agentic-traffic.md)
   + [引荐流量](/help/dashboards/referral-traffic.md)
   + [URL 检查器](/help/dashboards/url-inspector.md)

@@ -63,7 +63,7 @@ ht-degree: 98%
 
 >[!NOTE]
 >
->符合条件的帐户可以使用抢先体验版的引导式设置功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
+>符合条件的帐户可以使用抢先体验版的引导式设置功能。 如需加入方面的帮助，请联系您的 Adobe 客户团队，或发送电子邮件至 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 选项 2：手动设置
 

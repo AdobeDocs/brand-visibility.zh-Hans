@@ -23,7 +23,7 @@ topic_v2:
 source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
 workflow-type: tm+mt
 source-wordcount: 1738
-ht-degree: 99%
+ht-degree: 100%
 
 ---
 
@@ -92,7 +92,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 
 >[!NOTE]
 >
->符合条件的帐户可以使用抢先体验版的引导式设置功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
+>符合条件的帐户可以使用抢先体验版的引导式设置功能。 如需加入方面的帮助，请联系您的 Adobe 客户团队，或发送电子邮件至 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 选项 2：手动设置
 

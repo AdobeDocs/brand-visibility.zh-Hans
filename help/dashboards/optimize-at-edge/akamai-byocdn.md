@@ -21,7 +21,7 @@ topic_v2:
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
 workflow-type: tm+mt
 source-wordcount: 1252
-ht-degree: 95%
+ht-degree: 99%
 
 ---
 
@@ -80,7 +80,7 @@ ht-degree: 95%
 
 >[!NOTE]
 >
->符合条件的帐户可以使用抢先体验版的引导式设置功能。 要获得入门培训帮助，请联系您的Adobe客户团队或发送电子邮件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
+>符合条件的帐户可以使用抢先体验版的引导式设置功能。 如需加入方面的帮助，请联系您的 Adobe 客户团队，或发送电子邮件至 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 选项 2：手动设置
 
@@ -169,14 +169,14 @@ ht-degree: 95%
 
 网站故障转移配置包含两个部分：故障转移行为（在 optimize-at-edge 主路由规则中配置）和一个单独的故障转移测试头规则。
 
-#### 9a. 站点故障转移行为（位于主边缘优化路由规则内）
+#### 9a. 网站故障转移行为（在 optimize-at-edge 主路由规则中）
 
 在 Optimize at Edge 主路由规则中，创建一个名为&#x200B;**站点故障切换行为**&#x200B;的子规则。 将其设置为&#x200B;**匹配任意条件**，并添加以下条件：
 
 * **响应状态代码**&#x200B;位于 `400` 到 `599` 范围内。
 * **源站超时**&#x200B;为 `Yes`。
 
-将站点故障转移行为和高级XML代码段添加到该子规则中。
+将站点故障转移行为和高级 XML 代码段添加到该子规则中。
 
 >[!IMPORTANT]
 >
@@ -198,7 +198,7 @@ ht-degree: 95%
 
 ![故障转移行为](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9b. 故障转移测试标头规则（同级规则）
+#### 9b. 故障转移测试头规则（同级规则）
 
 >[!IMPORTANT]
 >
