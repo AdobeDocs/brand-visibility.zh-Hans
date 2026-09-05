@@ -21,7 +21,7 @@ topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1738
 ht-degree: 100%
 
@@ -30,7 +30,7 @@ ht-degree: 100%
 
 # Cloudflare (BYOCDN)
 
-此配置将代理式流量（来自 AI 机器人和 LLM 用户代理的请求）路由到 Edge Optimize 后端服务（`live.edgeoptimize.net`）。 人类访客和 SEO 机器人仍将照常从您的源站获得响应。 完成设置后，可在响应中查找头部 `x-edgeoptimize-request-id` 以测试配置是否成功。
+此配置将代理式流量（来自 AI 机器人和 LLM 用户代理的请求）路由到 Edge Optimize 后端服务（`live.edgeoptimize.net`）。人类访客和 SEO 机器人仍将照常从您的源站获得响应。完成设置后，可在响应中查找头部 `x-edgeoptimize-request-id` 以测试配置是否成功。
 
 **先决条件**
 
@@ -38,12 +38,12 @@ ht-degree: 100%
 
 * 具有 Cloudflare 帐户，并且在您的域中启用了 Workers。
 * 可以在 Cloudflare 中访问您的域的 DNS 设置。
-* 从 Adobe Brand Visibility 用户界面获取的 Edge Optimize API 密钥。 有关步骤，请参阅[检索您的 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
+* 从 Adobe Brand Visibility 用户界面获取的 Edge Optimize API 密钥。有关步骤，请参阅[检索您的 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
 * （可选）要测试暂存路由，请参阅[暂存 API 密钥](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)。
 
 ## 如何进行路由
 
-正确配置后，Cloudflare Worker 会截获代理式用户代理对您的域（例如 `www.example.com/page.html`）的请求，并将其路由到 Edge Optimize 后端。 后端请求包含必需的头部。
+正确配置后，Cloudflare Worker 会截获代理式用户代理对您的域（例如 `www.example.com/page.html`）的请求，并将其路由到 Edge Optimize 后端。后端请求包含必需的头部。
 
 ### 测试后端请求
 
@@ -63,7 +63,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 
 | 页眉 | 描述 | 示例 |
 |--------|-------------|---------|
-| `x-forwarded-host` | 请求的原始主机。 用于识别网站域。 | `www.example.com` |
+| `x-forwarded-host` | 请求的原始主机。用于识别网站域。 | `www.example.com` |
 | `x-edgeoptimize-url` | 请求的原始 URL 路径和查询字符串。 | `/page.html` 或 `/products?id=123` |
 | `x-edgeoptimize-api-key` | Adobe 为您的域提供的 API 密钥。 | `your-api-key-here` |
 | `x-edgeoptimize-config` | 用于区分缓存键的配置字符串。 | `LLMCLIENT=TRUE;` |
@@ -73,9 +73,9 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 可通过以下两种方式为 Optimize at Edge 配置 Cloudflare：
 
 * [**选项 1：在 Adobe Brand Visibility 中进行引导式设置（推荐）**](#option-1-guided-setup-in-adobe-brand-visibility) — 使用 Adobe Brand Visibility 部署 Worker、添加路由并验证配置。
-* [**选项 2：手动设置**](#option-2-manual-setup) — 提供分步说明，指导您自行创建和配置 Worker。 如果您已为该域设置 Cloudflare Worker，需要将 Edge Optimize 代码合并到其中，或者希望完全掌控部署过程，请使用此选项。
+* [**选项 2：手动设置**](#option-2-manual-setup) — 提供分步说明，指导您自行创建和配置 Worker。如果您已为该域设置 Cloudflare Worker，需要将 Edge Optimize 代码合并到其中，或者希望完全掌控部署过程，请使用此选项。
 
-如果采用手动设置，您必须手动将 Worker 关联到您的域。 请参阅[向您的域添加路由](#add-a-route-to-your-domain)。
+如果采用手动设置，您必须手动将 Worker 关联到您的域。请参阅[向您的域添加路由](#add-a-route-to-your-domain)。
 
 ## 选项 1：在 Adobe Brand Visibility 中进行引导式设置
 
@@ -84,15 +84,15 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 1. 打开要配置的 URL 对应的&#x200B;**内容传递网络配置**。
 2. 在&#x200B;**向 AI 代理部署优化**&#x200B;中，根据需要选择&#x200B;**启用**。
 3. 选择&#x200B;**在 Cloudflare 中部署路由**。
-4. 选择&#x200B;**使用 Cloudflare OAuth 连接**。 使用有权管理 Worker 和 Worker 路由的 Cloudflare 用户帐户登录，然后批准对正确帐户和区域的访问权限。 您无需在 Adobe Brand Visibility 中输入 API 令牌。
-5. 选择该网站对应的 Cloudflare 区域。 确保目标主机名具有已代理的 DNS 记录，并且未由现有的自定义 Worker 或重叠的 Worker 路由处理。
+4. 选择&#x200B;**使用 Cloudflare OAuth 连接**。使用有权管理 Worker 和 Worker 路由的 Cloudflare 用户帐户登录，然后批准对正确帐户和区域的访问权限。您无需在 Adobe Brand Visibility 中输入 API 令牌。
+5. 选择该网站对应的 Cloudflare 区域。确保目标主机名具有已代理的 DNS 记录，并且未由现有的自定义 Worker 或重叠的 Worker 路由处理。
 6. 按照引导式步骤部署专用 Worker、添加路由并验证配置。
 
 ![从 Adobe Brand Visibility 将路由部署到 Cloudflare](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
->符合条件的帐户可以使用抢先体验版的引导式设置功能。 如需加入方面的帮助，请联系您的 Adobe 客户团队，或发送电子邮件至 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
+>符合条件的帐户可以使用抢先体验版的引导式设置功能。如需加入方面的帮助，请联系您的 Adobe 客户团队，或发送电子邮件至 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 选项 2：手动设置
 
@@ -110,7 +110,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 
 ### 步骤 2：添加 Worker 代码
 
-创建 Worker 后，点击&#x200B;**编辑代码**，然后使用 [worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js) 中的代码替换默认代码。 如果您已经有一个 Cloudflare Worker，请将该代码与现有 Worker 代码合并，而不要完全替换现有代码。
+创建 Worker 后，点击&#x200B;**编辑代码**，然后使用 [worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js) 中的代码替换默认代码。如果您已经有一个 Cloudflare Worker，请将该代码与现有 Worker 代码合并，而不要完全替换现有代码。
 
 点击&#x200B;**保存并部署**，发布 Worker。
 
@@ -125,7 +125,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
    | 变量名称 | 描述 | 必需 |
    |---------------|-------------|----------|
    | `EDGE_OPTIMIZE_API_KEY` | Adobe 提供的 Edge Optimize API 密钥。 | 是 |
-   | `EDGE_OPTIMIZE_TARGET_HOST` | Edge Optimize 请求的目标主机（作为 `x-forwarded-host` 头部发送）和故障转移的源域。 域名不能包含协议头（例如 `www.example.com`，不能是 `https://www.example.com`）。 | 是 |
+   | `EDGE_OPTIMIZE_TARGET_HOST` | Edge Optimize 请求的目标主机（作为 `x-forwarded-host` 头部发送）和故障转移的源域。域名不能包含协议头（例如 `www.example.com`，不能是 `https://www.example.com`）。 | 是 |
 
 4. 对于 API 密钥，点击&#x200B;**加密**，以安全存储。
 5. 点击&#x200B;**保存并部署**。
@@ -134,7 +134,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 
 ## 添加指向您的域名的路由 {#add-a-route-to-your-domain}
 
-如果您使用手动设置，请手动将 Worker 关联到您的域。 此步骤会为您的流量启用 Worker。
+如果您使用手动设置，请手动将 Worker 关联到您的域。此步骤会为您的流量启用 Worker。
 
 1. 前往 Worker 的&#x200B;**设置** > **触发器**。
 2. 在&#x200B;**路由**&#x200B;中点击&#x200B;**添加路由**。
@@ -152,7 +152,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 
 ### 验证故障转移行为
 
-如果 Edge Optimize 不可用或返回错误，Worker 就会自动将故障转移到您的源站。 故障转移响应包含 `x-edgeoptimize-fo` 头部：
+如果 Edge Optimize 不可用或返回错误，Worker 就会自动将故障转移到您的源站。故障转移响应包含 `x-edgeoptimize-fo` 头部：
 
 ```
 < HTTP/2 200
@@ -167,9 +167,9 @@ Cloudflare Worker 会实施以下逻辑：
 
 1. **用户代理检测：**&#x200B;检查传入请求的用户代理是否与任何已定义的代理式机器人匹配（不区分大小写）。
 
-2. **路径目标：**&#x200B;可选择根据目标路径筛选请求。 默认情况下，会将所有 HTML 页面（以 `/`、无扩展名或以 `.html` 结尾的URL）路由。 您可以使用 `TARGETED_PATHS` 数组指定特定路径。
+2. **路径目标：**&#x200B;可选择根据目标路径筛选请求。默认情况下，会将所有 HTML 页面（以 `/`、无扩展名或以 `.html` 结尾的URL）路由。您可以使用 `TARGETED_PATHS` 数组指定特定路径。
 
-3. **循环保护：** `x-edgeoptimize-request` 头部可阻止无限循环。 如果 Edge Optimize 将请求送回到您的源站，这个头部设置为 `"1"`，并且 Worker 传递请求时未将其路由回到 Edge Optimize。
+3. **循环保护：** `x-edgeoptimize-request` 头部可阻止无限循环。如果 Edge Optimize 将请求送回到您的源站，这个头部设置为 `"1"`，并且 Worker 传递请求时未将其路由回到 Edge Optimize。
 
 4. **头部安全性：**&#x200B;在设置 Edge Optimize 头部之前，Worker 会从传入请求中移除任何现有的 `x-edgeoptimize-*` 头部，以防止头部注入攻击。
 
@@ -179,7 +179,7 @@ Cloudflare Worker 会实施以下逻辑：
    * `x-edgeoptimize-api-key`——通过 Edge Optimize 对请求进行身份验证。
    * `x-edgeoptimize-config`——提供缓存键配置。
 
-6. **故障转移逻辑：**&#x200B;如果 Edge Optimize 返回任何错误状态代码（4XX 客户端错误或 5XX 服务器错误），或者由于网络出错而请求失败，Worker 就会使用 `EDGE_OPTIMIZE_TARGET_HOST` 自动将故障转移到您的源站。 故障转移响应包含 `x-edgeoptimize-fo: 1` 头部，表示已进行了故障转移。
+6. **故障转移逻辑：**&#x200B;如果 Edge Optimize 返回任何错误状态代码（4XX 客户端错误或 5XX 服务器错误），或者由于网络出错而请求失败，Worker 就会使用 `EDGE_OPTIMIZE_TARGET_HOST` 自动将故障转移到您的源站。故障转移响应包含 `x-edgeoptimize-fo: 1` 头部，表示已进行了故障转移。
 
 7. **重定向处理：**`redirect: "manual"` 选项可确保来自 Edge Optimize 的重定向响应被传递到客户端，而无需 Worker 跟随这些响应。
 
@@ -208,7 +208,7 @@ const AGENTIC_BOTS = [
 
 ### 目标路径
 
-默认情况下，所有 HTML 页面都会被路由到 Edge Optimize。 要将路由限制到特定路径，请更改 `TARGETED_PATHS` 数组：
+默认情况下，所有 HTML 页面都会被路由到 Edge Optimize。要将路由限制到特定路径，请更改 `TARGETED_PATHS` 数组：
 
 ```javascript
 // Route all HTML pages (default)
@@ -220,7 +220,7 @@ const TARGETED_PATHS = ['/', '/page.html', '/products', '/about-us'];
 
 ### 故障转移配置
 
-默认情况下，如果 Edge Optimize 返回任何 4XX 或 5XX 错误，Worker 都会触发故障转移。 自定义这个行为：
+默认情况下，如果 Edge Optimize 返回任何 4XX 或 5XX 错误，Worker 都会触发故障转移。自定义这个行为：
 
 ```javascript
 // Default: failover on any 4XX or 5XX error
@@ -238,30 +238,30 @@ const FAILOVER_ON_5XX = false;
 
 ### 重要注意事项
 
-* **故障转移行为：**&#x200B;如果 Edge Optimize 返回任何错误（4XX 或 5XX 状态代码），或者由于网络出错而请求失败，Worker 就会自动将故障转移到您的源站。 故障转移使用 `EDGE_OPTIMIZE_TARGET_HOST` 作为源域（类似于 Fastly 的 `F_Default_Origin` 或 CloudFront 的 `Default_Origin`）。 故障转移响应包含 `x-edgeoptimize-fo: 1` 头部，可用于监控和调试。
+* **故障转移行为：**&#x200B;如果 Edge Optimize 返回任何错误（4XX 或 5XX 状态代码），或者由于网络出错而请求失败，Worker 就会自动将故障转移到您的源站。故障转移使用 `EDGE_OPTIMIZE_TARGET_HOST` 作为源域（类似于 Fastly 的 `F_Default_Origin` 或 CloudFront 的 `Default_Origin`）。故障转移响应包含 `x-edgeoptimize-fo: 1` 头部，可用于监控和调试。
 
-* **缓存：**&#x200B;默认情况下，Cloudflare 会根据 URL 缓存响应。 由于代理式流量获得的内容与人工流量不同，因此请确保您的缓存配置考虑到这一点。 请考虑使用缓存 API 或缓存头来区分缓存的内容。 `x-edgeoptimize-config` 头部应包含在您的缓存键中。
+* **缓存：**&#x200B;默认情况下，Cloudflare 会根据 URL 缓存响应。由于代理式流量获得的内容与人工流量不同，因此请确保您的缓存配置考虑到这一点。请考虑使用缓存 API 或缓存头来区分缓存的内容。`x-edgeoptimize-config` 头部应包含在您的缓存键中。
 
 * **速率限制：**&#x200B;监控您的 Edge Optimize 使用情况，需要时考虑为代理式流量实施速率限制。
 
-* **测试：**&#x200B;将配置部署到生产环境之前，始终在暂存环境中进行测试。 验证代理式流量和人类流量都按预期运行。 通过模拟 Edge Optimize 错误来测试故障转移行为。
+* **测试：**&#x200B;将配置部署到生产环境之前，始终在暂存环境中进行测试。验证代理式流量和人类流量都按预期运行。通过模拟 Edge Optimize 错误来测试故障转移行为。
 
-* **日志记录：**&#x200B;启用 Cloudflare Workers 日志记录，以监控请求，解决问题。 导航到 **Workers** > **您的 Worker** > **日志**，查看实时日志。 Worker 会记录故障转移事件，用于进行调试。
+* **日志记录：**&#x200B;启用 Cloudflare Workers 日志记录，以监控请求，解决问题。导航到 **Workers** > **您的 Worker** > **日志**，查看实时日志。Worker 会记录故障转移事件，用于进行调试。
 
 ## 故障排除
 
 | 问题 | 可能的原因 | 解决方案 |
 |-------|----------------|----------|
-| 响应中没有 `x-edgeoptimize-request-id` 头部 | Worker 路由不匹配，或用户代理不在代理式机器人列表中。 | 验证您的路由模式是否与请求 URL 匹配。 检查用户代理是否在 `AGENTIC_BOTS` 数组中。 |
-| 来自 Edge Optimize 的 401 或 403 错误 | API 密钥无效或缺失。 | 验证是否在环境变量和密码中正确设置了 `EDGE_OPTIMIZE_API_KEY`。 请联系 Adobe 确认您的 API 密钥为活跃状态。 |
+| 响应中没有 `x-edgeoptimize-request-id` 头部 | Worker 路由不匹配，或用户代理不在代理式机器人列表中。 | 验证您的路由模式是否与请求 URL 匹配。检查用户代理是否在 `AGENTIC_BOTS` 数组中。 |
+| 来自 Edge Optimize 的 401 或 403 错误 | API 密钥无效或缺失。 | 验证是否在环境变量和密码中正确设置了 `EDGE_OPTIMIZE_API_KEY`。请联系 Adobe 确认您的 API 密钥为活跃状态。 |
 | 无限重定向或循环 | 循环保护头未经过正确设置或检查。 | 确保已设置了 `x-edgeoptimize-request` 头部检查。 |
-| 人类流量受到影响 | Worker 路由逻辑过于宽泛。 | 验证用户代理匹配逻辑正确且不区分大小写。 检查 `TARGETED_PATHS` 已正确配置。 |
+| 人类流量受到影响 | Worker 路由逻辑过于宽泛。 | 验证用户代理匹配逻辑正确且不区分大小写。检查 `TARGETED_PATHS` 已正确配置。 |
 | 响应时间慢 | Edge Optimize 后端的网络延迟。 | 第一个请求会发生这个现象；后续请求会缓存在 Edge Optimize 中。 |
-| 响应中的 `x-edgeoptimize-fo: 1` 头部 | Edge Optimize 返回了错误，故障转移到了源站。 | 查看 Cloudflare Workers 日志，了解特定的错误代码。 通过 Adobe 验证 Edge Optimize 服务状态。 |
-| 故障转移不起作用 | 故障转移标志已禁用，或故障转移逻辑中出错。 | 验证 `FAILOVER_ON_4XX` 和 `FAILOVER_ON_5XX` 都已设置为 `true`。 检查 Worker 日志中的错误消息。 |
+| 响应中的 `x-edgeoptimize-fo: 1` 头部 | Edge Optimize 返回了错误，故障转移到了源站。 | 查看 Cloudflare Workers 日志，了解特定的错误代码。通过 Adobe 验证 Edge Optimize 服务状态。 |
+| 故障转移不起作用 | 故障转移标志已禁用，或故障转移逻辑中出错。 | 验证 `FAILOVER_ON_4XX` 和 `FAILOVER_ON_5XX` 都已设置为 `true`。检查 Worker 日志中的错误消息。 |
 | 某些路径未优化 | 路径与目标路径或 HTML 页面模式不匹配。 | 验证路径位于 `TARGETED_PATHS`（如果已指定）并与 HTML 页面正则表达式模式匹配。 |
 | 因主机无效，请求失败 | `EDGE_OPTIMIZE_TARGET_HOST` 包含协议（例如 `https://`）。 | 仅使用不带协议的域名（例如 `example.com`，而不是 `https://example.com`）。 |
-| 故障转移过程中出现 530 错误 | Cloudflare 无法连接到源站，或者故障转移请求的头部无效。 | 确保故障转移功能会移除 Edge Optimize 头部。 验证您的源站可访问并且 DNS 配置正确。 |
+| 故障转移过程中出现 530 错误 | Cloudflare 无法连接到源站，或者故障转移请求的头部无效。 | 确保故障转移功能会移除 Edge Optimize 头部。验证您的源站可访问并且 DNS 配置正确。 |
 
 ## 允许 Optimize at Edge 通过防火墙规则（可选）
 
@@ -296,7 +296,7 @@ curl -svo /dev/null https://www.example.com/page.html \
   --header "user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
 ```
 
-响应&#x200B;**不**&#x200B;应包含 `x-edgeoptimize-request-id` 头部。 页面内容和响应时间应保持与启用 Optimize at Edge 之前时完全相同。
+响应&#x200B;**不**&#x200B;应包含 `x-edgeoptimize-request-id` 头部。页面内容和响应时间应保持与启用 Optimize at Edge 之前时完全相同。
 
 **3. 如何区分这两种场景**
 
@@ -305,7 +305,7 @@ curl -svo /dev/null https://www.example.com/page.html \
 | `x-edgeoptimize-request-id` | 存在——包含唯一的请求 ID | 不存在 |
 | `x-edgeoptimize-fo` | 仅在发生故障转移的情况下存在（值：`1`） | 不存在 |
 
-您还可以在 Adobe Brand Visibility 用户界面中检查流量路由状态。 转到&#x200B;**客户配置**，然后选择&#x200B;**内容传递网络配置**&#x200B;选项卡。
+您还可以在 Adobe Brand Visibility 用户界面中检查流量路由状态。转到&#x200B;**客户配置**，然后选择&#x200B;**内容传递网络配置**&#x200B;选项卡。
 
 ![将优化部署到 AI 代理——已完成](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudflare.png)
 

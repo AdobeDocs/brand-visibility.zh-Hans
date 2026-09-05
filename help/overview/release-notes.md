@@ -1,249 +1,264 @@
 ---
 title: 发行说明
-description: 查看Adobe Brand Visibility的发行说明，包括每个版本的新增功能、增强功能和错误修复。
-source-git-commit: 9ef6b50a0aec5f525f739c384a9d18257e569a4b
+description: 查看 Adobe Brand Visibility 的发行说明，了解每个版本的新功能、增强功能和错误修复。
+autotag-review: '2026-09-04T18:57:21.759Z'
+TQID: 'https://experienceleague.adobe.com/Is6-9GeRsgT-OURiwEVBQw7dktz0DpBGgs4OIrWbUKc'
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: c898dfb2-0885-42fb-b2af-b2d756752646
+  - id: ce425a62-d677-4226-bccd-fea5dcf04388
+  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+topic_v2:
+  - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
+  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
+  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+  - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
+source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
 workflow-type: tm+mt
-source-wordcount: '2044'
-ht-degree: 3%
+source-wordcount: 2044
+ht-degree: 100%
 
 ---
 
 
 # 发行说明
 
-Adobe Brand Visibility将定期更新，包括新增功能、增强功能和错误修复。 请查阅下面的发行说明，了解每个版本中的更改内容。
+Adobe Brand Visibility 会定期更新，推出新功能、增强功能和错误修复。 请查看以下发行说明，了解各个版本中的变更。
 
 ## 2026-08-20
 
 **新增功能：**
 
-* **付款客户的简化提及次数和引用次数量度** — 量度&#x200B;**包含提及次数的回应**&#x200B;和&#x200B;**包含引用次数的回应**&#x200B;已重命名为&#x200B;**提及次数**&#x200B;和&#x200B;**引用次数**。 单个发生次数计数被删除，以支持更简单、基于响应的计数。
+* **面向付费客户的提及次数和引用次数量度简化** — **包含提及内容的响应**&#x200B;以及&#x200B;**包含引用内容的响应**&#x200B;量度现已分别更名为&#x200B;**提及次数**&#x200B;和&#x200B;**引用次数**。 已取消对单次出现情况的计数，改为采用更简洁的基于响应的计数方式。
 
 ## 2026-08-04
 
 **新增功能：**
 
-* **Adobe Brand Visibility现已正式推出** - LLM Optimizer已更名为Adobe Brand Visibility，并具有统一的企业工作流程。 请参阅[Adobe Brand Visibility的新增功能](/help/overview/whats-new.md)。
-* **[AI可见性](/help/dashboards/ai-visibility.md)** — 跨AI 搜索的实时品牌存在感，由Semrush Enterprise AIO数据提供支持，并具有竞争基准测试。
-* **自助品牌和域入门** — 以付费客户管理多个品牌，或以试用用户管理单个域。 请参阅[快速入门](/help/overview/quick-start.md)。
-* **提示策略** — 来自Semrush、Google搜索控制台、合成角色和引用尝试的高影响提示。 请参阅[提示管理](/help/dashboards/prompt-management.md)。
-* **[品牌存在感](/help/dashboards/brand-visibility-overview.md)** — 持续监控声音份额、品牌可见度和Source可见性指标。
-* **[机会Workspace](/help/dashboards/opportunities/opportunity-workspace.md)** — 通过部署跟踪和生命周期管理组织优化策略。
-* **[影响测量引擎](/help/dashboards/opportunities/impact-measurement-engine.md)** — 通过跟踪引用率变化来测量恢复内容可见度优化的有效性。
+* **Adobe Brand Visibility 现已正式发布**— LLM Optimizer 已更名为 Adobe Brand Visibility，并提供统一的企业工作流程。 请参阅 [Adobe Brand Visibility 的新增功能](/help/overview/whats-new.md)。
+* **[AI 可见度](/help/dashboards/ai-visibility.md)** — 基于 Semrush Enterprise AIO 数据，实时呈现 AI 搜索中的品牌存在感，并提供竞争基准分析。
+* **自助式品牌和域引导设置**— 付费客户可管理多个品牌，试用用户则可管理一个域。 请参阅[快速入门](/help/overview/quick-start.md)。
+* **提示词策略**— 提供源自 Semrush、Google Search Console、合成用户画像和引用尝试的高影响力提示词。 请参阅[提示词管理](/help/dashboards/prompt-management.md)。
+* **[品牌存在感](/help/dashboards/brand-visibility-overview.md)** — 持续监测声音份额、品牌可见度和来源可见度量度。
+* **[机会工作区](/help/dashboards/opportunities/opportunity-workspace.md)** — 通过部署跟踪和生命周期管理，统筹优化策略。
+* **[影响衡量引擎](/help/dashboards/opportunities/impact-measurement-engine.md)** — 通过跟踪引用率变化，衡量“恢复内容可见度”优化措施的成效。
 
 ## 2026-08-01
 
 **新增功能：**
 
-* 8月3日宣布推出Adobe Brand Visibility，其中升级了[AI Visibility](/help/dashboards/ai-visibility.md)、Prompt Strategy、品牌存在感指标和[Opportunity Workspace](/help/dashboards/opportunities/opportunity-workspace.md)功能。
+* 8 月 3 日宣布推出 Adobe Brand Visibility，并升级了 [AI 可见度](/help/dashboards/ai-visibility.md)、提示词策略、品牌存在感量度和[机会工作区](/help/dashboards/opportunities/opportunity-workspace.md)功能。
 
 ## 2026-06-05
 
 **新增功能：**
 
-* **[引荐流量](/help/dashboards/referral-traffic.md)分析增强功能** — 模型和平台更改现在通过垂直标记和悬停工具提示可视化，包括5月7日ChatGPT链接更新的标记。
-* **[在Edge中优化](/help/dashboards/optimize-at-edge/overview.md)： Claude支持** — 内容优化工作流现在支持Claude模型。
-* **CDN登录增强** — 使用一键登录，扩展了对[AEM Cloud Service Managed CDN](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md)的Fastly支持，该支持具有受WAF保护的域。
+* **[引荐流量](/help/dashboards/referral-traffic.md)洞察增强功能** — 现可通过垂直标记和悬停工具提示直观显示模型和平台变更，其中包括 5 月 7 日 ChatGPT 链接更新的标记。
+* **[Edge 端优化](/help/dashboards/optimize-at-edge/overview.md)：支持 Claude** — 内容优化工作流程现已支持 Claude 模型。
+* **内容传递网络引导设置增强功能** — 已扩展对 [AEM Cloud Service 托管内容传递网络](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md)中受 WAF 保护域名的 Fastly 支持，并提供一键式引导设置。
 
 ## 2026-05-22
 
 **新增功能：**
 
-* **预览模式增强功能** — 锁定了[个机会](/help/dashboards/opportunities-overview.md)显示所有机会类型的体验预览。
-* **PDF导出扩展** - PDF导出现在可用于[Reddit](/help/dashboards/opportunities/reddit-sentiment-analysis.md)、[YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md)和[已引用分析](/help/dashboards/opportunities/cited-sentiment-analysis.md)机会。
-* **提示策略核对清单** — 五步引导式设置，涵盖CDN、Google Search Console、Web分析、手动提示上传和提示建议。 请参阅[快速入门](/help/overview/quick-start.md)。
-* **[客户配置](/help/dashboards/customer-configuration.md)改进** — 在CSV上传期间自动添加品牌、执行新的CSV预览步骤，以及为[BYOCDN日志转发](/help/overview/log-forwarding/log-forwarding-overview.md)选择AWS地区。
+* **预览模式增强功能** — 已锁定的[机会](/help/dashboards/opportunities-overview.md)现在可显示所有机会类型的体验预览。
+* **PDF 导出扩展** — 现在可为 [Reddit](/help/dashboards/opportunities/reddit-sentiment-analysis.md)、[YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md) 和[引用分析](/help/dashboards/opportunities/cited-sentiment-analysis.md)机会导出 PDF。
+* **提示词策略核对清单** — 提供五步式引导设置，涵盖内容传递网络、Google Search Console、Web 分析、手动上传提示词和提示词建议。 请参阅[快速入门](/help/overview/quick-start.md)。
+* **[客户配置](/help/dashboards/customer-configuration.md)改进** — 在上传 CSV 期间自动添加品牌市场，新增 CSV 预览步骤，并可为 [BYOCDN 日志转发](/help/overview/log-forwarding/log-forwarding-overview.md)选择 AWS 区域。
 
 ## 2026-05-09
 
 **新增功能：**
 
-* **[Google Analytics集成](/help/dashboards/google-analytics-integration.md)** — 现在通常可用于付费客户衡量[引荐流量](/help/dashboards/referral-traffic.md)。
-* **[品牌存在感](/help/dashboards/brand-visibility-overview.md)增强功能** -情绪移动器现在包含一个“区域”列，将按指标值对分析表重新排序，过滤市场横向图例，并可视化数据中断周期。
-* **[机会](/help/dashboards/opportunities-overview.md)： CSV导出** — 导出按URL和用户代理分组的4xx/5xx/403错误机会数据。
+* **[Google Analytics 集成](/help/dashboards/google-analytics-integration.md)** — 现已面向付费客户正式发布，可用于衡量[引荐流量](/help/dashboards/referral-traffic.md)。
+* **[品牌存在感](/help/dashboards/brand-visibility-overview.md)增强功能** — “情感变化”现包含“区域”列；洞察表已按量度值重新排序；“市场格局”图例现支持筛选；并可直观显示数据中断时段。
+* **[机会](/help/dashboards/opportunities-overview.md)：CSV 导出** — 可按 URL 和用户代理分组导出 4xx/5xx/403 错误机会数据。
 
 ## 2026-04-25
 
 **新增功能：**
 
-* **以品牌为中心的体验增强功能** — 具有可排序列的品牌的列表视图、具有搜索和内联编辑功能的类别管理，以及经过改进的主URL选择和载入向导。 查看[以品牌为中心的体验](/help/overview/quick-start.md#brand-centric-experience)。
-* **[代理流量](/help/dashboards/agentic-traffic.md)支持** — 已扩展机器人分类以包含OAI-AdsBot和Google操作代理变体。
-* **在Edge中为Adobe托管的CDN进行优化** — 现在，在UI中为[AEM Cloud Service Fastly CDN](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md)客户提供了一键式设置。
-* **适用于[在Edge](/help/dashboards/optimize-at-edge/overview.md)验证器上优化的Chrome扩展** — 已发布扩展以验证路由、检查故障转移标头和验证绕过人为流量。
-* **AI Content Visibility Checker** — 更新了扩展，更清晰的操作路径、引导式后续步骤、可下载的报告和可共享的分析。
-* **[Wikipedia Opportunity](/help/dashboards/opportunities/wikipedia-analysis.md)** — 将推荐导出为具有性能基准和视觉指示器的结构化PDF。
+* **以品牌为中心的体验增强功能**— 提供带可排序列的品牌列表视图、支持搜索和内联编辑的类别管理功能，以及改进后的主 URL 选择功能和引导设置向导。 请参阅[以品牌为中心的体验](/help/overview/quick-start.md#brand-centric-experience)。
+* 支持&#x200B;**[代理式流量](/help/dashboards/agentic-traffic.md)**— 机器人分类体系已扩展，纳入 OAI-AdsBot 和 Google 操作代理的各种变体。
+* **适用于 Adobe 托管内容传递网络的 Edge 端优化** — [AEM Cloud Service Fastly 内容传递网络](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md)客户现在可在 UI 中使用一键式设置。
+* **适用于 [Edge 端优化](/help/dashboards/optimize-at-edge/overview.md)验证器的 Chrome 扩展** — 已发布扩展，可用于验证路由、检查故障转移标头，以及验证是否绕过人工流量。
+* **AI Content Visibility Checker** — 已更新扩展，提供更清晰的操作路径、后续步骤指引、可下载的报告和可共享的洞察。
+* **[Wikipedia 机会](/help/dashboards/opportunities/wikipedia-analysis.md)** — 可将建议导出为结构化 PDF，其中包含绩效基准和可视化指标。
 
 **错误修复：**
 
-* 修复了自有品牌引用计数去重并在[品牌存在感](/help/dashboards/brand-visibility-overview.md)中显示。
-* 修复了[客户配置](/help/dashboards/customer-configuration.md)中品牌别名和主题名称中非ASCII字符的处理。
+* 修复了[品牌存在感](/help/dashboards/brand-visibility-overview.md)中自有品牌引用次数的重复数据删除和显示问题。
+* 修复了[客户配置](/help/dashboards/customer-configuration.md)中品牌别名和主题名称对非 ASCII 字符的处理问题。
 
 ## 2026-04-03
 
 **新增功能：**
 
-* **以品牌为中心的体验 — 现已正式提供** — 新客户默认使用具有载入驱动设置的品牌优先UI。 查看[以品牌为中心的体验](/help/overview/quick-start.md#brand-centric-experience)。
-* **[Adobe Analytics集成](/help/dashboards/adobe-analytics-integration.md) — 现已正式可用** — 付费客户可以连接Adobe Analytics以衡量引荐流量和业务影响。
-* **已更新试用体验** — 用于为一个机会类型跨10个URL部署优化的引导式路径；对于付款客户，其他机会将变得模糊。 请参阅[快速入门](/help/overview/quick-start.md)。
-* **通知** — 在优化上线时，应用内铃铛通知会提醒您。
+* **以品牌为中心的体验现已正式发布** — 新客户默认使用以品牌为先的 UI，并通过引导设置完成配置。 请参阅[以品牌为中心的体验](/help/overview/quick-start.md#brand-centric-experience)。
+* **[Adobe Analytics 集成](/help/dashboards/adobe-analytics-integration.md) — 现已正式发布** — 付费客户可连接 Adobe Analytics，以衡量引荐流量和业务影响。
+* **更新后的试用体验** — 针对一种机会类型，提供跨 10 个 URL 部署优化的引导路径；付费客户的其他机会将以模糊形式显示。 请参阅[快速入门](/help/overview/quick-start.md)。
+* **通知** — 优化上线时，应用程序内的铃铛通知会提醒您。
 
 ## 2026-03-14
 
 **新增功能：**
 
-* **CDN配置重新设计** — 支持暂存和生产环境的模块化任务卡布局。 请参阅[BYOCDN日志转发概述](/help/overview/log-forwarding/log-forwarding-overview.md)。
-* **[品牌存在感](/help/dashboards/brand-visibility-overview.md)增强功能** — 包含聚合见解、封闭用户意图列和改进的声音份额过滤的多选主题过滤。
-* **地区和平台支持** — 已添加阿联酋和科威特地区支持。
+* **内容传递网络配置重新设计** — 采用模块化任务卡片布局，并支持暂存环境和生产环境。 请参阅 [BYOCDN 日志转发概述](/help/overview/log-forwarding/log-forwarding-overview.md)。
+* **[品牌存在感](/help/dashboards/brand-visibility-overview.md)增强功能** — 支持多选主题筛选和汇总洞察，新增受限的“用户意图”列，并改进了“声音份额”筛选功能。
+* **区域和平台支持** — 新增对阿拉伯联合酋长国和科威特地区的支持。
 
 ## 2026-03-06
 
 **新增功能：**
 
-* **概述进度横幅** — 包含完成跟踪和引导式步骤流的五步入门横幅。 请参阅[快速入门](/help/overview/quick-start.md)。
-* **Google搜索控制台提示表重新设计** — 通过批量“添加选择”和“忽略选择”操作勾选复选框。 请参阅[提示管理](/help/dashboards/prompt-management.md)。
-* Adobe Experience Cloud中的&#x200B;**LLM Optimizer图标** — 为支付客户的轻松访问添加了一个新图标。
+* **概述进度横幅** — 提供五步式引导设置横幅，支持完成情况跟踪和分步引导流程。 请参阅[快速入门](/help/overview/quick-start.md)。
+* **Google 搜索控制台提示词表重新设计** — 支持通过复选框进行选择，并可批量执行“添加所选内容”和“忽略所选内容”操作。 请参阅[提示词管理](/help/dashboards/prompt-management.md)。
+* **Adobe Experience Cloud 中的 LLM Optimizer 图标** — 新增图标，便于付费客户快速访问。
 
 ## 2026-03-03
 
 **新增功能：**
 
-* **市场扩展（香港）** — 香港已添加到国家/地区代码图以进行市场选择。
-* **统一热门程度模型支持** — 人工智能提示和人工提示现在都使用基于LLM的热门程度估计，并改进了工具提示。 查看要跟踪的类别、主题、提示和其他的[最佳实践](/help/overview/best-practices-topics-prompts.md)。
-* **Markdown筛选器支持** — 添加了.md内容类型筛选，在[URL检查器](/help/dashboards/url-inspector.md)中改进了URL扩展名检测。
-* **工具提示增强功能** — 截断的名称和列标题现在会在悬停时显示全文。
+* **市场扩展（中国香港特别行政区）** — 市场选择时的国家/地区代码映射中现已添加中国香港特别行政区。
+* **统一的热度模型支持** — AI 提示词和人工提示词现在均采用基于 LLM 的热度估算，并改进了工具提示。 请参阅[类别、主题、提示词和其他要跟踪项的最佳做法](/help/overview/best-practices-topics-prompts.md)。
+* **Markdown 筛选支持** — [URL 检查器](/help/dashboards/url-inspector.md)现已支持按 .md 内容类型筛选，并改进了 URL 扩展名检测功能。
+* **工具提示增强功能** — 将鼠标悬停在被截断的名称和列标题上时，现在会显示完整文本。
 
 ## 2026-02-21
 
 **新增功能：**
 
-* **LLMO University** — 一个精选的视频库，用于了解Adobe Brand Visibility功能和地理位置最佳实践。 请参阅[最佳实践](/help/tutorials/best-practices.md)。
-* **引文可读性横幅** — “概述”页面现在显示AI模型的内容可读性，其中包含[恢复内容可见度](/help/dashboards/opportunities/recover-content-visibility.md) call-to-action。
-* **机会建议改进** — 一致的摘要排序、可选的常见问题建议、更正的Wikipedia警告，以及替换可访问性分数的优化复选标记。 查看[机会概述](/help/dashboards/opportunities-overview.md)。
+* **LLMO University** — 精选视频库，帮助您学习 Adobe Brand Visibility 功能和 GEO 最佳做法。 请参阅[最佳做法](/help/tutorials/best-practices.md)。
+* **引用可读性横幅** — “概述”页面现在会显示内容对 AI 模型的可读性，并提供[恢复内容可见度](/help/dashboards/opportunities/recover-content-visibility.md)行动号召。
+* **机会建议改进** — 统一摘要排序、可选择的 FAQ 建议、已修正的 Wikipedia 警告，以及用于取代可引用性评分的“已优化”复选标记。 请参阅[机会概述](/help/dashboards/opportunities-overview.md)。
 
 **错误修复：**
 
-* 修复了在应用过滤器时[URL检查器](/help/dashboards/url-inspector.md) Market列消失的问题。
-* 修复了[引荐流量](/help/dashboards/referral-traffic.md)中浏览器缩放为110%时的无限刷新循环。
-* 修复了加载期间CDN配置面板中的可视闪存。 请参阅[BYOCDN日志转发概述](/help/overview/log-forwarding/log-forwarding-overview.md)。
+* 修复了在 [URL 检查器](/help/dashboards/url-inspector.md)中应用筛选条件时，“市场”列消失的问题。
+* 修复了浏览器缩放比例为 110% 时，[引荐流量](/help/dashboards/referral-traffic.md)中出现无限刷新循环的问题。
+* 修复了内容传递网络配置面板在加载期间出现视觉闪烁的问题。 请参阅 [BYOCDN 日志转发概述](/help/overview/log-forwarding/log-forwarding-overview.md)。
 
 ## 2026-02-16
 
 **新增功能：**
 
-* **Google搜索控制台集成 — 现已正式可用** — 与Google搜索控制台直接集成，以根据搜索查询获取建议的提示。 查看要跟踪的类别、主题、提示和其他的[最佳实践](/help/overview/best-practices-topics-prompts.md)。
-* **忽略来自Google Search Console的建议提示** — 将Google Search Console建议的提示标记为已忽略，以集中您的工作区。 请参阅[提示管理](/help/dashboards/prompt-management.md)。
-* **全局(WW)区域支持更新** — 全局区域配置现在自动默认为美国区域。
-* CDN日志转发的&#x200B;**S3凭据轮换** - Fastly和Akamai CDN用户可以直接从[客户配置](/help/dashboards/customer-configuration.md)轮换S3凭据。
+* **Google 搜索控制台集成现已正式发布** — 可直接集成 Google Search Console，并根据搜索查询提供提示词建议。 请参阅[类别、主题、提示词和其他要跟踪项的最佳做法](/help/overview/best-practices-topics-prompts.md)。
+* **忽略来自 Google Search Console 的提示词建议** — 可将 Google Search Console 建议的提示词标记为“已忽略”，让工作区更专注于相关内容。 请参阅[提示词管理](/help/dashboards/prompt-management.md)。
+* **全球 (WW) 区域支持更新** — 全球区域配置现在会自动默认为美国区域。
+* **用于内容传递网络日志转发的 S3 凭据轮换** — Fastly 和 Akamai 内容传递网络用户现在可直接在[客户配置](/help/dashboards/customer-configuration.md)中轮换 S3 凭据。
 
 **错误修复：**
 
-* 修复了[URL检查器](/help/dashboards/url-inspector.md)过滤应用程序以过滤引用的域数据。
-* 修复了Flex容器中的[品牌存在感](/help/dashboards/brand-visibility-overview.md)市场徽章截止问题。
-* 解决了具有大品牌存在感数据集的[概述](/help/dashboards/dashboards-overview.md)页面上的栈栈溢出错误。
+* 修复了 [URL 检查器](/help/dashboards/url-inspector.md)中筛选条件未正确应用于被引用域数据的问题。
+* 修复了[品牌存在感](/help/dashboards/brand-visibility-overview.md)中“市场”徽章在弹性容器内被截断的问题。
+* 解决了在处理大型品牌存在感数据集时，[概述](/help/dashboards/dashboards-overview.md)页面发生堆栈溢出的问题。
 
 ## 2026-02-07
 
 **新增功能：**
 
-* **包含关键量度的每周电子邮件摘要** — 一个可选的每周摘要，其中突出显示了关键的Adobe Brand Visibility量度。
-* **产品内小型视频教程** — 为快速学习而在整个产品中添加了上下文视频。
-* **用户界面术语更新：“地区”更新为“市场”** — 更新了整个UI中的术语。
-* **自动CDN配置检查** — 使用引导式建议验证页面访问阻止。 请参阅[BYOCDN日志转发概述](/help/overview/log-forwarding/log-forwarding-overview.md)。
-* **更智能的LLM引荐流量类型筛选** — 筛选器现在可根据可用数据进行动态调整。 查看[引荐流量](/help/dashboards/referral-traffic.md)。
-* **适用于[引荐流量](/help/dashboards/referral-traffic.md)**&#x200B;的上下文帮助工具提示 — 添加了内联帮助工具提示以便快速解释。
-* **新的Wikipedia分析体验（异地优化）** — 用于提高Wikipedia存在的专用UI，包含文章详细信息、市场比较和建议选项卡。 请参阅[Wikipedia分析](/help/dashboards/opportunities/wikipedia-analysis.md)。
-* **基本访问控制（仅限付费客户）** — 使用IMS用户配置文件的访问控制，付费客户可请求使用该访问控制。 请参阅[访问控制](/help/dashboards/access-control.md)。
+* **包含关键量度的每周电子邮件摘要** — 可选的每周摘要，重点展示 Adobe Brand Visibility 的关键量度。
+* **产品内短视频教程** — 在产品的各个位置添加了上下文相关的视频，帮助您快速学习。
+* **UI 术语更新：“区域”改为“市场”** — 已更新整个 UI 中的相关术语。
+* **自动内容传递网络配置检查** — 可验证页面访问是否被阻止，并提供引导式建议。 请参阅 [BYOCDN 日志转发概述](/help/overview/log-forwarding/log-forwarding-overview.md)。
+* **适用于 LLM 引荐流量的智能设备类型筛选** — 筛选条件现在会根据可用数据动态调整。 请参阅[引荐流量](/help/dashboards/referral-traffic.md)。
+* **适用于[引荐流量](/help/dashboards/referral-traffic.md)**&#x200B;的上下文帮助工具提示 — 新增内联帮助工具提示，可提供快速说明。
+* **全新的 Wikipedia 分析体验（站外优化）** — 提供专用 UI，用于提升在 Wikipedia 上的影响力，其中包含“文章详细信息”、“市场比较”和“建议”选项卡。 请参阅 [Wikipedia 分析](/help/dashboards/opportunities/wikipedia-analysis.md)。
+* **基本访问控制（仅限付费客户）** — 使用 IMS 用户配置文件实施访问控制，付费客户可按需申请使用。 请参阅[访问控制](/help/dashboards/access-control.md)。
 
 ## 2026-01-23
 
 **新增功能：**
 
-* **台湾地区对类别的支持** — 类别现在支持台湾作为可选地区。
-* **LLM友好型摘要机会的AI生成的内容** - [添加LLM友好型摘要](/help/dashboards/opportunities/add-llm-friendly-summaries.md)机会现在包含AI生成的摘要建议以供审阅和编辑。
-* **产品内“新增功能”对话框** — 发布发行说明时将显示一个对话框，通知用户新增功能。 请参阅[Adobe Brand Visibility的新增功能](/help/overview/whats-new.md)。
-* **已改进自定义周选择** — 多选选择器，随着历史数据覆盖范围的扩展，可以更轻松地选择日期。
+* **类别支持台湾地区** — 类别现在支持将台湾地区作为可选择的地区。
+* **“LLM 友好型摘要”机会的 AI 生成内容** — [添加 LLM 友好型摘要](/help/dashboards/opportunities/add-llm-friendly-summaries.md)机会现在包含由 AI 生成的摘要建议，供您审核和编辑。
+* **产品内“新增功能”对话框** — 发布发行说明时会显示对话框，通知用户新功能。 请参阅 [Adobe Brand Visibility 的新增功能](/help/overview/whats-new.md)。
+* **改进的自定义周选择功能** — 随着历史数据覆盖范围不断扩大，现提供多选选取器，方便选择日期。
 
 ## 2026-01-06
 
 **新增功能：**
 
-* **提示库下载功能现已可用** — 根据与行业专家进行的研究以及对6,000多个客户的分析，从[客户配置](/help/dashboards/customer-configuration.md)页面下载精选的提示库。
-* **URL级优化机会** - [URL检查器](/help/dashboards/url-inspector.md)包含优化机会的URL中的视觉指示器，以及URL详细信息对话框可提供更深入的见解。
-* **增强的“其他BYOCDN”入门** — 扩展了对任何客户CDN配置的支持。 查看[其他（手动上传）](/help/overview/log-forwarding/other.md)。
-* URL详细信息中的&#x200B;**执行计数** — 在[URL检查器](/help/dashboards/url-inspector.md) URL详细信息对话框中查看主题和提示的执行计数。
-* **独特代理在[代理流量](/help/dashboards/agentic-traffic.md)分析**&#x200B;中 — 新的“独特代理”列通过弹出框显示代理计数和名称。
-* 德国&#x200B;**Google AI模式支持** - [品牌存在感](/help/dashboards/brand-visibility-overview.md)跟踪现在包括德国Google AI模式支持。
-* **增强的品牌存在感导出** — 数据分析导出现在包含可见度分数、提及次数和自有品牌引用的趋势数据。 请参阅[品牌可见度概述](/help/dashboards/brand-visibility-overview.md)。
-* **已添加主题基本信息弹出框** — 弹出框说明了主题为何以特定方式受欢迎或分类。 请参阅[提示管理](/help/dashboards/prompt-management.md)。
+* **提示词库现已可供下载** — 您可从[客户配置](/help/dashboards/customer-configuration.md)页面下载精选提示词库；该提示词库基于与行业专家开展的研究以及对 6,000 多名客户的分析而编制。
+* **URL 级优化机会** — [URL 检查器](/help/dashboards/url-inspector.md)中的可视化指标会突出显示存在优化机会的 URL，而“URL 详细信息”对话框可提供更深入的洞察。
+* **增强型“其他 BYOCDN”引导设置** — 已扩展支持范围，适用于任何客户内容传递网络配置。 请参阅[其他（手动上传）](/help/overview/log-forwarding/other.md)。
+* **URL 详细信息中的执行次数** — 您可以在 [URL 检查器](/help/dashboards/url-inspector.md)的“URL 详细信息”对话框中查看主题和提示词的执行次数。
+* **[代理式流量](/help/dashboards/agentic-traffic.md)洞察中的唯一代理** — 新增“唯一代理”列，通过弹出窗口显示代理数量和名称。
+* **Google AI Mode 在德国的支持** — [品牌存在感](/help/dashboards/brand-visibility-overview.md)跟踪现已涵盖 Google AI Mode 在德国的支持情况。
+* **增强型品牌存在感导出** — “数据洞察”导出现在包含可见度分数、提及次数和自有品牌引用的趋势数据。 请参阅[品牌可见度概述](/help/dashboards/brand-visibility-overview.md)。
+* **新增主题依据弹出窗口** — 弹出窗口会说明主题为何热门，或者为何以特定方式分类。 请参阅[提示词管理](/help/dashboards/prompt-management.md)。
 
 ## 2025-12-15
 
 **新增功能：**
 
-* **引用的域insight** - [URL检查器](/help/dashboards/url-inspector.md)中的新insight将引用汇总到域级别，以识别影响品牌叙述的外部域。
+* **被引用域洞察** — [URL 检查器](/help/dashboards/url-inspector.md)中新增的洞察会将引用汇总至域级别，以识别影响您品牌叙事的外部域。
 
 ## 2025-12-03
 
 **新增功能：**
 
-* **引用尝试insight** — 适用于拥有的URL，显示LLM何时获取页面作为潜在源；不包括训练机器人流量。 请参阅[引用尝试](/help/dashboards/citation-attempt.md)。
-* **代理流量筛选** — 您现在可以按[代理流量](/help/dashboards/agentic-traffic.md)中的媒体提取器和操作代理进行筛选。 操作代理点击指示任务尝试，媒体获取器检索可视资产。
-* **提示执行总数** — 显示在[URL检查器](/help/dashboards/url-inspector.md) URL详细信息对话框中，在主题级别汇总执行计数。
+* **引用尝试洞察** — 适用于自有 URL，可显示 LLM 何时将页面提取为潜在来源；不包括训练机器人流量。 请参阅[引用尝试](/help/dashboards/citation-attempt.md)。
+* **代理式流量筛选** — 您现在可以在[代理式流量](/help/dashboards/agentic-traffic.md)中按媒体抓取器和操作代理进行筛选。 操作代理命中表示任务尝试，媒体抓取器则会检索视觉资源。
+* **提示词执行总次数** — 显示在 [URL 检查器](/help/dashboards/url-inspector.md)的“URL 详细信息”对话框中，并在主题级别提供汇总执行次数。
 
 ## 2025-12-01
 
 **新增功能：**
 
-* **[客户配置](/help/dashboards/customer-configuration.md)审核跟踪** — 所有条目的完整时间戳和用户归因。
-* **类别和品牌别名编辑** — 在[客户配置](/help/dashboards/customer-configuration.md)中编辑现有类别和品牌别名，以获得更大的灵活性。
-* **可视化更改指示器** — 蓝点突出显示新添加或修改的提示、类别、品牌别名和其他品牌。
-* **市场比较图增强** — 在[客户配置](/help/dashboards/customer-configuration.md)中配置的其他品牌现在可在市场比较图中选择。
-* **LLM可读性列** — 已添加到[代理流量](/help/dashboards/agentic-traffic.md)视图中的URL性能分析以显示对机器人的页面内容可见度。
+* **[客户配置](/help/dashboards/customer-configuration.md)审计跟踪** — 为所有条目提供完整的时间戳和用户归属信息。
+* **类别和品牌别名编辑** — 可在[客户配置](/help/dashboards/customer-configuration.md)中编辑现有类别和品牌别名，提高灵活性。
+* **可视化变更指示器** — 蓝点会突出显示新添加或修改的提示词、类别、品牌别名和其他品牌。
+* **市场比较图表增强功能** — 现在可在“市场比较”图表中选择[客户配置](/help/dashboards/customer-configuration.md)中配置的其他品牌。
+* **LLM 可读性列** — 已添加到[代理式流量](/help/dashboards/agentic-traffic.md)视图中的“URL 性能分析”，用于显示页面内容对机器人的可见度。
 
 ## 2025-11-24
 
 **新增功能：**
 
-* **[概述](/help/dashboards/dashboards-overview.md)页面** — 具有直接导航的高级分析视图；可共享并可导出到PDF。
-* **[客户配置](/help/dashboards/customer-configuration.md)增强功能** — 将所有提示（用户添加和自动生成）显示为集中化的主题和提示跟踪。
-* **聚合的提示执行** — 显示在主题级别，可更清楚地查看经常执行的主题。 请参阅[提示管理](/help/dashboards/prompt-management.md)。
-* **辅助功能改进** — 进行了多项增强功能以提高辅助功能。
+* **[概述](/help/dashboards/dashboards-overview.md)页面** — 提供高层级洞察视图和直接导航功能；支持共享和导出为 PDF。
+* **[客户配置](/help/dashboards/customer-configuration.md)增强功能** — 以集中式主题和提示词跟踪的形式显示所有提示词（用户添加和自动生成）。
+* **汇总提示词执行次数** — 在主题级别显示，以便更清晰地查看经常执行的主题。 请参阅[提示词管理](/help/dashboards/prompt-management.md)。
+* **辅助功能改进** — 已实施多项增强措施，以改善辅助功能。
 
 ## 2025-11-14
 
 **新增功能：**
 
-* **已改进登录体验** — 用于轻松切换的应用程序内IMS组织选择器。
-* **在[客户配置](/help/dashboards/customer-configuration.md)**&#x200B;上自动刷新 — 显示新用户引导期间生成的类别。
-* **主题和提示计数** — 已添加到数据分析表中每个主题的主题过滤器和提示计数。 请参阅[提示管理](/help/dashboards/prompt-management.md)。
-* **[代理流量](/help/dashboards/agentic-traffic.md)分析** — 全局趋势视图已添加到代理流量趋势图中，以便与全局趋势进行比较。
-* **用户代理筛选器** — 已添加到[代理流量](/help/dashboards/agentic-traffic.md)，以进行更深入的流量源分析。
-* 导出结果中的&#x200B;**独特代理** — 更清楚地了解[代理流量](/help/dashboards/agentic-traffic.md)中点击每个URL的独特代理。
+* **改进的登录体验** — 提供应用程序内 IMS 组织选择器，方便您切换组织。
+* **[客户配置](/help/dashboards/customer-configuration.md)**&#x200B;中的自动刷新 — 在引导设置期间显示生成的类别。
+* **主题和提示词计数** — 已在“数据洞察”表中添加主题筛选器，并显示每个主题的提示词数量。 请参阅[提示词管理](/help/dashboards/prompt-management.md)。
+* **[代理式流量洞察](/help/dashboards/agentic-traffic.md)** — “代理式流量趋势”图表新增“全球趋势”视图，可用于与全球趋势进行比较。
+* **用户代理过滤器** — 已添加到[代理式流量](/help/dashboards/agentic-traffic.md)，可用于更深入地分析流量来源。
+* **导出结果中的唯一代理** — 可更清晰地了解[代理式流量](/help/dashboards/agentic-traffic.md)中访问每个 URL 的唯一代理。
 
 **错误修复：**
 
-* 修复了消失图表时的移动呈现问题。
-* 修复了可能会产生错误执行数据的特定于平台的查询缓存。
+* 修复了移动设备上的图表消失渲染问题。
+* 修复了特定于平台的查询缓存可能导致执行数据不正确的问题。
 
 ## 2025-10-30
 
 **新增功能：**
 
-* **[品牌存在感](/help/dashboards/brand-visibility-overview.md)** — 现在，人工智能生成的提示在网站新用户引导期间可用，并在现有网站的下一个执行周期中自动生成。
-* **[代理流量](/help/dashboards/agentic-traffic.md)分析** — 代理流量趋势图中的全局趋势视图允许与全局趋势进行品牌比较。
-* **[客户配置](/help/dashboards/customer-configuration.md)** — 在创建类别时映射精确的URL或URL前缀。
+* **[品牌存在感](/help/dashboards/brand-visibility-overview.md)** — 网站引导设置期间现可使用 AI 生成的提示词；对于现有网站，则会在下一个执行周期自动生成提示词。
+* **[代理式流量](/help/dashboards/agentic-traffic.md)洞察** — “代理式流量趋势”图表中的“全球趋势”视图支持将品牌与全球趋势进行比较。
+* **[客户配置](/help/dashboards/customer-configuration.md)** — 创建类别时，可映射精确 URL 或 URL 前缀。
 
 **错误修复：**
 
-* 修复了CSV导入和导出中的提示编码问题，以确保完全支持字符。
+* 修复了提示词 CSV 导入和导出中的编码问题，以确保全面支持各种字符。
 
 ## 2025-10-14
 
-**常规可用性：**
+**正式发布：**
 
-* **Adobe LLM Optimizer** — 用于了解和提高AI支持搜索中品牌可见度的通用可用性公告。 请参阅[Adobe Brand Visibility概述](/help/overview/overview.md)。
-* **[品牌存在感](/help/dashboards/brand-visibility-overview.md)** — 通过提及次数、引用次数、情绪和声音份额见解来跟踪LLM中的品牌外观。
-* **[代理](/help/dashboards/agentic-traffic.md)和[引荐流量](/help/dashboards/referral-traffic.md)分析** — 了解LLM与您的内容的交互以及引用如何推动用户访问。
-* **[URL检查器](/help/dashboards/url-inspector.md)** — 分析AI驱动的搜索和竞争引文可见性中的页面性能。
-* **[优化机会](/help/dashboards/opportunities-overview.md)** — 用于提升品牌可见度的规范性建议。
-* **[Collaboration](/help/dashboards/collaboration.md)** — 邀请队友并将见解导出为CSV，以进行更深入的分析。
+* **Adobe LLM Optimizer** — 正式发布，可帮助您了解并提升品牌在 AI 驱动搜索中的可见度。 请参阅 [Adobe Brand Visibility 概述](/help/overview/overview.md)。
+* **[品牌存在感](/help/dashboards/brand-visibility-overview.md)** — 通过提及、引用、情感和声音份额洞察，跟踪品牌在各 LLM 中的呈现情况。
+* **[代理式流量](/help/dashboards/agentic-traffic.md)和[引荐流量](/help/dashboards/referral-traffic.md)洞察** — 了解 LLM 如何与您的内容交互，以及引用如何推动用户访问。
+* **[URL 检查器](/help/dashboards/url-inspector.md)** — 分析页面在 AI 驱动搜索中的表现以及在竞争性引用中的可见度。
+* **[优化机会](/help/dashboards/opportunities-overview.md)** — 提供明确的建议，帮助提升品牌可见度。
+* **[协作](/help/dashboards/collaboration.md)** — 邀请团队成员，并将洞察导出为 CSV，以进行更深入的分析。

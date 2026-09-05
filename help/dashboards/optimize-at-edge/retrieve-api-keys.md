@@ -18,7 +18,7 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 332
 ht-degree: 100%
 
@@ -27,7 +27,7 @@ ht-degree: 100%
 
 # 检索您的 API 密钥
 
-配置内容传递网络之前，请先从 Adobe Brand Visibility 用户界面获取 Edge Optimize API 密钥。 实时流量需要&#x200B;**生产** API 密钥。 或者，您也可以先检索&#x200B;**暂存** API 密钥，先在一个暂存主机名上测试路由。
+配置内容传递网络之前，请先从 Adobe Brand Visibility 用户界面获取 Edge Optimize API 密钥。实时流量需要&#x200B;**生产** API 密钥。或者，您也可以先检索&#x200B;**暂存** API 密钥，先在一个暂存主机名上测试路由。
 
 ## 生产 API 密钥
 
@@ -35,7 +35,7 @@ ht-degree: 100%
 
    ![品牌管理——内容传递网络日志转发](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
-2. 找到&#x200B;**将优化部署到 AI 代理**&#x200B;部分。 点击&#x200B;**启用**&#x200B;按钮。
+2. 找到&#x200B;**将优化部署到 AI 代理**&#x200B;部分。点击&#x200B;**启用**&#x200B;按钮。
 
    ![将优化部署到 AI 代理——待处理](/help/assets/optimize-at-edge/cs-fastly-enable-button.png)
 
@@ -43,12 +43,12 @@ ht-degree: 100%
 
    ![启用优化引擎确认对话框](/help/assets/optimize-at-edge/byocdn-enable-optimization-engine-dialog.png)
 
-4. 选择&#x200B;**查看详细信息**。 在&#x200B;**部署优化详细信息**&#x200B;对话框中，复制&#x200B;**生产 API 密钥**（使用字段旁边的&#x200B;**复制**）。
+4. 选择&#x200B;**查看详细信息**。在&#x200B;**部署优化详细信息**&#x200B;对话框中，复制&#x200B;**生产 API 密钥**（使用字段旁边的&#x200B;**复制**）。
 
    ![部署优化详细信息中的生产 API 密钥](/help/assets/optimize-at-edge/byocdn-production-api-key-details.png)
 
    >[!NOTE]
-   >对话框可能会显示设置未完成。 在路由验证完成之前，这是正常的。您仍然可以复制 API 密钥，使您的 IT 或内容传递网络团队可以完成配置。
+   >对话框可能会显示设置未完成。在路由验证完成之前，这是正常的。您仍然可以复制 API 密钥，使您的 IT 或内容传递网络团队可以完成配置。
 
 如果您在上述步骤中需要任何帮助，请联系您的 Adobe 帐户团队或 `abv-at-edge@adobe.com`。
 
@@ -59,7 +59,7 @@ ht-degree: 100%
 **要求**
 
 * 暂存主机名必须位于与生产环境&#x200B;**相同的可注册域**&#x200B;上（例如在生产是 `https://www.example.com` 的情况下：`https://staging.example.com`）。
-* 每个网站只能有&#x200B;**一个**&#x200B;暂存域。 保存后，只有联系 Adobe 才能对其进行更改。
+* 每个网站只能有&#x200B;**一个**&#x200B;暂存域。保存后，只有联系 Adobe 才能对其进行更改。
 
 **步骤**
 
