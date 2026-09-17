@@ -283,4 +283,4 @@ CARDS
 
 >[!NOTE]
 >
->有关AI答案中的AI 搜索和收入品牌可见度的简短实用视频教程，请访问[Adobe Brand Visibility大学](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/overview)。
+>有关AI答案中的AI 搜索和收入品牌可见度的简短实用视频教程，请访问[Adobe Brand Visibility大学](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/overview)。
