@@ -1,39 +1,48 @@
 ---
 title: Adobe Brand Visibility
-description: 借助 Adobe Brand Visibility（原 LLM Optimizer）提升您的品牌影响力。跟踪品牌提及、发掘洞察，在 AI 驱动的搜索中脱颖而出。立即开始优化！
+description: 借助 Adobe Brand Visibility（原 LLM Optimizer）提升您的品牌影响力。 跟踪品牌提及、发掘洞察，在 AI 驱动的搜索中脱颖而出。 立即开始优化！
 autotag-review: '2026-07-15T17:53:08.251Z'
 TQID: 'https://experienceleague.adobe.com/75QCJ6I-rVCzPHJgzuRrgSC8EG-zwyx7TgAEoADZVqQ'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: "Brand Visibility"
 usetq: true
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 5c3ed055865948f0764f1fc085a53da3fb75f606
-workflow-type: ht
-source-wordcount: 688
-ht-degree: 100%
-
+    internal-label: Administration
+source-git-commit: a5643f8ee0ae883183c3c2f0a4f5259f59c77eeb
+workflow-type: tm+mt
+source-wordcount: '717'
+ht-degree: 95%
 ---
-
 # Adobe Brand Visibility
 
-Adobe Brand Visibility 是一款以生成式 AI 为核心的生成式引擎优化应用程序，旨在帮助品牌提升其在 AI 驱动的搜索环境中的可见度、准确性和影响力。该产品提供品牌在 AI 生成的回答中的存在感洞察，给出可执行的内容优化建议，并自动实施优化修复。
+Adobe Brand Visibility 是一款以生成式 AI 为核心的生成式引擎优化应用程序，旨在帮助品牌提升其在 AI 驱动的搜索环境中的可见度、准确性和影响力。 该产品提供品牌在 AI 生成的回答中的存在感洞察，给出可执行的内容优化建议，并自动实施优化修复。
 
 
 >[!NOTE]
 >
->LLM Optimizer 已升级为 Adobe Brand Visibility，将 Adobe 的优化功能与 Semrush 的市场情报整合到一个工作流程中。客户现在可以顺畅地从了解自身存在的 AI 可见度差距，转向确定机会的优先级并部署优化措施，从而提升品牌可见度。
+>LLM Optimizer 已升级为 Adobe Brand Visibility，将 Adobe 的优化功能与 Semrush 的市场情报整合到一个工作流程中。 客户现在可以顺畅地从了解自身存在的 AI 可见度差距，转向确定机会的优先级并部署优化措施，从而提升品牌可见度。
 
 ## Adobe Brand Visibility 入门
 
@@ -271,3 +280,9 @@ CARDS
     </div>
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
+
+ 
+
+>[!NOTE]
+>
+>有关AI答案中的AI 搜索和收入品牌可见度的简短实用视频教程，请访问[Adobe Brand Visibility大学](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/overview)。
