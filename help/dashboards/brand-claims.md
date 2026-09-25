@@ -1,10 +1,10 @@
 ---
 title: 品牌声明
 description: 了解 Adobe Brand Visibility 中的“品牌声明”如何揭示 AI 系统对您品牌的表述，以便您识别相关认知、确定声明的优先级并采取行动。
-source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
 workflow-type: tm+mt
-source-wordcount: '1234'
-ht-degree: 100%
+source-wordcount: '1236'
+ht-degree: 97%
 ---
 
 # 品牌声明 {#brand-claims}
@@ -126,4 +126,4 @@ AI 生成的认知可能会受到您组织自有资产之外的内容影响。 �
 
 ![“品牌声明”列表已按“包含机会”预设筛选，显示一项受引用的 YouTube 视频影响的声明](/help/dashboards/assets/brand-claims-offsite-opportunities.png)
 
-例如，受高触达量 YouTube 内容影响的声明可能会引导您进入 **YouTube 情绪分析**，您可以在其中查看优先级建议、支持证据以及用于处理该认知的建议操作。
+例如，受高覆盖率YouTube内容影响的声明可能会导致&#x200B;**被引用的YouTube可见性和信誉分析**，您可以在其中查看优先级建议、支持证据和解决感知问题的建议操作。
