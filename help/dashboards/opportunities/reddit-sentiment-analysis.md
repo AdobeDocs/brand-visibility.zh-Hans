@@ -1,6 +1,6 @@
 ---
-title: 引用了Reddit可见性和信誉分析
-description: 了解 Adobe Brand Visibility 如何分析 Reddit 讨论串，并提供有助于改善品牌感知以及提升品牌在 AI 搜索结果中可见度的建议。
+title: 已引用的 Reddit 的可见度与声誉分析
+description: 了解 Adobe Brand Visibility 如何分析 Reddit 讨论串，提供有助于改善品牌形象并提升品牌在 AI 搜索结果中可见度的建议。
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
@@ -20,16 +20,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1138'
-ht-degree: 84%
+ht-degree: 100%
 ---
 
-# 引用了Reddit可见性和信誉分析
+# 已引用的 Reddit 的可见度与声誉分析
 
 Reddit 是大语言模型的一个重要数据源。 当用户向 AI 助手询问您的品牌时，回答会受到 Reddit 内容情绪的影响。 Subreddit 中如何讨论您的品牌，会直接影响 AI 系统在生成的回答中如何理解和展示该品牌。
 
-当检测到Reddit线程作为品牌存在感仪表板提示集提示的引用时，将显示引用的Reddit可见性和信誉分析机会。 它会分析这些被引用的会话及其评论，分许情绪、声音份额和定期出现的主题。 然后这个机会就会显示优先级较高的建议，使 AI 系统能更好地感知和引用您的品牌。
+当系统检测到 Reddit 讨论串被引用来回答您的“品牌存在感”仪表板提示词集中的提示词时，就会显示“已引用的 Reddit 的可见度与声誉分析”机会。它会分析这些被引用的会话及其评论，分许情绪、声音份额和定期出现的主题。 然后这个机会就会显示优先级较高的建议，使 AI 系统能更好地感知和引用您的品牌。
 
 它在四个维度上分析您的品牌：
 
@@ -38,11 +38,11 @@ Reddit 是大语言模型的一个重要数据源。 当用户向 AI 助手询�
 - **品牌提及（会话）**：在分析的会话中提及您品牌的频率。
 - **总体情绪（会话）**：在分析的会话中对您的品牌表现出的情绪汇总。
 
-![已引用Reddit可见性和信誉分析仪表板](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![已引用的 Reddit 的可见度与声誉分析仪表板](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
 
 ## 工作原理
 
-Adobe Brand Visibility 会监测 AI 系统针对“品牌存在感”仪表板提示词集中提示词所引用的 Reddit 讨论串。 如果检测到被引用的会话，它就会分析这些会话及其评论，分析品牌提及、情绪、声音份额和 AI 引用。 它将品牌表现与市场上的其他品牌进行比较，并确定情绪驱动因素。
+Adobe Brand Visibility 会监测 AI 系统针对“品牌存在感”仪表板提示词集中提示词所引用的 Reddit 讨论串。 如果检测到被引用的会话，它就会分析这些会话及其评论，分析品牌提及、情绪、声音份额和 AI 引用。 它会将您的品牌与市场上其他品牌的表现进行比较，并识别影响情感倾向的因素。
 
 如果没有检测到在使用您的提示词集中的提示词时引用了 Reddit 会话，您的仪表板中就不会显示这类机会。
 
@@ -83,14 +83,14 @@ Adobe Brand Visibility 会监测 AI 系统针对“品牌存在感”仪表板�
 
 ### 市场格局
 
-市场格局：将市场品牌提及与市场上的其他品牌进行比较
+市场格局：比较您的品牌与市场上其他品牌的提及情况
 
 ![市场格局](/help/dashboards/opportunities/assets/reddit-sentiment-landscape.png)
 
 显示了：
 
-- **个线程中的品牌提及** — 您的声音份额与市场上的关联品牌和其他品牌的对比。
-- **市场跟踪** — 一个可筛选图表，最多可以选择五个其他品牌来比较线程间的声音份额。
+- **讨论串中的品牌提及情况** — 您的品牌相对于关联品牌及市场上其他品牌的声音份额。
+- **市场跟踪** — 此图表支持筛选，您最多可以选择五个其他品牌，比较各品牌在讨论串中的声音份额。
 
 ### 情绪分析
 
@@ -125,9 +125,9 @@ Adobe Brand Visibility 会监测 AI 系统针对“品牌存在感”仪表板�
 
 ## 在演示中尝试此操作
 
-使用Frescopa演示环境查看被引用的Reddit可见性和信誉分析业务机会。
+使用 Frescopa 演示环境，体验“已引用的 Reddit 的可见度与声誉分析”机会的实际功能。
 
-[查看在Frescopa演示中引用的Reddit可见性和信誉分析](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
+[在 Frescopa 演示中查看已引用的 Reddit 的可见度与声誉分析](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
 
 ## 常见问题解答
 
@@ -145,15 +145,15 @@ Reddit 是 LLM 训练数据和实时检索中权重最大的来源之一。 当 
 
 **什么是声音份额？**
 
-您的品牌在一个线程中总品牌提及相对于市场中其他品牌的百分比。
+在某个讨论串中，您的品牌提及次数占您的品牌及市场上其他品牌提及总次数的百分比。
 
 **什么是 AI 引用？**
 
 AI 引用表示的是有多少 AI 回答引用了某个给定会话。 AI 引用数越高，就表明 AI 系统在生成关于相关主题的回答时主动使用了此会话，因此这些会话中的情绪对于您品牌的 AI 呈现就特别重要。
 
-**如何识别市场中的其他品牌？**
+**如何识别市场上的其他品牌？**
 
-根据您的品牌行业以及分析线程中最常提到的品牌，自动识别市场中的其他品牌。 您还可以最多手动选择五个品牌，以在市场跟踪图中进行比较。
+系统会根据您品牌所属的行业，以及在所分析讨论串中与您的品牌共同提及频率最高的品牌，自动识别市场上的其他品牌。您还可以最多手动选择五个品牌，以在市场跟踪图中进行比较。
 
 **分析会以怎样的频率进行更新？**
 
