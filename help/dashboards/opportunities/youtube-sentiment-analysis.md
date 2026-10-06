@@ -1,5 +1,5 @@
 ---
-title: 引述了YouTube可见性和信誉分析
+title: 已引用的 YouTube 的可见度与声誉分析
 description: 了解 Adobe Brand Visibility 如何分析 YouTube 视频和评论，并提供有助于改善品牌感知以及提升品牌在 AI 搜索结果中可见度的建议。
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
@@ -22,16 +22,16 @@ topic_v2:
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1251'
-ht-degree: 85%
+ht-degree: 100%
 ---
 
-# 引述了YouTube可见性和信誉分析
+# 已引用的 YouTube 的可见度与声誉分析
 
 YouTube 是影响消费者感知和品牌声誉的最具影响力的平台之一。 当 AI 系统回答有关您品牌的提示词时，它们越来越多地引用 YouTube 视频作为来源，因此在这种内容中如何讨论您的品牌，就会直接输入到 AI 生成的回答中。
 
-当在您的品牌存在感仪表板提示集中检测到YouTube视频作为提示引用时，将出现引用的YouTube可见性和信誉分析机会。 它会分析这些被引用的视频及其评论，分许情绪、声音份额和定期出现的主题。 然后它会显示优先级较高的建议，使您的品牌在 AI 生成的回答中被更好地感知和呈现。
+当系统检测到 YouTube 视频被引用来回答您的“品牌存在感”仪表板提示词集中的提示词时，就会显示“已引用的 YouTube 内容的可见度与声誉分析”机会。它会分析这些被引用的视频及其评论，分许情绪、声音份额和定期出现的主题。 然后它会显示优先级较高的建议，使您的品牌在 AI 生成的回答中被更好地感知和呈现。
 
 它在六个维度上分析您的品牌：
 
@@ -42,11 +42,11 @@ YouTube 是影响消费者感知和品牌声誉的最具影响力的平台之一
 - **总体情绪（视频）**：各种视频内容中对您的品牌的情绪汇总。
 - **总体情绪（评论）**：各种评论中对您的品牌的情绪汇总。
 
-![已引用YouTube可见性和信誉分析仪表板](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
+![已引用的 YouTube 内容的可见度与声誉分析仪表板](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
 
 ## 工作原理
 
-Adobe Brand Visibility 会监测 AI 系统针对“品牌存在感”仪表板提示词集中提示词所引用的 YouTube 视频。 如果检测到被引用的视频，它就会分析这些视频及其评论，分析品牌提及、情绪、声音份额和 AI 引用。 它将您的品牌与市场上的其他品牌以及关联品牌的表现进行比较，找出推动情绪的重复主题，并生成解决认知差距的建议。
+Adobe Brand Visibility 会监测 AI 系统针对“品牌存在感”仪表板提示词集中提示词所引用的 YouTube 视频。 如果检测到被引用的视频，它就会分析这些视频及其评论，分析品牌提及、情绪、声音份额和 AI 引用。 它会将您的品牌与市场上其他品牌及关联品牌的表现进行比较，识别反复出现且影响情感倾向的话题，并提供建议，以弥补品牌认知方面的差距。
 
 如果没有检测到在使用您的提示词集中的提示词时引用了 YouTube 视频，您的仪表板中就不会显示这类机会。
 
@@ -87,15 +87,15 @@ Adobe Brand Visibility 会监测 AI 系统针对“品牌存在感”仪表板�
 
 ### 市场格局
 
-市场前景：根据提及内容与市场上的其他品牌进行比较
+市场格局：根据提及情况，与市场上的其他品牌进行比较
 
 ![市场格局](/help/dashboards/opportunities/assets/youtube-sentiment-market-landscape.png)
 
 显示了：
 
-- 视频中的&#x200B;**品牌提及** — 您的声音份额与市场上的关联品牌和其他品牌的对比。
+- **视频中的品牌提及情况** — 您的品牌相对于关联品牌及市场上其他品牌的声音份额。
 - **评论中的品牌提及**：各评论内容之间的相同比较。
-- **市场跟踪** — 一个可筛选的图表，最多可以选择五个其他品牌来比较视频和评论中的声音份额。
+- **市场跟踪** — 此图表支持筛选，您最多可以选择五个其他品牌，比较各品牌在视频和评论中的声音份额。
 
 ### 情绪分析
 
@@ -135,9 +135,9 @@ Adobe Brand Visibility 会监测 AI 系统针对“品牌存在感”仪表板�
 
 ## 在演示中尝试此操作
 
-使用Frescopa演示环境查看被引用的YouTube可见性和信誉分析业务机会。
+使用 Frescopa 演示环境，体验“已引用的 YouTube 内容的可见度与声誉分析”机会的实际功能。
 
-[在Frescopa演示中查看引用的YouTube可见性和信誉分析](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
+[在 Frescopa 演示中查看已引用的 YouTube 内容的可见度与声誉分析](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
 
 ## 常见问题解答
 
@@ -161,9 +161,9 @@ Adobe Brand Visibility 会监测 AI 系统针对“品牌存在感”仪表板�
 
 AI 引用表示的是有多少 AI 回答引用了某个给定视频。 AI 引用数越高，就表明 AI 系统在生成关于相关主题的回答时主动使用了此视频，因此这些视频中的情绪对于您品牌的 AI 呈现就特别重要。
 
-**如何识别市场中的其他品牌？**
+**如何识别市场上的其他品牌？**
 
-市场中的其他品牌是根据您的品牌所在行业以及分析内容中最常提到的品牌自动识别的。 您还可以最多手动选择五个品牌，以在市场跟踪图中进行比较。
+系统会根据您品牌所属的行业，以及在所分析内容中与您的品牌共同提及频率最高的品牌，自动识别市场上的其他品牌。您还可以最多手动选择五个品牌，以在市场跟踪图中进行比较。
 
 **分析会以怎样的频率进行更新？**
 
