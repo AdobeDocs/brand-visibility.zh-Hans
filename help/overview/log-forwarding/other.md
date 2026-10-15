@@ -6,27 +6,36 @@ autotag-review: '2026-07-15T18:08:55.588Z'
 TQID: 'https://experienceleague.adobe.com/tuB95AJnFbB4O0o2BYHiRP-W0RTxzMeMLNg-5OjF-8s'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
   - id: dd952468-5202-43af-a365-6e0d2e67a703
+    internal-label: BYOCDN
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 674
+workflow-type: tm+mt
+source-wordcount: '674'
 ht-degree: 100%
-
 ---
-
 
 # 日志转发：其他（手动上传） {#log-forwarding-other}
 
@@ -68,7 +77,7 @@ ht-degree: 100%
 
 ### 所需日志格式（JSON Lines） {#log-format}
 
-日志必须以换行分隔的 JSON 格式上传（**每行一个 JSON 对象**）。每一行日志必须包含以下字段，且字段名称必须&#x200B;**与下方完全一致**。
+日志必须以换行分隔的 JSON 格式上传（**每行一个 JSON 对象**）。 每一行日志必须包含以下字段，且字段名称必须&#x200B;**与下方完全一致**。
 
 #### 字段逐项说明 {#schema}
 
@@ -82,7 +91,7 @@ ht-degree: 100%
 | **request_referer** | 字符串 | HTTP 请求标头中的反向链接字段（可为空）。 | `"https://chatgpt.com"` |
 | **response_status** | 整数 | HTTP 响应状态代码。 | `200` |
 | **response_content_type** | 字符串 | HTTP 响应标头中的 Content-Type 字段。 | `"text/html; charset=utf-8"` |
-| **time_to_first_byte** | 整数 | 从建立与服务器连接到开始下载网页内容之间的时间，单位为&#x200B;**毫秒**。如果未知或不可用，请设置为 0。 | `42` |
+| **time_to_first_byte** | 整数 | 从建立与服务器连接到开始下载网页内容之间的时间，单位为&#x200B;**毫秒**。 如果未知或不可用，请设置为 0。 | `42` |
 
 #### 示例日志行 {#example}
 
@@ -100,7 +109,7 @@ ht-degree: 100%
 
 - 字段名称必须&#x200B;**完全**&#x200B;匹配（包括大小写和拼写）。
 - 数据类型必须正确，具体如下：
-  - **时间戳**&#x200B;必须为符合 **ISO 8601** 格式的字符串。类 UNIX 时间戳可能无法正常解析。
+  - **时间戳**&#x200B;必须为符合 **ISO 8601** 格式的字符串。 类 UNIX 时间戳可能无法正常解析。
   - **response_status** 必须为整数。
   - **time_to_first_byte** 必须为整数，单位为毫秒。
   - 字符串必须为有效的 JSON 字符串。

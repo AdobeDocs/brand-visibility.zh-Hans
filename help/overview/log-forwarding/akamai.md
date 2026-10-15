@@ -6,29 +6,36 @@ autotag-review: '2026-07-15T17:40:31.728Z'
 TQID: 'https://experienceleague.adobe.com/I-FHVzjiUvTwncGnfR2aAV2lOgtyltvac8aRN5LEQoE'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 624
+workflow-type: tm+mt
+source-wordcount: '624'
 ht-degree: 100%
-
 ---
-
 
 # 日志转发：Akamai {#log-forwarding-akamai}
 
-本页介绍如何将 Akamai 的内容传递网络日志转发到 Adobe 的 S3 存储桶，以便收集代理式流量数据。您将使用 Adobe Brand Visibility 的内容传递网络配置页面完成 Adobe Brand Visibility 的加入。完成加入流程后，请按照本页提供的步骤，在 Akamai 控制面板中配置日志转发。
+本页介绍如何将 Akamai 的内容传递网络日志转发到 Adobe 的 S3 存储桶，以便收集代理式流量数据。 您将使用 Adobe Brand Visibility 的内容传递网络配置页面完成 Adobe Brand Visibility 的加入。 完成加入流程后，请按照本页提供的步骤，在 Akamai 控制面板中配置日志转发。
 
 ## 步骤 1：加入 Adobe Brand Visibility {#step-1}
 
@@ -62,7 +69,7 @@ ht-degree: 100%
 
 ## 第 3 步：选择数据参数 {#step-3}
 
-创建数据流后，在 Akamai 控制面板中点击&#x200B;**下一步**，进入&#x200B;**数据集**&#x200B;选项卡。按照 Akamai 官方文档步骤选择[数据参数](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters)。您需要使用 Adobe Brand Visibility 配置中的以下字段：
+创建数据流后，在 Akamai 控制面板中点击&#x200B;**下一步**，进入&#x200B;**数据集**&#x200B;选项卡。 按照 Akamai 官方文档步骤选择[数据参数](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters)。 您需要使用 Adobe Brand Visibility 配置中的以下字段：
 
 ![Adobe Brand Visibility 配置字段](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
 
@@ -87,7 +94,7 @@ timeToFirstByte -> 首字节时间
 
 >[!NOTE]
 >
->`queryStr` 参数为可选项。如果查询字符串包含 PII（个人身份信息），可以省略该参数。
+>`queryStr` 参数为可选项。 如果查询字符串包含 PII（个人身份信息），可以省略该参数。
 
 Akamai 数据集字段（包含 ID）如下：
 
@@ -105,7 +112,7 @@ Akamai 数据集字段（包含 ID）如下：
 
 ## 第 4 步：配置目标 {#step-4}
 
-创建数据流并选择所需参数后，需要配置目标。请按以下步骤配置目标：
+创建数据流并选择所需参数后，需要配置目标。 请按以下步骤配置目标：
 
 1. 在&#x200B;**目标**&#x200B;中，选择 **S3**。
 2. 在&#x200B;**名称**&#x200B;中输入便于识别的描述。
@@ -125,19 +132,19 @@ Akamai 数据集字段（包含 ID）如下：
 
    ![访问密钥](/help/overview/assets/log-forwarding/common/access-keys.png)
 
-7. 单击&#x200B;**验证并保存**，以验证目标连接并保存配置。在验证过程中，系统会使用提供的访问密钥标识符和秘密访问密钥，在您的 S3 文件夹中创建一个验证文件，文件名格式为 `Akamai_access_verification_[TimeStamp].txt`（包含时间戳）。只有在验证成功且您具备目标 Amazon S3 存储桶及文件夹访问权限时，才能看到该文件。
+7. 单击&#x200B;**验证并保存**，以验证目标连接并保存配置。 在验证过程中，系统会使用提供的访问密钥标识符和秘密访问密钥，在您的 S3 文件夹中创建一个验证文件，文件名格式为 `Akamai_access_verification_[TimeStamp].txt`（包含时间戳）。 只有在验证成功且您具备目标 Amazon S3 存储桶及文件夹访问权限时，才能看到该文件。
 
 8. 在&#x200B;**传递选项**&#x200B;菜单中，按如下方式编辑&#x200B;**文件名**&#x200B;字段：
 
-   a. 更改&#x200B;**前缀**。复制 Adobe Brand Visibility 配置页面中&#x200B;**日志文件前缀**&#x200B;下的值：
+   a. 更改&#x200B;**前缀**。 复制 Adobe Brand Visibility 配置页面中&#x200B;**日志文件前缀**&#x200B;下的值：
 
    ```
    {%Y}-{%m}-{%d}T{%H}:{%M}:{%S}.000
    ```
 
-   b. 更改&#x200B;**后缀**。复制 Adobe Brand Visibility 配置页面中&#x200B;**日志文件后缀**&#x200B;下的值。
+   b. 更改&#x200B;**后缀**。 复制 Adobe Brand Visibility 配置页面中&#x200B;**日志文件后缀**&#x200B;下的值。
 
-9. 更改&#x200B;**推送频率**。复制 Adobe Brand Visibility 配置页面中&#x200B;**日志间隔**&#x200B;下的值。
+9. 更改&#x200B;**推送频率**。 复制 Adobe Brand Visibility 配置页面中&#x200B;**日志间隔**&#x200B;下的值。
 
    ![日志间隔](/help/overview/assets/log-forwarding/akamai/akamai-log-interval.png)
 

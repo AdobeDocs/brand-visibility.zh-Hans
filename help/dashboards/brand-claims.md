@@ -2,7 +2,7 @@
 title: 品牌声明
 description: 了解 Adobe Brand Visibility 中的“品牌声明”如何揭示 AI 系统对您品牌的表述，以便您识别相关认知、确定声明的优先级并采取行动。
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1236'
 ht-degree: 100%
 ---

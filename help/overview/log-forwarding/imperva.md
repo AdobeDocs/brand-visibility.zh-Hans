@@ -6,31 +6,40 @@ autotag-review: '2026-07-15T17:57:30.264Z'
 TQID: 'https://experienceleague.adobe.com/l-DYz7pXzFDqZn1rnZWUOG9PpRqosq00LmGrlsOMqNk'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
   - id: dd952468-5202-43af-a365-6e0d2e67a703
+    internal-label: BYOCDN
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 360
+workflow-type: tm+mt
+source-wordcount: '360'
 ht-degree: 100%
-
 ---
-
 
 # 日志转发：Imperva {#log-forwarding-imperva}
 
-本指南介绍如何将 Imperva 的内容传递网络日志转发到 Adobe 的 S3 存储桶，以便收集代理式流量数据。您将使用 Adobe Brand Visibility 的内容传递网络配置页面完成 Adobe Brand Visibility 的加入。完成加入流程后，请按照本页提供的步骤，在 Imperva web 控制台中配置日志转发。
+本指南介绍如何将 Imperva 的内容传递网络日志转发到 Adobe 的 S3 存储桶，以便收集代理式流量数据。 您将使用 Adobe Brand Visibility 的内容传递网络配置页面完成 Adobe Brand Visibility 的加入。 完成加入流程后，请按照本页提供的步骤，在 Imperva web 控制台中配置日志转发。
 
 ## 步骤 1：加入 Adobe Brand Visibility {#step-1}
 
@@ -69,17 +78,17 @@ ht-degree: 100%
 
    | 字段 | 描述 | 注意 |
    |---|---|---|
-   | **连接名称** | 为连接设置一个描述性名称（例如：生产 S3 日志）。您可以重命名默认名称。 | |
-   | **路径** | 日志文件存储的文件夹位置。使用格式 `<Amazon S3 bucket name>/<log folder>`。例如：`MyBucket/MyImpervaLogFolder`。 | `Amazon S3 bucket name` 是 Adobe Brand Visibility 配置页面中的&#x200B;**存储桶名称**。![存储桶名称](/help/overview/assets/log-forwarding/imperva/imperva-bucket-name.png) 日志文件夹是 Adobe Brand Visibility 配置页面中的&#x200B;**路径**。![路径](/help/overview/assets/log-forwarding/imperva/imperva-path.png) |
+   | **连接名称** | 为连接设置一个描述性名称（例如：生产 S3 日志）。 您可以重命名默认名称。 | |
+   | **路径** | 日志文件存储的文件夹位置。 使用格式 `<Amazon S3 bucket name>/<log folder>`。 例如：`MyBucket/MyImpervaLogFolder`。 | `Amazon S3 bucket name` 是 Adobe Brand Visibility 配置页面中的&#x200B;**存储桶名称**。 ![存储桶名称](/help/overview/assets/log-forwarding/imperva/imperva-bucket-name.png) 日志文件夹是 Adobe Brand Visibility 配置页面中的&#x200B;**路径**。 ![路径](/help/overview/assets/log-forwarding/imperva/imperva-path.png) |
 
-5. 单击&#x200B;**测试连接**。Imperva 会执行完整测试：向指定文件夹发送一个测试文件（不包含真实数据），并在传递完成后将其删除。
+5. 单击&#x200B;**测试连接**。 Imperva 会执行完整测试：向指定文件夹发送一个测试文件（不包含真实数据），并在传递完成后将其删除。
 
    - **可用** — 存储配置有效，可以使用该连接配置日志。
    - **未定义** — 可能缺少必要信息或测试失败。
 
 6. 单击&#x200B;**保存**&#x200B;以保存配置。
 
-7. 配置日志选项（日志类型、日志级别、格式、压缩）以及&#x200B;**日志级别**。您可以从 Adobe Brand Visibility 配置页面获取这些值。
+7. 配置日志选项（日志类型、日志级别、格式、压缩）以及&#x200B;**日志级别**。 您可以从 Adobe Brand Visibility 配置页面获取这些值。
 
    | 字段 | 注意 |
    |---|---|

@@ -4,7 +4,7 @@ breadcrumb-title: Adobe Brand Visibility
 user-guide-description: 借助 Adobe Brand Visibility 提升您的品牌影响力。 追踪品牌提及、挖掘洞察，并掌控 AI 驱动的搜索结果。 立即行动，开启您的优化之旅！
 color: red
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '232'
 ht-degree: 100%
 ---

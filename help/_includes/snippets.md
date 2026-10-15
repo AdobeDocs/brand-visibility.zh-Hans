@@ -1,15 +1,14 @@
 ---
 source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '159'
 ht-degree: 100%
-
 ---
 # 代码片段
 
 ## 在 Adobe Brand Visibility 中检查路由状态 {#verify-routing-status-in-ui}
 
-您还可以在 Adobe Brand Visibility 用户界面中检查流量路由状态。转到&#x200B;**客户配置**，然后选择&#x200B;**内容传递网络配置**&#x200B;选项卡。
+您还可以在 Adobe Brand Visibility 用户界面中检查流量路由状态。 转到&#x200B;**客户配置**，然后选择&#x200B;**内容传递网络配置**&#x200B;选项卡。
 
 ![将优化部署到 AI 代理——已完成](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick.png)
 

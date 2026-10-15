@@ -6,32 +6,36 @@ autotag-review: '2026-07-15T18:00:40.599Z'
 TQID: 'https://experienceleague.adobe.com/6hIopMgj9ZrnFAV3XqzS1XIotYtBZc4GTKlcLbl8uiU'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 984
+workflow-type: tm+mt
+source-wordcount: '984'
 ht-degree: 100%
-
 ---
-
 
 # 维基百科分析
 
-您公司的维基百科页面是 AI 系统在生成有关您品牌的回答时使用的最具影响力的来源之一。一篇精心维护的文章可提高被 ChatGPT、Google AI Mode、Gemini、Perplexity 和 Copilot 准确引用的可能性。
+您公司的维基百科页面是 AI 系统在生成有关您品牌的回答时使用的最具影响力的来源之一。 一篇精心维护的文章可提高被 ChatGPT、Google AI Mode、Gemini、Perplexity 和 Copilot 准确引用的可能性。
 
 “维基百科分析”机会使用 AI 对您的维基百科页面与行业竞争对手进行比较和评估，显示优先级较高的建议，以缩小对 LLM 可引用性非常重要的这一差距。
 
 它在五个维度上分析您的文章：
 
-- **引用**：您的文章中引用的外部来源的数量。引用情况可以体现出页面的可信度，因此是 LLM 如何通过与行业平均水平和最大竞争对手相比较，评估一个维基百科页面的权威性的关键因素。
+- **引用**：您的文章中引用的外部来源的数量。 引用情况可以体现出页面的可信度，因此是 LLM 如何通过与行业平均水平和最大竞争对手相比较，评估一个维基百科页面的权威性的关键因素。
 - **分区**：文章结构和主题涵盖范围。
 - **内容长度**：字数与行业基准的比较。
 - **图像**：文章的视觉丰富度。
@@ -41,13 +45,13 @@ ht-degree: 100%
 
 ## 工作原理
 
-Adobe Brand Visibility 会抓取您公司的 Wikipedia 页面，并将其与系统根据您的业务类别自动识别的一组行业竞争对手进行比较。它会在每一个维度上计算您与行业平均水平的差距，然后生成具体的高优先级的建议，并提供支持性数据源。
+Adobe Brand Visibility 会抓取您公司的 Wikipedia 页面，并将其与系统根据您的业务类别自动识别的一组行业竞争对手进行比较。 它会在每一个维度上计算您与行业平均水平的差距，然后生成具体的高优先级的建议，并提供支持性数据源。
 
 分析结果会显示在三个选项卡中：**建议和指导**、**市场比较**&#x200B;和&#x200B;**您的文章**。
 
 ## 建议和指导
 
-这个选项卡中显示能够改进您的维基百科页面的策略性建议。每一个建议都包括一个优先级，说明差距，为什么这对 LLM 很重要，以及修正这一差距后预期会带来的效果。
+这个选项卡中显示能够改进您的维基百科页面的策略性建议。 每一个建议都包括一个优先级，说明差距，为什么这对 LLM 很重要，以及修正这一差距后预期会带来的效果。
 
 ![“建议和指导”选项卡](/help/dashboards/opportunities/assets/wikipedia-analysis-suggestions.png)
 
@@ -79,7 +83,7 @@ Adobe Brand Visibility 会抓取您公司的 Wikipedia 页面，并将其与系�
 
 - **描述**：关于已识别差距的简要说明。
 - **为什么它很重要**：对 LLM 可引用性和维基百科质量评分的影响。
-- **预期效果**：可衡量的具体结果。例如，“添加 65 个以上的引用，达到行业平均水平，会使您的引用数量增加 191%”。
+- **预期效果**：可衡量的具体结果。 例如，“添加 65 个以上的引用，达到行业平均水平，会使您的引用数量增加 191%”。
 
 ## 市场比较
 
@@ -113,7 +117,7 @@ Adobe Brand Visibility 会抓取您公司的 Wikipedia 页面，并将其与系�
 
 **为什么维基百科对 AI 搜索很重要？**
 
-维基百科是 LLM 训练数据和实时检索中最可靠的来源之一。当 AI 系统生成关于公司的回答时，它们经常采用维基百科作为事实依据，例如创建日期、产品、领导、行业分类等信息。如果维基百科页面结构稀疏或不良，意味着您的品牌被准确引用的可能性很低，或者甚至完全不被引用。
+维基百科是 LLM 训练数据和实时检索中最可靠的来源之一。 当 AI 系统生成关于公司的回答时，它们经常采用维基百科作为事实依据，例如创建日期、产品、领导、行业分类等信息。 如果维基百科页面结构稀疏或不良，意味着您的品牌被准确引用的可能性很低，或者甚至完全不被引用。
 
 **更完善的维基百科页面会影响哪些 AI 系统？**
 
@@ -121,20 +125,20 @@ Adobe Brand Visibility 会抓取您公司的 Wikipedia 页面，并将其与系�
 
 **如何选择行业竞争对手？**
 
-竞争对手是根据您公司的行业分类自动识别的。分析中最多使用六个竞争对手页面来计算行业基准。
+竞争对手是根据您公司的行业分类自动识别的。 分析中最多使用六个竞争对手页面来计算行业基准。
 
 **如何编辑我的维基百科页面？**
 
-维基百科页面必须按照维基百科的[编辑方针](https://zh.wikipedia.org/wiki/Wikipedia:Editing_policy)直接在页面上进行编辑。Adobe Brand Visibility 会提供您所需的具体建议和数据来源，而实际编辑操作需要在 Wikipedia 上完成。如果您的文章被标记为存在语调问题，请在更改之前查看维基百科的[中立观点策略](https://zh.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view)。
+维基百科页面必须按照维基百科的[编辑方针](https://zh.wikipedia.org/wiki/Wikipedia:Editing_policy)直接在页面上进行编辑。 Adobe Brand Visibility 会提供您所需的具体建议和数据来源，而实际编辑操作需要在 Wikipedia 上完成。 如果您的文章被标记为存在语调问题，请在更改之前查看维基百科的[中立观点策略](https://zh.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view)。
 
 **我可以直接从 Adobe Brand Visibility 应用建议吗？**
 
-不能直接应用。对维基百科页面的编辑必须在维基百科上进行。Adobe Brand Visibility 会明确告诉您需要修复哪些内容、这些修复为何重要，以及在哪里可以找到支持相关更改的参考来源。
+不能直接应用。对维基百科页面的编辑必须在维基百科上进行。 Adobe Brand Visibility 会明确告诉您需要修复哪些内容、这些修复为何重要，以及在哪里可以找到支持相关更改的参考来源。
 
 **分析会以怎样的频率进行更新？**
 
-维基百科分析反映的是上一次数据刷新后您的维基百科页面和竞争对手页面的状态。实施建议后重新访问这个机会，以跟踪您的进展效果。
+维基百科分析反映的是上一次数据刷新后您的维基百科页面和竞争对手页面的状态。 实施建议后重新访问这个机会，以跟踪您的进展效果。
 
 **如果我的公司没有维基百科页面呢？**
 
-“维基百科分析”机会需要有当前存在的维基百科文章。如果您的品牌没有维基百科页面，您可以按照维基百科的[知名度方针](https://zh.wikipedia.org/wiki/Wikipedia:Notability)创建一个维基百科页面，这是一个基础性的 GEO 步骤，值得在采取其他优化之前优先进行。
+“维基百科分析”机会需要有当前存在的维基百科文章。 如果您的品牌没有维基百科页面，您可以按照维基百科的[知名度方针](https://zh.wikipedia.org/wiki/Wikipedia:Notability)创建一个维基百科页面，这是一个基础性的 GEO 步骤，值得在采取其他优化之前优先进行。

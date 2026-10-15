@@ -6,29 +6,36 @@ autotag-review: '2026-07-15T17:51:11.580Z'
 TQID: 'https://experienceleague.adobe.com/HPUxzfbvA4DtdNmjgTMvVVv-WqtjPcAUeZmg8JdvL-s'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 390
+workflow-type: tm+mt
+source-wordcount: '390'
 ht-degree: 100%
-
 ---
-
 
 # 日志转发：Fastly {#log-forwarding-fastly}
 
-本页介绍如何将 Fastly 的内容传递网络日志转发到 Adobe 的 S3 存储桶，以便收集代理式流量数据。您将使用 Adobe Brand Visibility 的内容传递网络配置页面完成 Adobe Brand Visibility 的加入。完成加入流程后，请按照本页提供的步骤，在 Fastly web 控制台中配置日志转发。
+本页介绍如何将 Fastly 的内容传递网络日志转发到 Adobe 的 S3 存储桶，以便收集代理式流量数据。 您将使用 Adobe Brand Visibility 的内容传递网络配置页面完成 Adobe Brand Visibility 的加入。 完成加入流程后，请按照本页提供的步骤，在 Fastly web 控制台中配置日志转发。
 
 ## 步骤 1：加入 Adobe Brand Visibility {#step-1}
 
@@ -63,10 +70,10 @@ ht-degree: 100%
 | **位置** | 默认 |
 | **日志格式** | 使用下方&#x200B;**日志格式字符串**&#x200B;部分提供的格式。 |
 | **时间戳格式** | `%Y-%m-%dT%H:%M:%S.000` |
-| **存储桶名称** | 从 Adobe Brand Visibility 配置页面复制&#x200B;**存储桶名称**。![存储桶名称](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
-| **域** | 从 Adobe Brand Visibility 配置页面复制&#x200B;**域名**。![域名](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
+| **存储桶名称** | 从 Adobe Brand Visibility 配置页面复制&#x200B;**存储桶名称**。 ![存储桶名称](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
+| **域** | 从 Adobe Brand Visibility 配置页面复制&#x200B;**域名**。 ![域名](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
 | **访问方法** | **用户凭据** |
-| **用户凭据** | 从 Adobe Brand Visibility 配置页面复制&#x200B;**访问密钥**&#x200B;和&#x200B;**秘密密钥**。![访问密钥](/help/overview/assets/log-forwarding/common/access-keys.png) |
+| **用户凭据** | 从 Adobe Brand Visibility 配置页面复制&#x200B;**访问密钥**&#x200B;和&#x200B;**秘密密钥**。 ![访问密钥](/help/overview/assets/log-forwarding/common/access-keys.png) |
 | **句点** | `300` |
 
 **日志格式字符串：**
@@ -77,13 +84,13 @@ ht-degree: 100%
 
 >[!WARNING]
 >
->密码管理工具可能会自动将您的 Fastly 密码填入&#x200B;**秘密密钥**&#x200B;字段。如果 AWS 集成失败，请手动输入秘密密钥。
+>密码管理工具可能会自动将您的 Fastly 密码填入&#x200B;**秘密密钥**&#x200B;字段。 如果 AWS 集成失败，请手动输入秘密密钥。
 
 完成上述步骤后，单击&#x200B;**高级选项**&#x200B;并进行以下设置：
 
 | 字段 | 描述 |
 | --- | --- |
-| **路径** | 从 Adobe Brand Visibility 配置页面复制&#x200B;**路径**。![路径](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
+| **路径** | 从 Adobe Brand Visibility 配置页面复制&#x200B;**路径**。 ![路径](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
 | **选择日志行格式** | 空白 |
 | **压缩** | Gzip |
 | **冗余级别** | 标准 |
