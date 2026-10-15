@@ -30,7 +30,7 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1343'
 ht-degree: 100%
 ---
@@ -64,16 +64,16 @@ ht-degree: 100%
 | [恢复内容可见度](/help/dashboards/opportunities/recover-content-visibility.md) | 技术性 GEO | 标记对 AI 代理隐藏关键内容的页面。 显示受影响的 URL 以及可恢复的预期内容。 | 通过 Optimize at Edge 在内容传递网络层预渲染页面，使 AI 代理无需执行 JavaScript 即可使用更多内容。 |
 | [添加目录](/help/dashboards/opportunities/add-table-of-contents.md) | 技术 GEO | 识别那些缺少清晰的结构化组织或导航标题的页面，这使 AI 代理难以解析内容，不易将内容映射到用户查询。 显示受影响的 URL 以及在哪里建议使用结构化目录。 | 审阅所建议的带有反映页面主要部分的锚点链接标题的结构化目录，然后通过 Optimize at Edge 在内容传递网络边缘进行部署，将目录插入到 HTML 中，从而改进页面结构，使模型可以更轻松地提取、映射和引用相关部分。 |
 | [维基百科分析](/help/dashboards/opportunities/wikipedia-analysis.md) | 站外 | 分析您公司的维基百科页面与行业竞争对手在引用、分区、内容长度、图像和信息框完整性等各方面的对比。 确定您的页面低于行业基准的具体差距。 | 审阅 AI 生成的策略性建议，以改进您的维基百科页面，包括添加引用、扩充您的信息框、扩展分区、提高文章质量。 |
-| [已引用的 YouTube 的可见度与声誉分析](/help/dashboards/opportunities/youtube-sentiment-analysis.md) | 站外、社交媒体与社区 | 分析 AI 引擎在回答您的“品牌存在感”提示词集中的提示词时所引用的 YouTube 视频。此机会从品牌提及、情感倾向、声音份额和反复出现的话题等维度，评估您的品牌被提及和呈现的方式，以及与市场上其他品牌相比的表现。仅在检测到 YouTube 视频被引用时显示。 | 查看按优先级排序的建议，以及建议采取的行动和相应的负责团队，以改善您的品牌在 AI 所引用视频中的呈现方式。 |
-| [已引用的 Reddit 的可见度与声誉分析](/help/dashboards/opportunities/reddit-sentiment-analysis.md) | 站外、社交媒体和社区 | 分析 AI 引擎在回答您的“品牌存在感”提示词集中的提示词时所引用的 Reddit 讨论串。此机会从品牌提及、情感倾向、声音份额和反复出现的话题等维度，评估您的品牌被提及和呈现的方式，以及与市场上其他品牌相比的表现。仅在检测到 Reddit 讨论串被引用时显示。 | 查看按优先级排序的建议，以及建议采取的行动和相应的负责团队，以改善您的品牌在 AI 所引用讨论串中的呈现方式。 |
-| [已引用 Web 来源的可见度与声誉分析](/help/dashboards/opportunities/cited-sentiment-analysis.md) | 站外、社交媒体和社区 | 分析 AI 引擎在回答您的“品牌存在感”提示词集中的提示词时引用次数最多的网页。它会检查这些页面是否全面、正面地呈现您的品牌，并找出您可以纠正、强化或争取引用的机会。分析权威性最高的被引用页面中的品牌提及情况、声音份额和反复出现的主题。 | 查看按优先级排序的建议，以及建议采取的行动和相应的负责团队，以改善您的品牌在 AI 所引用页面中的呈现方式。 |
+| [已引用的 YouTube 的可见度与声誉分析](/help/dashboards/opportunities/youtube-sentiment-analysis.md) | 站外、社交媒体与社区 | 分析 AI 引擎在回答您的“品牌存在感”提示词集中的提示词时所引用的 YouTube 视频。 此机会从品牌提及、情感倾向、声音份额和反复出现的话题等维度，评估您的品牌被提及和呈现的方式，以及与市场上其他品牌相比的表现。 仅在检测到 YouTube 视频被引用时显示。 | 查看按优先级排序的建议，以及建议采取的行动和相应的负责团队，以改善您的品牌在 AI 所引用视频中的呈现方式。 |
+| [已引用的 Reddit 的可见度与声誉分析](/help/dashboards/opportunities/reddit-sentiment-analysis.md) | 站外、社交媒体和社区 | 分析 AI 引擎在回答您的“品牌存在感”提示词集中的提示词时所引用的 Reddit 讨论串。 此机会从品牌提及、情感倾向、声音份额和反复出现的话题等维度，评估您的品牌被提及和呈现的方式，以及与市场上其他品牌相比的表现。 仅在检测到 Reddit 讨论串被引用时显示。 | 查看按优先级排序的建议，以及建议采取的行动和相应的负责团队，以改善您的品牌在 AI 所引用讨论串中的呈现方式。 |
+| [已引用 Web 来源的可见度与声誉分析](/help/dashboards/opportunities/cited-sentiment-analysis.md) | 站外、社交媒体和社区 | 分析 AI 引擎在回答您的“品牌存在感”提示词集中的提示词时引用次数最多的网页。 它会检查这些页面是否全面、正面地呈现您的品牌，并找出您可以纠正、强化或争取引用的机会。 分析权威性最高的被引用页面中的品牌提及情况、声音份额和反复出现的主题。 | 查看按优先级排序的建议，以及建议采取的行动和相应的负责团队，以改善您的品牌在 AI 所引用页面中的呈现方式。 |
 | [扩充产品目录（试用版）](/help/dashboards/opportunities/enrich-product-catalog.md) | 内容（站内），Adobe Commerce | 识别那些因名称或描述过于笼统、技术性文字过于密集或模糊，使 LLM 难以解读的 Commerce 目录产品。 显示评估过的 PDP、代理式流量上下文和 AI 生成的扩充叙述。 | 审阅和编辑所建议的产品名称和描述，然后部署优化，将更新直接发布到您的 Adobe Commerce 目录（可从“修复的建议”回滚）。 |
 | [扩充产品详细信息页面](/help/dashboards/opportunities/enrich-product-detail-pages.md) | 技术 GEO，Adobe Commerce | 为 Adobe Commerce 店面，将完整目录数据与 AI 代理在每个产品详细信息页面上可以访问的内容进行比较；显示代理可见的 HTML 中缺少变体、规范、属性和相关目录字段的 PDP，按代理式流量确定优先级。 | 突出显示代理视图中缺少的可恢复的目录信息，以及为什么此信息对于 LLM 驱动的产品发现很重要；通过 Optimize at Edge 进行部署，在内容传递网络边缘为代理式流量提供完整预渲染的 AI 友好的 HTML 快照，使代理无需更改 CMS 或目录即可从您的目录中获得丰富的产品上下文。 |
 
 ## 机会工作区
 
 一旦您决定针对某个机会采取行动，
-您就可以在[机会工作区](/help/dashboards/opportunities/opportunity-workspace.md)中规划、执行和跟踪相应的优化举措。它会将相关的机会归为一组，方便您分配负责人、监测进度，并使用影响衡量引擎衡量成效。
+您就可以在[机会工作区](/help/dashboards/opportunities/opportunity-workspace.md)中规划、执行和跟踪相应的优化举措。 它会将相关的机会归为一组，方便您分配负责人、监测进度，并使用影响衡量引擎衡量成效。
 
 ## 自动优化 {#auto-optimization}
 
@@ -88,7 +88,7 @@ As stated above, the content visibility opportunity, flags pages where key conte
 ### 其他工具
 
 [LLM 可见度检查器](https://chromewebstore.google.com/detail/is-your-webpage-citable/jbjngahjjdgonbeinjlepfamjdmdcbcc)
-是一款 Chrome 扩展程序，可让您准确了解 LLM 能够访问多少网页内容，以及哪些内容仍不可见。该工具为免费、独立的诊断工具，无需产品许可证或额外设置。 只需单击一次，用户即可评估任意网站的机器可读性，并查看 AI 代理与人类用户所见内容的并排对比。 此外，还可以估算使用 Adobe Brand Visibility 能够恢复多少内容。
+是一款 Chrome 扩展程序，可让您准确了解 LLM 能够访问多少网页内容，以及哪些内容仍不可见。 该工具为免费、独立的诊断工具，无需产品许可证或额外设置。 只需单击一次，用户即可评估任意网站的机器可读性，并查看 AI 代理与人类用户所见内容的并排对比。 此外，还可以估算使用 Adobe Brand Visibility 能够恢复多少内容。
 
 <!--
 | Detect Missing Hreflang | Content (Onsite)| Flags pages missing hreflang attributes. Provides affected URLs and expected coverage by language/region.| Implement hreflang tags to indicate correct localized versions. |

@@ -1,27 +1,33 @@
 ---
 title: Adobe Brand Visibility 概述
-description: 了解 Adobe Brand Visibility 如何提升品牌在 AI 驱动的搜索中的可见度。跟踪品牌提及、引用情况及相关洞察。立即开始优化，提升参与度与品牌影响力。
+description: 了解 Adobe Brand Visibility 如何提升品牌在 AI 驱动的搜索中的可见度。 跟踪品牌提及、引用情况及相关洞察。 立即开始优化，提升参与度与品牌影响力。
 autotag-review: '2026-07-15T18:01:55.084Z'
 TQID: 'https://experienceleague.adobe.com/CLacB5dkUfEGpogS6f79CflqoSXpUtJmYLHmj53M2bs'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+    internal-label: Content strategy
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 512
+workflow-type: tm+mt
+source-wordcount: '512'
 ht-degree: 100%
-
 ---
-
 
 # Adobe Brand Visibility 概述
 
@@ -35,7 +41,7 @@ ht-degree: 100%
 
 ## 什么是 Adobe Brand Visibility？
 
-Adobe Brand Visibility 是一款以生成式 AI 为核心的生成式引擎优化（也称为答案引擎优化）应用程序，旨在帮助品牌提升其在 AI 驱动的搜索环境中的可见度、准确性和影响力。该产品提供品牌在 AI 生成的回答中的存在感洞察，给出可执行的内容优化建议，并自动实施优化修复。
+Adobe Brand Visibility 是一款以生成式 AI 为核心的生成式引擎优化（也称为答案引擎优化）应用程序，旨在帮助品牌提升其在 AI 驱动的搜索环境中的可见度、准确性和影响力。 该产品提供品牌在 AI 生成的回答中的存在感洞察，给出可执行的内容优化建议，并自动实施优化修复。
 
 ## Adobe Brand Visibility 有哪些功能？
 
@@ -56,7 +62,7 @@ Adobe Brand Visibility 提供一套专为生成式引擎优化而设计的工具
 
 ## 哪些用户适合使用 Adobe Brand Visibility？
 
-生成式引擎优化本质上属于跨职能工作。。Adobe Brand Visibility 正是基于这一理念，面向以下不同用户画像而设计：
+生成式引擎优化本质上属于跨职能工作。 Adobe Brand Visibility 正是基于这一理念，面向以下不同用户画像而设计：
 
 * **营销经理**&#x200B;可衡量品牌在 AI 搜索中的可见度与营销活动效果。
 * **SEO 分析师**&#x200B;可跟踪品牌提及、引用情况及其他洞察，以指导内容策略制定。
@@ -66,10 +72,10 @@ Adobe Brand Visibility 提供一套专为生成式引擎优化而设计的工具
 
 借助 Adobe Brand Visibility，您可以：
 
-**衡量品牌可见度**：跟踪品牌在 AI 搜索结果中的出现时间、位置和频率。通过清晰的可见度分数进行长期对比分析，减少主观判断。
-**对标竞争对手**：查看您的品牌在生成式引擎中与竞争对手的表现对比。识别声音份额差距，发现竞争优势所在。
+**衡量品牌可见度**：跟踪品牌在 AI 搜索结果中的出现时间、位置和频率。 通过清晰的可见度分数进行长期对比分析，减少主观判断。
+**对标竞争对手**：查看您的品牌在生成式引擎中与竞争对手的表现对比。 识别声音份额差距，发现竞争优势所在。
 **发现可操作机会**：精准识别内容机会（如常见问题、摘要、架构）和技术性机会（可抓取性、索引问题），直接提升品牌提及和引用数。
-**跟踪来自 AI 的流量影响**：监控访问您自有资产的（来自 AI 助手的）代理式流量以及（用户点击引用带来的）引荐流量。将 GEO 可见度与实际用户参与度建立关联。
+**跟踪来自 AI 的流量影响**：监控访问您自有资产的（来自 AI 助手的）代理式流量以及（用户点击引用带来的）引荐流量。 将 GEO 可见度与实际用户参与度建立关联。
 **支持团队协作**：共享仪表板，分配提示词或类别的负责人，确保在市场营销、搜索引擎优化（SEO）和传播职能方面持续跟踪可见度目标。
 
 

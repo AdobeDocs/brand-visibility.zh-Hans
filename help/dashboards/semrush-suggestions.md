@@ -2,20 +2,18 @@
 title: Semrush 建议
 description: 了解“提示词策略”中的“Semrush 建议”如何将 Semrush 的 AI 可见度数据转化为一组经过筛选、值得跟踪的主题。
 source-git-commit: 7dc90f58c399218153bd1014b9d058998b0bd6a6
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '767'
 ht-degree: 100%
-
 ---
-
 
 # Semrush 建议
 
 “Semrush 建议”是“提示词策略”中的提示词建议，可将 Semrush 的 AI 可见度数据转化为一组经过筛选、值得跟踪的主题。这些主题会根据您的品牌及其竞争对手进行个性化定制，并按照各自所代表的机会类型进行组织。
 
-Semrush 会分析品牌在 ChatGPT、Gemini、Google AI Overview 和 Google AI Mode 的 AI 生成回答中的呈现情况。“Semrush 建议”会利用这些数据，找出您的品牌最有机会提升或巩固可见度的主题，让您无需猜测应将哪些提示词添加到监测范围中。
+Semrush 会分析品牌在 ChatGPT、Gemini、Google AI Overview 和 Google AI Mode 的 AI 生成回答中的呈现情况。 “Semrush 建议”会利用这些数据，找出您的品牌最有机会提升或巩固可见度的主题，让您无需猜测应将哪些提示词添加到监测范围中。
 
-您可以在&#x200B;**提示词策略**&#x200B;中找到“Semrush 建议”。按来源筛选建议队列，即可仅查看 Semrush 建议；每张 Semrush 卡片都会带有 **Semrush** 徽章。然后，您可以查看每项建议中的主题，并将所需主题添加到您的“提示词库”中。
+您可以在&#x200B;**提示词策略**&#x200B;中找到“Semrush 建议”。 按来源筛选建议队列，即可仅查看 Semrush 建议；每张 Semrush 卡片都会带有 **Semrush** 徽章。 然后，您可以查看每项建议中的主题，并将所需主题添加到您的“提示词库”中。
 
 ## 使用“Semrush 建议”可以： {#use-semrush-suggestions-to}
 
@@ -27,7 +25,7 @@ Semrush 会分析品牌在 ChatGPT、Gemini、Google AI Overview 和 Google AI M
 
 ## 建议类别 {#suggestion-categories}
 
-每项 Semrush 建议都会根据其所代表的机会类型归入以下五个类别之一。类别显示在每张卡片的顶部。
+每项 Semrush 建议都会根据其所代表的机会类型归入以下五个类别之一。 类别显示在每张卡片的顶部。
 
 | 类别 | 这意味着什么 | 为什么这很重要 |
 |---|---|---|
@@ -39,7 +37,7 @@ Semrush 会分析品牌在 ChatGPT、Gemini、Google AI Overview 和 Google AI M
 
 ## 如何查看建议 {#how-to-read-a-suggestion}
 
-每项 Semrush 建议均以卡片形式显示。每张卡片从上到下包括：
+每项 Semrush 建议均以卡片形式显示。 每张卡片从上到下包括：
 
 * **Semrush** 徽章和&#x200B;**类别**（上述五个类别之一）。
 * 概述该机会的&#x200B;**标题**。
@@ -54,8 +52,8 @@ Semrush 会分析品牌在 ChatGPT、Gemini、Google AI Overview 和 Google AI M
 
 最后一列的内容取决于类别：
 
-* 对于大多数类别，**按品牌划分的提及次数**&#x200B;列会显示针对该主题，各个品牌（包括您的品牌和竞争对手的品牌）在 AI 回答中被提及的次数，以便您了解自己的相对表现。您的品牌会列在首位。
-* 对于 **AI 引擎差距**，表格则会显示您的品牌针对该主题在&#x200B;**各个 AI 引擎中的排名**（ChatGPT、Gemini、AI Overview 和 AI Mode），例如“#3”；如果您的品牌未出现，则显示“缺失”。这样可以轻松识别您的品牌尚未出现在哪些 AI 引擎中。
+* 对于大多数类别，**按品牌划分的提及次数**&#x200B;列会显示针对该主题，各个品牌（包括您的品牌和竞争对手的品牌）在 AI 回答中被提及的次数，以便您了解自己的相对表现。 您的品牌会列在首位。
+* 对于 **AI 引擎差距**，表格则会显示您的品牌针对该主题在&#x200B;**各个 AI 引擎中的排名**（ChatGPT、Gemini、AI Overview 和 AI Mode），例如“#3”；如果您的品牌未出现，则显示“缺失”。 这样可以轻松识别您的品牌尚未出现在哪些 AI 引擎中。
 
 ## 跟踪建议 {#tracking-suggestions}
 
@@ -67,7 +65,7 @@ Semrush 会分析品牌在 ChatGPT、Gemini、Google AI Overview 和 Google AI M
    * 在&#x200B;**包含在以下平台上观察到的提示词**&#x200B;下，选择要添加哪些 AI 引擎中的提示词（ChatGPT、Gemini、Google AI Mode、Google AI Overview）。
    * 查看 **Semrush 检测到的查询**，即 Semrush 针对所选主题和 AI 引擎观察到的真实用户提示词。
    * 选择提示词在您的提示词库中所属的&#x200B;**类别**。
-1. 选择&#x200B;**添加提示词**&#x200B;进行确认。这些提示词将添加到您的&#x200B;**提示词库**&#x200B;中。
+1. 选择&#x200B;**添加提示词**&#x200B;进行确认。 这些提示词将添加到您的&#x200B;**提示词库**&#x200B;中。
 
 要移除不需要的建议，请选择&#x200B;**忽略**，相应卡片将从队列中移除。
 
@@ -75,4 +73,4 @@ Semrush 会分析品牌在 ChatGPT、Gemini、Google AI Overview 和 Google AI M
 
 ## 重点机会 {#top-opportunities}
 
-在“提示词策略”顶部，一组重点信息块会集中显示最具价值的 Semrush 机会，让您一目了然。每个信息块都会显示主题数量及其总搜索量，并提供用于查看完整建议的快捷方式。使用这些信息块可以直接查看最值得您关注的机会。
+在“提示词策略”顶部，一组重点信息块会集中显示最具价值的 Semrush 机会，让您一目了然。每个信息块都会显示主题数量及其总搜索量，并提供用于查看完整建议的快捷方式。 使用这些信息块可以直接查看最值得您关注的机会。

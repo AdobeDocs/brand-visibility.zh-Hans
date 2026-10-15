@@ -1,31 +1,36 @@
 ---
 title: 仪表板概述
-description: 本文介绍 Adobe Brand Visibility（原 LLM Optimizer）中的各个仪表板。单击各个链接，详细了解相应功能。
+description: 本文介绍 Adobe Brand Visibility（原 LLM Optimizer）中的各个仪表板。 单击各个链接，详细了解相应功能。
 feature: Onboarding
 autotag-review: '2026-07-15T17:49:14.691Z'
 TQID: 'https://experienceleague.adobe.com/tF7WvqcuYsu--kShNo215zbbVg1fFQg-TXLH-YHQw0c'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 715
+workflow-type: tm+mt
+source-wordcount: '715'
 ht-degree: 100%
-
 ---
-
 
 # 仪表板概述
 
-欢迎查看仪表板概述。Adobe Brand Visibility 中的仪表板可帮助营销人员跟踪品牌在各 AI 搜索平台上的可见度和情感倾向、识别优化机会，并实施规范性更改，以改善引用情况和表现。
+欢迎查看仪表板概述。 Adobe Brand Visibility 中的仪表板可帮助营销人员跟踪品牌在各 AI 搜索平台上的可见度和情感倾向、识别优化机会，并实施规范性更改，以改善引用情况和表现。
 
 主要视图包括“AI 可见度”、“提示词管理”、“品牌可见度”、“代理式流量和引荐流量”、“URL 检查器”、“机会”、“品牌管理”和“协作”。
 

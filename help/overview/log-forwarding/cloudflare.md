@@ -6,29 +6,36 @@ autotag-review: '2026-07-15T17:45:52.167Z'
 TQID: 'https://experienceleague.adobe.com/6D7Xe-ysQOSsNMONyart2HaTfdyQR64l0r3AeFNsOpI'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 388
+workflow-type: tm+mt
+source-wordcount: '388'
 ht-degree: 100%
-
 ---
-
 
 # 日志转发：Cloudflare {#log-forwarding-cloudflare}
 
-本页详细说明如何将 Cloudflare 的内容传递网络日志转发到 Adobe 的 S3 存储桶，以便收集代理式流量数据。您将使用 Adobe Brand Visibility 的内容传递网络配置页面完成 Adobe Brand Visibility 的加入。完成加入流程后，请按照本页提供的步骤，在 Cloudflare 仪表板控制台中配置日志转发。
+本页详细说明如何将 Cloudflare 的内容传递网络日志转发到 Adobe 的 S3 存储桶，以便收集代理式流量数据。 您将使用 Adobe Brand Visibility 的内容传递网络配置页面完成 Adobe Brand Visibility 的加入。 完成加入流程后，请按照本页提供的步骤，在 Cloudflare 仪表板控制台中配置日志转发。
 
 ## 步骤 1：加入 Adobe Brand Visibility {#step-1}
 
@@ -65,11 +72,11 @@ ht-degree: 100%
 1. 在&#x200B;**选择目标**&#x200B;中，选择 **Amazon S3**。
 1. 输入以下目标信息：
 
-   - **存储桶** — S3 存储桶名称。从 Adobe Brand Visibility 内容传递网络配置页面复制该值。
+   - **存储桶** — S3 存储桶名称。 从 Adobe Brand Visibility 内容传递网络配置页面复制该值。
 
      ![存储桶名称](/help/overview/assets/log-forwarding/common/bucket-name.png)
 
-   - **路径** — 存储桶中的路径位置。从 Adobe Brand Visibility 内容传递网络配置页面复制该值。
+   - **路径** — 存储桶中的路径位置。 从 Adobe Brand Visibility 内容传递网络配置页面复制该值。
 
      ![Cloudflare 路径](/help/overview/assets/log-forwarding/cloudflare/cloudflare-path.png)
 
@@ -85,7 +92,7 @@ ht-degree: 100%
 
    完成以上步骤后，选择&#x200B;**继续**。
 
-1. 为验证所有权，Cloudflare 会向指定目标发送一个文件。要获取令牌，请在所有权验证文件的&#x200B;**概述**&#x200B;选项卡中点击&#x200B;**打开**&#x200B;按钮。从 Adobe Brand Visibility 内容传递网络配置页面复制所有权令牌，然后将其粘贴到 Cloudflare 仪表板中，以验证您对该存储桶的访问权限。输入所有权令牌，然后选择&#x200B;**继续**。
+1. 为验证所有权，Cloudflare 会向指定目标发送一个文件。 要获取令牌，请在所有权验证文件的&#x200B;**概述**&#x200B;选项卡中点击&#x200B;**打开**&#x200B;按钮。 从 Adobe Brand Visibility 内容传递网络配置页面复制所有权令牌，然后将其粘贴到 Cloudflare 仪表板中，以验证您对该存储桶的访问权限。 输入所有权令牌，然后选择&#x200B;**继续**。
 
    <!--![Ownership token](/help/overview/assets/log-forwarding/cloudflare/cloudflare-ownership-token.png)-->
 

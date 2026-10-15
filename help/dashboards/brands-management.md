@@ -2,16 +2,14 @@
 title: 品牌管理
 description: 了解如何使用“品牌管理”创建品牌、配置市场、管理 URL 和连接，以及组织提示词。
 source-git-commit: 298beffb28570abcd06cc760fa624826d8a6809d
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1121'
 ht-degree: 100%
-
 ---
-
 
 # 品牌管理
 
-“品牌管理”是配置和管理您在 Adobe Brand Visibility 中所监测品牌的中心位置。您可以在此创建品牌、配置监测品牌的市场、管理网站和别名、组织提示词，以及跟踪所在市场中的其他品牌。
+“品牌管理”是配置和管理您在 Adobe Brand Visibility 中所监测品牌的中心位置。 您可以在此创建品牌、配置监测品牌的市场、管理网站和别名、组织提示词，以及跟踪所在市场中的其他品牌。
 
 Adobe Brand Visibility 中的每个“品牌存在感”、“提示词策略”、“提示词库”和“机会”都与某个品牌相关联。
 
@@ -21,7 +19,7 @@ Adobe Brand Visibility 中的每个“品牌存在感”、“提示词策略”
 
 品牌代表您希望在 AI 生成的回答中监测的企业、产品或组织。
 
-在试用版体验中，您将在接入过程中创建一个品牌。增强版支持通过“品牌管理”创建和管理多个品牌。
+在试用版体验中，您将在接入过程中创建一个品牌。 增强版支持通过“品牌管理”创建和管理多个品牌。
 
 要创建品牌，请执行以下操作：
 
@@ -63,14 +61,14 @@ Adobe Brand Visibility 中的每个“品牌存在感”、“提示词策略”
 
 | 状态 | 描述 |
 |---|---|
-| **已加入** | 该域已在 Adobe Brand Visibility 中注册。Adobe Brand Visibility 可以分析网站内容、生成站内优化机会，并连接基于内容传递网络的功能，例如“代理式流量”和“引荐流量”。 |
-| **网站未注册** | 该 URL 与品牌相关联，但仅用于引用跟踪。在该域完成加入之前，Adobe Brand Visibility 不会分析网站内容，也不会生成站内优化机会。 |
+| **已加入** | 该域已在 Adobe Brand Visibility 中注册。 Adobe Brand Visibility 可以分析网站内容、生成站内优化机会，并连接基于内容传递网络的功能，例如“代理式流量”和“引荐流量”。 |
+| **网站未注册** | 该 URL 与品牌相关联，但仅用于引用跟踪。 在该域完成加入之前，Adobe Brand Visibility 不会分析网站内容，也不会生成站内优化机会。 |
 
-### 添加 URL  {#add-a-url}
+### 添加 URL {#add-a-url}
 
 添加 URL，以便将其他网站与您的品牌相关联。
 
-添加 URL 后，Adobe Brand Visibility 可以识别该网站的引用和提及，并将其计入您的“品牌存在感”。但是，仅添加 URL **不会**&#x200B;使该域完成加入以进行内容分析。
+添加 URL 后，Adobe Brand Visibility 可以识别该网站的引用和提及，并将其计入您的“品牌存在感”。 但是，仅添加 URL **不会**&#x200B;使该域完成加入以进行内容分析。
 
 示例包括：
 
@@ -92,13 +90,13 @@ Adobe Brand Visibility 中的每个“品牌存在感”、“提示词策略”
 * 提供“代理式流量”和“引荐流量”洞察。
 * 衡量已部署优化的影响。
 
-在&#x200B;**试用**&#x200B;期间，您需要在试用版激活和加入过程中加入&#x200B;**一个域**。在整个试用期间，该域将作为用于内容分析的主要网站。
+在&#x200B;**试用**&#x200B;期间，您需要在试用版激活和加入过程中加入&#x200B;**一个域**。 在整个试用期间，该域将作为用于内容分析的主要网站。
 
-在&#x200B;**增强版体验**&#x200B;中，您可以从 **URL** 选项卡加入其他域。如果某个 URL 显示&#x200B;**网站未注册**，则需要加入该域，才能解锁站内分析和优化功能。
+在&#x200B;**增强版体验**&#x200B;中，您可以从 **URL** 选项卡加入其他域。 如果某个 URL 显示&#x200B;**网站未注册**，则需要加入该域，才能解锁站内分析和优化功能。
 
 >[!NOTE]
 >
->URL 无需完成加入即可与品牌关联。在此状态下，Adobe Brand Visibility 会使用该 URL 进行引用跟踪，但在域完成加入之前，无法使用站内分析、优化机会以及基于内容传递网络的功能。
+>URL 无需完成加入即可与品牌关联。 在此状态下，Adobe Brand Visibility 会使用该 URL 进行引用跟踪，但在域完成加入之前，无法使用站内分析、优化机会以及基于内容传递网络的功能。
 
 ## 管理连接 {#manage-connections}
 
@@ -126,15 +124,15 @@ Adobe Brand Visibility 中的每个“品牌存在感”、“提示词策略”
 
 * 验证 Adobe Brand Visibility 是否可以访问您的公开页面。
 * 配置内容传递网络日志转发，以启用“代理式流量”和“引荐流量”洞察。
-* 配置路由，以支持基于边缘的优化部署。有关更多详细信息，请参阅 [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md)。
+* 配置路由，以支持基于边缘的优化部署。 有关更多详细信息，请参阅 [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md)。
 
-每项功能都会显示相应的连接状态和设置进度。有关更多详细信息，请参阅 [BYOCDN 日志转发](/help/overview/log-forwarding/log-forwarding-overview.md)。
+每项功能都会显示相应的连接状态和设置进度。 有关更多详细信息，请参阅 [BYOCDN 日志转发](/help/overview/log-forwarding/log-forwarding-overview.md)。
 
 ### Google Search Console {#google-search-console}
 
 连接 Google Search Console，以使用搜索性能数据丰富 Adobe Brand Visibility 的洞察。
 
-连接帐户后，Adobe Brand Visibility 可以利用 Google Search Console 量度，为优化机会和搜索性能提供更多背景信息。有关更多详细信息，请参阅 [Google Search Console](/help/dashboards/customer-configuration.md#google-console)。
+连接帐户后，Adobe Brand Visibility 可以利用 Google Search Console 量度，为优化机会和搜索性能提供更多背景信息。 有关更多详细信息，请参阅 [Google Search Console](/help/dashboards/customer-configuration.md#google-console)。
 
 ### Analytics {#analytics}
 
@@ -151,13 +149,13 @@ Adobe Brand Visibility 中的每个“品牌存在感”、“提示词策略”
 
 别名是指您的品牌可能出现在 AI 生成的回答中的其他名称。
 
-例如，您可以将缩写、产品名称或常用的品牌名称变体配置为别名。计算“品牌存在感”时，这些别名的提及会归入其所属的主品牌。
+例如，您可以将缩写、产品名称或常用的品牌名称变体配置为别名。 计算“品牌存在感”时，这些别名的提及会归入其所属的主品牌。
 
 ![“品牌别名”选项卡，其中显示尚未配置任何别名](/help/dashboards/assets/brands-management-aliases.png)
 
 ## 管理类别 {#manage-categories}
 
-类别用于组织品牌在不同市场中的提示词。无论这些提示词在哪个市场中进行跟踪，类别都能提供一致的方式来组织、筛选相关提示词并生成相关报告。
+类别用于组织品牌在不同市场中的提示词。 无论这些提示词在哪个市场中进行跟踪，类别都能提供一致的方式来组织、筛选相关提示词并生成相关报告。
 
 每个类别都包含一组按共同主题归类的提示词。
 
@@ -184,7 +182,7 @@ Adobe Brand Visibility 中的每个“品牌存在感”、“提示词策略”
 
 >[!NOTE]
 >
->试用版和增强版体验均提供“类别”功能。在增强版体验中，**主题**&#x200B;将重命名为&#x200B;**子类别**。升级后，现有主题将予以保留，并作为子类别显示在相应的类别中。
+>试用版和增强版体验均提供“类别”功能。 在增强版体验中，**主题**&#x200B;将重命名为&#x200B;**子类别**。 升级后，现有主题将予以保留，并作为子类别显示在相应的类别中。
 
 ![“管理类别”选项卡，其中显示类别列表、提示词数量和市场](/help/dashboards/assets/brands-management-categories.png)
 

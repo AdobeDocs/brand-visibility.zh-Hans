@@ -6,35 +6,44 @@ autotag-review: '2026-07-15T17:46:48.888Z'
 TQID: 'https://experienceleague.adobe.com/g3et1xycA6wCBl6hZ8CPVG9i0IppDN-SashlekY6pNM'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
   - id: e69d5a42-0217-4ca5-9396-a9a826a170da
+    internal-label: Configuration
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
+    internal-label: Security
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 381
+workflow-type: tm+mt
+source-wordcount: '381'
 ht-degree: 100%
-
 ---
-
 
 # 日志转发：CloudFront (AWS CLI) {#log-forwarding-cloudfront-cli}
 
-本页详细说明了如何将 CloudFront 的内容传递网络日志转发到 Adobe 的 S3 存储桶，以收集代理式流量数据。您将使用 Adobe Brand Visibility 的内容传递网络配置页面完成 Adobe Brand Visibility 的加入。完成加入过程后，请按照此页面上提供的步骤，使用[步骤 2](#step-2-cli) 中的 [AWS 命令&#x200B;&#x200B;行界面](https://aws.amazon.com/cli/)配置日志转发。
+本页详细说明了如何将 CloudFront 的内容传递网络日志转发到 Adobe 的 S3 存储桶，以收集代理式流量数据。 您将使用 Adobe Brand Visibility 的内容传递网络配置页面完成 Adobe Brand Visibility 的加入。 完成加入过程后，请按照此页面上提供的步骤，使用[步骤 2](#step-2-cli) 中的 [AWS 命令&#x200B;&#x200B;行界面](https://aws.amazon.com/cli/)配置日志转发。
 
 >[!NOTE]
 >
-> 本指南介绍了如何使用 [AWS 命令行界面](https://aws.amazon.com/cli/)配置日志转发。如果要使用 **CloudFront UI** 配置日志转发，请参阅[日志转发：CloudFront](/help/overview/log-forwarding/cloudfront.md)。
+> 本指南介绍了如何使用 [AWS 命令行界面](https://aws.amazon.com/cli/)配置日志转发。 如果要使用 **CloudFront UI** 配置日志转发，请参阅[日志转发：CloudFront](/help/overview/log-forwarding/cloudfront.md)。
 
 ## 步骤 1：加入 Adobe Brand Visibility {#step-1}
 
@@ -72,7 +81,7 @@ ht-degree: 100%
 
 ### 配置 AWS CLI 凭据
 
-设置 AWS CLI 凭据 MAC。打开 ~/.aws/credentials，然后输入以下变量的值：
+设置 AWS CLI 凭据 MAC。 打开 ~/.aws/credentials，然后输入以下变量的值：
 
 ```text
 [LLMO]
@@ -102,7 +111,7 @@ aws sts get-caller-identity --profile LLMO
 
 ### 初始化变量
 
-将 `REPLACEME123@AdobeOrg` 替换为您组织的 Adobe IMS 组织 ID，然后执行以下命令。此命令的输出 ID 将被称为 `TRANSFORM_IMS_ID`。
+将 `REPLACEME123@AdobeOrg` 替换为您组织的 Adobe IMS 组织 ID，然后执行以下命令。 此命令的输出 ID 将被称为 `TRANSFORM_IMS_ID`。
 
 ```bash
 echo "REPLACEME123@AdobeOrg" | sed 's/@AdobeOrg$//' | tr '[:upper:]' '[:lower:]'

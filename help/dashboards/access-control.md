@@ -6,27 +6,32 @@ autotag-review: '2026-07-15T16:44:26.227Z'
 TQID: 'https://experienceleague.adobe.com/km1BB-gqTl1U92LhHxbXtoH4MTA2tLXS3mPx5u9rEoQ'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
 subfeature_v2:
   - id: d622681e-b12a-44e4-b49f-91c12f18b52b
+    internal-label: Access control
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 619
+workflow-type: tm+mt
+source-wordcount: '619'
 ht-degree: 100%
-
 ---
-
 
 # 访问控制
 
-Adobe Brand Visibility 支持基于用户画像的基本访问控制。此功能仅提供给&#x200B;**付费客户**，可根据请求启用。不提供给试用版客户。
+Adobe Brand Visibility 支持基于用户画像的基本访问控制。 此功能仅提供给&#x200B;**付费客户**，可根据请求启用。 不提供给试用版客户。
 
 >[!IMPORTANT]
 >
@@ -44,7 +49,7 @@ Adobe Brand Visibility 支持基于用户画像的基本访问控制。此功能
 
 ## 组织用户 {#organizational-users}
 
-组织用户是&#x200B;**未**&#x200B;分配给产品的标准用户。如果您是组织用户，则拥有 [Adobe Brand Visibility 仪表板](/help/dashboards/dashboards-overview.md)及相关视图的&#x200B;**只读**&#x200B;访问权限。以下限制适用。
+组织用户是&#x200B;**未**&#x200B;分配给产品的标准用户。 如果您是组织用户，则拥有 [Adobe Brand Visibility 仪表板](/help/dashboards/dashboards-overview.md)及相关视图的&#x200B;**只读**&#x200B;访问权限。 以下限制适用。
 
 ### 客户配置 {#customer-configuration-restrictions}
 
@@ -93,7 +98,7 @@ Adobe Brand Visibility 支持基于用户画像的基本访问控制。此功能
 对于这些页面：
 
 * 如果用户没有部署访问权限，**部署优化**&#x200B;就会隐藏。
-* 一条内嵌警报说明必须具有部署访问权限。消息类似于：*需要部署访问权限。您没有部署优化或管理建议的权限。请联系您的管理员，请求访问权限。*
+* 一条内嵌警报说明必须具有部署访问权限。 消息类似于：*需要部署访问权限。您没有部署优化或管理建议的权限。 请联系您的管理员，请求访问权限。*
 * 包含部署操作的固定底边栏已隐藏。
 
   ![需要部署访问权限情况下的内嵌警报](/help/dashboards/assets/access-control-deploy-alert.png)
@@ -124,4 +129,4 @@ Adobe Brand Visibility 支持基于用户画像的基本访问控制。此功能
 
 >[!NOTE]
 >
->不同发行版本的 Adobe Admin Console 中的屏幕流可能会不一样。如果上述选项与您的控制台不匹配，请使用 Adobe Admin Console 中的产品内帮助链接，或者联系您的 Adobe 帐户团队。
+>不同发行版本的 Adobe Admin Console 中的屏幕流可能会不一样。 如果上述选项与您的控制台不匹配，请使用 Adobe Admin Console 中的产品内帮助链接，或者联系您的 Adobe 帐户团队。
