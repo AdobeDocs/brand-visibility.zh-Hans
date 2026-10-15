@@ -30,7 +30,7 @@ ht-degree: 100%
 # Adobe Brand Visibility 概述
 
 <!--
->[!VIDEO](https://video.tv.adobe.com/v/3492471/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492479/?captions=chi_hans&learn=on){transcript=true}
 
 -->
 

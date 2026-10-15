@@ -88,7 +88,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 
 ## 选项 1：在 Adobe Brand Visibility 中进行引导式设置
 
->[!VIDEO](https://video.tv.adobe.com/v/3502223/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502232/?captions=chi_hans&quality=12&learn=on){transcript=true}
 
 1. 打开要配置的 URL 对应的&#x200B;**内容传递网络配置**。
 2. 在&#x200B;**向 AI 代理部署优化**&#x200B;中，根据需要选择&#x200B;**启用**。
