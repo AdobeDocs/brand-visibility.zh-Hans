@@ -19,7 +19,7 @@ ht-degree: 69%
 1. 比较优化前后的结果。
 1. 在“机会工作区”中生成影响分析。
 
-此工作流程以尽可能少的手动操作提供从提出建议到衡量实际影响的端到端优化体验。 [查看演示演练](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work)。
+此工作流程以尽可能少的手动操作提供从提出建议到衡量实际影响的端到端优化体验。 [查看演示演练](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work)。
 
 ![“机会工作区”中的策略卡片，其中显示已完成的“恢复内容可见度”策略的“关键成果”和“优化流程”](/help/dashboards/opportunities/assets/impact-measurement-engine-overview.png)
 
