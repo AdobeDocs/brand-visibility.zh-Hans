@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 84fb5f9c8c30ef1d8f781350e8891b17b62c46bf
+source-git-commit: ba8633ee723c87e2a36d0f6e25f9ff47fc425353
 workflow-type: tm+mt
-source-wordcount: '1365'
+source-wordcount: '1366'
 ht-degree: 83%
 ---
 
@@ -91,11 +91,9 @@ ht-degree: 83%
 
 #### 访问问题疑难解答
 
-如果功能板中的内容可见度显示较低或缺少预期的推荐，请验证Adobe Brand Visibility是否有权访问您的公开页面。
+如果功能板中的内容可见度显示较低或缺少预期的推荐，请验证Adobe Brand Visibility是否有权访问您的公开页面。限制访问是不完整索引的常见原因，并可能影响常见问题解答机会、品牌声明事实检查和内容推荐等功能。
 
-限制访问是不完整索引的常见原因，并可能影响常见问题解答机会、品牌声明事实检查和内容推荐等功能。
-
-确保您网站的适用访问控制配置允许使用上面列出的`Spacecat/1.0`用户代理和IP地址。
+此外，请确保上面列出的`Spacecat/1.0`用户代理和IP地址均由您站点的相应访问控制配置允许。
 
 ## 步骤 1：加入您的品牌名称和域 {#step-1-onboard-your-domain}
 
