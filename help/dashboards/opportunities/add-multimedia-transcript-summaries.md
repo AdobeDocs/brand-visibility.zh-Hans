@@ -25,17 +25,13 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3ac176f6fb8f593a826b2bc721f8c3b0fadee327
 workflow-type: tm+mt
-source-wordcount: '779'
+source-wordcount: '744'
 ht-degree: 100%
 ---
 
 # 添加多媒体文字记录摘要
-
->[!NOTE]
->
-> **早期访问**：“添加多媒体文字记录摘要”在早期访问中提供。 随着此功能逐步成熟，工作流的可用性、资格和某些部分可能会发生变化。 如果您对访问权限有任何疑问，请联系您的 Adobe 帐户团队。
 
 “添加多媒体文字记录摘要”机会可识别那些视频或其他媒体中包含重要信息，但没有可供 AI 代理读取的文字记录或简短文本摘要的页面。 它会引入基于媒体和周围页面上下文的 **AI 生成的文字记录摘要**。 它能帮助恢复那些原本会被遗漏的关键品牌信息，使 AI 代理能够理解多媒体内容。
 
