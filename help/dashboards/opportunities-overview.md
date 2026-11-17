@@ -29,9 +29,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 0e3a16897948407a2b9c5a2a9f96b56cb5fc8c88
+source-git-commit: 88dec749b0c30e7f86b28209f865e5a327788033
 workflow-type: tm+mt
-source-wordcount: '1503'
+source-wordcount: '1502'
 ht-degree: 89%
 ---
 
@@ -69,7 +69,7 @@ ht-degree: 89%
 | [已引用 Web 来源的可见度与声誉分析](/help/dashboards/opportunities/cited-sentiment-analysis.md) | 站外、社交媒体和社区 | 分析 AI 引擎在回答您的“品牌存在感”提示词集中的提示词时引用次数最多的网页。 它会检查这些页面是否全面、正面地呈现您的品牌，并找出您可以纠正、强化或争取引用的机会。 分析权威性最高的被引用页面中的品牌提及情况、声音份额和反复出现的主题。 | 查看按优先级排序的建议，以及建议采取的行动和相应的负责团队，以改善您的品牌在 AI 所引用页面中的呈现方式。 |
 | [扩充产品目录（试用版）](/help/dashboards/opportunities/enrich-product-catalog.md) | 内容（站内），Adobe Commerce | 识别那些因名称或描述过于笼统、技术性文字过于密集或模糊，使 LLM 难以解读的 Commerce 目录产品。 显示评估过的 PDP、代理式流量上下文和 AI 生成的扩充叙述。 | 审阅和编辑所建议的产品名称和描述，然后部署优化，将更新直接发布到您的 Adobe Commerce 目录（可从“修复的建议”回滚）。 |
 | [扩充产品详细信息页面](/help/dashboards/opportunities/enrich-product-detail-pages.md) | 技术 GEO，Adobe Commerce | 为 Adobe Commerce 店面，将完整目录数据与 AI 代理在每个产品详细信息页面上可以访问的内容进行比较；显示代理可见的 HTML 中缺少变体、规范、属性和相关目录字段的 PDP，按代理式流量确定优先级。 | 突出显示代理视图中缺少的可恢复的目录信息，以及为什么此信息对于 LLM 驱动的产品发现很重要；通过 Optimize at Edge 进行部署，在内容传递网络边缘为代理式流量提供完整预渲染的 AI 友好的 HTML 快照，使代理无需更改 CMS 或目录即可从您的目录中获得丰富的产品上下文。 |
-| [H1和Meta标记(Beta)](/help/dashboards/opportunities/h1-meta-tags.md) | 内容（站内） | 标识与其H1标题相关的页面具有最大的改进空间。 它会检查各种方面，例如：页面标题、元描述、缺少的标记、过长或过短的标记、缺少主关键字或包含多个H1的页面。 显示受影响的URL、当前排名和代理流量。 | 查看和编辑人工智能生成的H1，重写标题和元描述，然后在AEM as a Cloud Service或Edge Delivery Services上的源位置部署它们。 |
+| [H1和Meta标记](/help/dashboards/opportunities/h1-meta-tags.md) | 内容（站内） | 标识与其H1标题相关的页面具有最大的改进空间。 它会检查各种方面，例如：页面标题、元描述、缺少的标记、过长或过短的标记、缺少主关键字或包含多个H1的页面。 显示受影响的URL、当前排名和代理流量。 | 查看和编辑人工智能生成的H1，重写标题和元描述，然后在AEM as a Cloud Service或Edge Delivery Services上的源位置部署它们。 |
 | [内容新鲜度](/help/dashboards/opportunities/content-freshness.md) | 内容（站内） | 标识最后实际更新超过90天之前的过时信息博客文章，这会降低其搜索排名以及人工智能应答引擎引用这些文章的频率。 显示受影响的URL、主关键字和当前排名。 | 查看和编辑由人工智能生成的打开段落的刷新，包括主要关键词和相关产品链接，然后在AEM as a Cloud Service上的源位置部署它们。 |
 
 ## 机会工作区
