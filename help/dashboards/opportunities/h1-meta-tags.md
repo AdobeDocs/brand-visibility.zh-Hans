@@ -19,19 +19,15 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
+source-git-commit: 88dec749b0c30e7f86b28209f865e5a327788033
 workflow-type: tm+mt
-source-wordcount: '1630'
+source-wordcount: '1613'
 ht-degree: 0%
 ---
 
 # H1和Meta标记
 
 搜索引擎首先会阅读您的H1标题、页面标题和元描述，以便了解页面的内容。 清晰、目标明确的标记可帮助您的页面对重要的搜索进行排名，并从搜索结果中获得更多点击次数。 排名对于AI答案也非常重要：对于某些提示，AI答案引擎运行自己的网络搜索来查找源，因此对这些搜索排名靠前的页面更容易找到。 当这些标签缺失或过长且模糊时，甚至有价值的页面也会被忽略。 H1和Meta Tags会查找具有最大改进空间的页面，并建议为标签重写。 它同时支持SEO（传统搜索中的排名）和GEO（生成引擎优化：人工智能应答引擎在搜索Web时发现）。
-
->[!NOTE]
->
->此机会目前处于Beta阶段。 在Adobe Brand Visibility中，它显示为&#x200B;**[Beta]优化H1和元标记**。
 
 ## 使用H1和Meta标记的要求
 
