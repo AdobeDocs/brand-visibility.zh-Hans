@@ -1,7 +1,7 @@
 ---
 title: 品牌声明
 description: 了解Adobe Brand Visibility中的Brand Claims如何显示AI系统关于您的品牌的内容，并根据证据对声明进行事实检查，以使您可识别认知、区分声明优先级并采取行动。
-source-git-commit: 32edaa22039f2ef284f9ca010d3dc890f3c12231
+source-git-commit: 986d237443f7c1abc785db0c71624825d7277a18
 workflow-type: tm+mt
 source-wordcount: '3092'
 ht-degree: 11%
@@ -54,7 +54,7 @@ ht-degree: 11%
 
 这些信号有助于区分单个语句和可能需要注意的重复感知。
 
-### 事实检查的工作原理 {#how-fact-checking-works}
+## 事实检查的工作原理 {#how-fact-checking-works}
 
 事实检查有助于您了解AI系统就您的品牌所做的声明是否有证据支持。
 
