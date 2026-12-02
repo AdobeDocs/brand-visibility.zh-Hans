@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 2d7e602237eaca26edfca66190c0afac2302bcbe
 workflow-type: tm+mt
-source-wordcount: '1216'
-ht-degree: 100%
+source-wordcount: '1234'
+ht-degree: 98%
 ---
 
 # 扩充产品详细信息页面
@@ -78,7 +78,7 @@ Adobe Commerce 目录代理会读取您的完整产品目录数据，包括：�
 >
 >部署优化需要：(1) 将 Adobe Brand Visibility 连接到 Adobe Commerce；以及 (2) 完成 Optimize at Edge 加入流程。
 
-如果您的 Commerce 实例尚未连接到 Adobe Brand Visibility，系统会先引导您完成连接设置，然后才能应用扩充内容。
+如果您的 Commerce 实例尚未连接到 Adobe Brand Visibility，系统会先引导您完成连接设置，然后才能应用扩充内容。 [了解更多](../adobe-commerce-integration.md)有关如何将Adobe Commerce on Cloud或Adobe Commerce Optimizer连接到Adobe Brand Visibility的信息。
 
 如果您尚未加入，点击&#x200B;**部署优化**&#x200B;会引导您完成加入过程。 关于 Optimize at Edge 如何工作、受支持的内容传递网络提供程序以及加入过程的完整详细信息，请参阅 [Optimize at Edge](https://experienceleague.adobe.com/zh-hans/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge) 页面。
 

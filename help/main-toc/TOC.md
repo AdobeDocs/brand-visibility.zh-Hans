@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: 借助 Adobe Brand Visibility 提升您的品牌影响力。 追踪品牌提及、挖掘洞察，并掌控 AI 驱动的搜索结果。 立即行动，开启您的优化之旅！
 color: red
-source-git-commit: 2ca46fa9167d0a39c25f4f73915f33578efa831b
+source-git-commit: 03ca32f620fbd22315e3787cee33efba59a6280c
 workflow-type: tm+mt
-source-wordcount: '250'
-ht-degree: 94%
+source-wordcount: '253'
+ht-degree: 93%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -31,7 +31,7 @@ ht-degree: 94%
     + [品牌可见度概述](/help/dashboards/brand-visibility-overview.md)
     + [品牌存在感（由 Semrush 提供支持）](/help/dashboards/brand-presence-semrush.md)
     + [品牌存在感（试用版）](/help/dashboards/brand-presence-trial.md)
-    + [品牌声明](/help/dashboards/brand-claims.md)
+    + [品牌声称](/help/dashboards/brand-claims.md)
   + [代理式流量](/help/dashboards/agentic-traffic.md)
   + [引荐流量](/help/dashboards/referral-traffic.md)
   + [URL 检查器](/help/dashboards/url-inspector.md)
@@ -82,6 +82,7 @@ ht-degree: 94%
   + [访问控制](/help/dashboards/access-control.md)
   + [Adobe Analytics 集成](/help/dashboards/adobe-analytics-integration.md)
   + [Google Analytics 集成](/help/dashboards/google-analytics-integration.md)
+  + [Adobe Commerce集成](/help/dashboards/adobe-commerce-integration.md)
   + [Customer Journey Analytics 集成](/help/dashboards/customer-journey-analytics-integration.md)
   + [Semrush 建议](/help/dashboards/semrush-suggestions.md)
   + [引用尝试](/help/dashboards/citation-attempt.md)
