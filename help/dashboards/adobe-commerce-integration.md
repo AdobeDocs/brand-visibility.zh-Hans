@@ -1,11 +1,11 @@
 ---
 title: Adobe Commerce集成
-description: 了解如何将Adobe Commerce Cloud、内部部署、Adobe Commerce Optimizer或第三方目录连接到[!DNL Adobe Brand Visibility]。
+description: 了解如何将Adobe Commerce Cloud、内部部署、[!DNL Adobe Commerce as a Cloud Service]、Adobe Commerce Optimizer或第三方目录连接到[!DNL Adobe Brand Visibility]。
 role: Admin, User
 recommendations: noCatalog
-source-git-commit: 447eb4a4791d1dfca6d378bc4f1e3433fcd2867b
+source-git-commit: d30d8e3a0003dfea811590b3e56868a2b3f1a6cb
 workflow-type: tm+mt
-source-wordcount: '934'
+source-wordcount: '952'
 ht-degree: 2%
 ---
 
@@ -17,7 +17,9 @@ ht-degree: 2%
 
 使用与您的目录源匹配的任务：
 
-- [[!DNL Adobe Commerce Cloud]或内部部署](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
+云基础结构或本地目录、[!DNL Adobe Commerce Optimizer]目录或第三方目录中的[!DNL Adobe Commerce]已摄取到[!DNL Adobe Commerce Optimizer]
+
+- [[!DNL Adobe Commerce Cloud]或内部部署或 [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
 - [第三方商务平台](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/third-party-commerce/third-party-commerce)
 
@@ -31,7 +33,7 @@ ht-degree: 2%
 - 您知道您是在配置沙盒还是生产环境，并且目录和[!DNL Adobe Brand Visibility]使用预期环境。
 - Commerce管理员可以提供特定于体系结构的访问详细信息。 对于[!DNL Adobe Commerce Optimizer]，请与您的技术客户经理协调以完成租户连接。
 
-## 连接您的Adobe Commerce Cloud或本地目录
+## 连接您的Adobe Commerce Cloud或内部部署或[!DNL Adobe Commerce as a Cloud Service]目录 {#connect-your-adobe-commerce-cloud-or-on-premises-catalog}
 
 配置商店视图连接，以便[!DNL Adobe Brand Visibility]能够访问您的[!DNL Adobe Commerce]目录。 准备好商店视图URL、环境ID、网站代码、商店代码和商店视图代码。
 
@@ -140,7 +142,7 @@ ht-degree: 2%
 
 ## 后续步骤
 
-将云或内部部署、[!DNL Adobe Commerce Optimizer]或第三方目录上的[!DNL Adobe Commerce]连接到[!DNL Adobe Brand Visibility]后，您可以解锁目录和产品页面列表机会。
+将云或本地、[!DNL Adobe Commerce as a Cloud Service]、[!DNL Adobe Commerce Optimizer]或第三方目录上的[!DNL Adobe Commerce]连接到[!DNL Adobe Brand Visibility]后，您可以解锁目录和产品页面列表机会。
 
 - [目录扩充机会](./opportunities/enrich-product-catalog.md)
 - [产品详细信息页面商机](./opportunities/enrich-product-detail-pages.md)
