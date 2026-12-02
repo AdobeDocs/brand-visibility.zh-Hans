@@ -73,7 +73,7 @@ Adobe Commerce 目录代理会读取您的产品目录数据，分析每个产�
 
 您审阅并编辑（可选）了所选产品的建议后，可点击&#x200B;**部署优化**，将更新后的产品名称和描述发布到您的 Adobe Commerce 目录中。 确认对话框中会显示所选的产品和将要应用的更改。 确认后，结果屏幕中会确认哪些产品已成功更新。
 
-由于扩充功能是直接应用在 Adobe Commerce 目录中，因此所有使用您目录的渠道，包括您的店面、广告馈送以及任何直接的 LLM 产品集成，均会立即获得更新后的产品名称和描述。 这可确保显示您的产品的每一个表面都会传递一致的高质量信息。 请参阅[Adobe Commerce文档](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/enrich-products/enrich-product-catalog)，详细了解Commerce管理员中的目录扩充。
+由于扩充功能是直接应用在 Adobe Commerce 目录中，因此所有使用您目录的渠道，包括您的店面、广告馈送以及任何直接的 LLM 产品集成，均会立即获得更新后的产品名称和描述。 这可确保显示您的产品的每一个表面都会传递一致的高质量信息。 请参阅[Adobe Commerce文档](https://experienceleague.adobe.com/zh-hans/docs/commerce/abv-integration/enrich-products/enrich-product-catalog)，详细了解Commerce管理员中的目录扩充。
 
 >[!NOTE]
 >
