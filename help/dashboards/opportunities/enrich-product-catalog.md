@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 4919b6b556b3357a054ae01a3f7c15cfa6821afc
 workflow-type: tm+mt
-source-wordcount: '1270'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # 扩充产品目录
@@ -39,10 +39,6 @@ LLM 会尝试将产品属性与真实价值、用例和购物者意图联系起�
 - **代理式流量**：代表用户执行发现、检索、与内容互动等操作的自主 AI 代理（如 LLM 支持的助手或机器人）所发起和驱动的网站访问和交互总数。
 
 ![扩充产品目录仪表板](/help/dashboards/opportunities/assets/enrich-product-catalog-overview.png)
-
->[!NOTE]
->
->这个机会当前为测试版，Adobe Commerce 客户可激活使用。 请联系您的帐户经理，获取测试版的访问权限。
 
 ## 工作原理
 
@@ -77,11 +73,11 @@ Adobe Commerce 目录代理会读取您的产品目录数据，分析每个产�
 
 您审阅并编辑（可选）了所选产品的建议后，可点击&#x200B;**部署优化**，将更新后的产品名称和描述发布到您的 Adobe Commerce 目录中。 确认对话框中会显示所选的产品和将要应用的更改。 确认后，结果屏幕中会确认哪些产品已成功更新。
 
-由于扩充功能是直接应用在 Adobe Commerce 目录中，因此所有使用您目录的渠道，包括您的店面、广告馈送以及任何直接的 LLM 产品集成，均会立即获得更新后的产品名称和描述。 这可确保显示您的产品的每一个表面都会传递一致的高质量信息。
+由于扩充功能是直接应用在 Adobe Commerce 目录中，因此所有使用您目录的渠道，包括您的店面、广告馈送以及任何直接的 LLM 产品集成，均会立即获得更新后的产品名称和描述。 这可确保显示您的产品的每一个表面都会传递一致的高质量信息。 请参阅[Adobe Commerce文档](https://experienceleague.adobe.com/zh-hans/docs/commerce/abv-integration/enrich-products/enrich-product-catalog)，详细了解Commerce管理员中的目录扩充。
 
 >[!NOTE]
 >
->“目录增强”要求将 Adobe Brand Visibility 连接到 Adobe Commerce。 如果您的 Commerce 实例尚未连接到 Adobe Brand Visibility，系统会先引导您完成连接设置，然后才能应用扩充内容。
+>“目录增强”要求将 Adobe Brand Visibility 连接到 Adobe Commerce。 如果您的 Commerce 实例尚未连接到 Adobe Brand Visibility，系统会先引导您完成连接设置，然后才能应用扩充内容。 [了解更多](../adobe-commerce-integration.md)有关如何将Adobe Commerce on Cloud或Adobe Commerce Optimizer连接到Adobe Brand Visibility的信息。
 
 ![应用扩充对话框](/help/dashboards/opportunities/assets/enrich-product-catalog-deploy.png)
 
