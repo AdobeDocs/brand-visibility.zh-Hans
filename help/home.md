@@ -30,15 +30,16 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3876c8fade2e1123a73f90109855030c929df4f9
+source-git-commit: f498e583c354701acc33f9a8a4208c1f3711e7f5
 workflow-type: tm+mt
 source-wordcount: '719'
 ht-degree: 100%
 ---
 # Adobe Brand Visibility
 
-Adobe Brand Visibility 是一款以生成式 AI 为核心的生成式引擎优化应用程序，旨在帮助品牌提升其在 AI 驱动的搜索环境中的可见度、准确性和影响力。 该产品提供品牌在 AI 生成的回答中的存在感洞察，给出可执行的内容优化建议，并自动实施优化修复。
+>[!VIDEO](https://video.tv.adobe.com/v/3507110/?captions=chi_hans&learn=on){transcript=true}
 
+Adobe Brand Visibility 是一款以生成式 AI 为核心的生成式引擎优化应用程序，旨在帮助品牌提升其在 AI 驱动的搜索环境中的可见度、准确性和影响力。 该产品提供品牌在 AI 生成的回答中的存在感洞察，给出可执行的内容优化建议，并自动实施优化修复。
 
 >[!NOTE]
 >
