@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
 workflow-type: tm+mt
-source-wordcount: '1253'
-ht-degree: 100%
+source-wordcount: '1298'
+ht-degree: 96%
 ---
 
 # 代理式流量 {#agentic-traffic}
@@ -41,6 +41,12 @@ ht-degree: 100%
 * [代理式流量趋势](#agentic-trends)
 * [涨跌幅最大页面](#top-bottom-movers)
 * [用户代理与 URL 性能分析](#user-url-performance)
+
+## 为什么CDN日志转发对营销人员至关重要
+
+此视频帮助您了解为什么机器人和AI代理无法像人类那样读取页面，了解为什么CDN日志转发解锁代理/AI流量的可见性，并了解该可见性如何启用Edge中的优化。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
 
 ## 内容传递网络日志转发 {#cdn-setup}
 

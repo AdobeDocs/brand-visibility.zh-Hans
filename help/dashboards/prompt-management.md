@@ -1,10 +1,10 @@
 ---
 title: 提示词管理
 description: 了解如何在 Adobe Brand Visibility（原 LLM Optimizer）中使用“提示词管理”来定义、组织和维护用于衡量品牌在各 AI 平台上可见度的提示词。
-source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
+source-git-commit: c89be284f69762d1c0c5b394bb5a87427c74c85e
 workflow-type: tm+mt
-source-wordcount: '1249'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # 提示词管理 {#prompt-management}
@@ -22,6 +22,12 @@ ht-degree: 100%
 * 构建并完善您的提示词策略。
 * 管理用于衡量可见度的提示词。
 * 监测不同类别、意图和跟踪 URL 的提示词覆盖情况。
+
+## 提示策略 — 跳过猜测
+
+此视频说明什么是提示策略，如何依靠品牌可见度的提示策略而不是从头开始构建合成提示集，以及如何在Adobe Brand Visibility中使用提示策略。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507102/?learn=on){transcript=true}
 
 ## “提示词管理”中的功能 {#capabilities}
 
