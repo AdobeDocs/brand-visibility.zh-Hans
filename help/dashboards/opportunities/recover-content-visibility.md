@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: b7b137f02dfeec2c57c03d8aef961b56370d71f9
 workflow-type: tm+mt
-source-wordcount: '933'
-ht-degree: 100%
+source-wordcount: '971'
+ht-degree: 95%
 ---
 
 # 恢复内容可见性
@@ -45,7 +45,7 @@ AI 代理只能引用那些它能访问的内容。 如果页面上的关键内�
 
 ![恢复内容可见度仪表板](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-关于这个机会的视频概述，您可以观看[恢复内容可见度](https://www.youtube.com/watch?v=BigPyJssFCw)。
+关于这个机会的视频概述，您可以观看[恢复内容可见度](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)。
 
 通过 [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) 可以优化这个机会。 优化仅传递给 AI 代理，对人类访客没有任何影响（仅限机器人的传递方式）。 之后可以在内容传递网络层上应用优化，无需 CMS 更改，几分钟内即会生效，无需开发人员参与，因此这是一种快速、低风险的部署方式。
 
@@ -86,6 +86,12 @@ Adobe Brand Visibility 会将 AI 代理能够访问的内容与页面上实际�
 >部署优化过程需要完成 Optimize at Edge 加入过程。 如果您尚未加入，点击&#x200B;**部署优化**&#x200B;会引导您完成加入过程。 关于 Optimize at Edge 如何工作、受支持的内容传递网络提供程序以及加入过程的完整详细信息，请参阅 [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) 页面。
 
 ![”部署到边缘“对话框](/help/dashboards/opportunities/assets/recover-content-visibility-deploy.png)
+
+## 恢复内容可见度 — 选择正确的页面
+
+在本视频中，您将了解为什么恢复可见性需要卷（20个以上的URL）才能工作以及如何正确设置它。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
 
 ## 在演示中尝试此操作
 
