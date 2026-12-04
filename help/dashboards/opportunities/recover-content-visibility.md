@@ -45,7 +45,7 @@ AI 代理只能引用那些它能访问的内容。 如果页面上的关键内�
 
 ![恢复内容可见度仪表板](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-关于这个机会的视频概述，您可以观看[恢复内容可见度](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)。
+关于这个机会的视频概述，您可以观看[恢复内容可见度](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)。
 
 通过 [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) 可以优化这个机会。 优化仅传递给 AI 代理，对人类访客没有任何影响（仅限机器人的传递方式）。 之后可以在内容传递网络层上应用优化，无需 CMS 更改，几分钟内即会生效，无需开发人员参与，因此这是一种快速、低风险的部署方式。
 
