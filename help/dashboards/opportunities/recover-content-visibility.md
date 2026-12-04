@@ -92,7 +92,7 @@ Adobe Brand Visibility 会将 AI 代理能够访问的内容与页面上实际�
 
 在本视频中，您将了解为什么恢复可见性需要卷（20个以上的URL）才能工作以及如何正确设置它。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509020/?captions=chi_hans&learn=on){transcript=true}
 
 ## 在演示中尝试此操作
 
