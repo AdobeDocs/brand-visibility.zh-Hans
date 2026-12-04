@@ -2,6 +2,7 @@
 title: 恢复内容可见性
 description: 了解 Adobe Brand Visibility 如何识别关键内容对 AI 代理不可见的页面，以及如何通过基于边缘的优化恢复这些内容的可见度。
 feature: Opportunities
+nudge: edit
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
 product_v2:
@@ -25,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: b7b137f02dfeec2c57c03d8aef961b56370d71f9
+source-git-commit: 48f036b083651e9e05d7f931106306a7e50a42e0
 workflow-type: tm+mt
 source-wordcount: '971'
 ht-degree: 95%
@@ -45,7 +46,7 @@ AI 代理只能引用那些它能访问的内容。 如果页面上的关键内�
 
 ![恢复内容可见度仪表板](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-关于这个机会的视频概述，您可以观看[恢复内容可见度](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)。
+关于这个机会的视频概述，您可以观看[恢复内容可见度](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)。
 
 通过 [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) 可以优化这个机会。 优化仅传递给 AI 代理，对人类访客没有任何影响（仅限机器人的传递方式）。 之后可以在内容传递网络层上应用优化，无需 CMS 更改，几分钟内即会生效，无需开发人员参与，因此这是一种快速、低风险的部署方式。
 
@@ -91,7 +92,7 @@ Adobe Brand Visibility 会将 AI 代理能够访问的内容与页面上实际�
 
 在本视频中，您将了解为什么恢复可见性需要卷（20个以上的URL）才能工作以及如何正确设置它。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509020/?captions=chi_hans&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
 
 ## 在演示中尝试此操作
 
