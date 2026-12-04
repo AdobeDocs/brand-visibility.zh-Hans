@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
+source-git-commit: 4a47e88d009cd24d87cd9940ca4278ec10cf7026
 workflow-type: tm+mt
-source-wordcount: '741'
-ht-degree: 100%
+source-wordcount: '743'
+ht-degree: 97%
 ---
 
 # 引荐流量
@@ -90,7 +90,7 @@ ht-degree: 100%
 
 仪表板通过以下关键量度展示整体引荐性能：
 
-* **来自 LLM 的引荐流量** — 点击 AI 生成回答中的引用链接后访问网站的人类用户总流量。
+* **来自LLM的引荐流量** — 来自在AI生成的答案中点击引文链接或广告的人类用户的总流量。
 * **同意率**：接受同意提示的访客比例。
 * **跳出率**：来自引荐来源且未产生参与事件的会话比例。
 
