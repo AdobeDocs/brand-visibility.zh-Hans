@@ -26,15 +26,22 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
+source-git-commit: a5c9d0734c65763c16d1d1db1e67323d6925e86e
 workflow-type: tm+mt
-source-wordcount: '4344'
-ht-degree: 81%
+source-wordcount: '4435'
+ht-degree: 80%
 ---
 
 # 发行说明
 
 Adobe Brand Visibility 会定期更新，推出新功能、增强功能和错误修复。 请查看以下发行说明，了解各个版本中的变更。
+
+## 2026-12-02
+
+**新增功能：**
+
+* **提示限制**
+  * Adobe Brand Visibility现在根据客户签订合同实施即时分配，并在公司内所有品牌和市场之间共享。 客户可以直接在提示库中查看按品牌和市场划分的提示使用情况、剩余容量和分配细分。 提示库中的产品内横幅会在客户接近或达到其提示限制时提醒客户。 一旦达到限制，客户必须删除现有提示或购买额外的提示容量，然后才能添加或导入新提示。
 
 ## 2026-11-30
 
