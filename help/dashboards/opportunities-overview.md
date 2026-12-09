@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 2d7e602237eaca26edfca66190c0afac2302bcbe
+source-git-commit: a37190f4b75d5cedb2269669429357324bbbc08c
 workflow-type: tm+mt
-source-wordcount: '1501'
-ht-degree: 89%
+source-wordcount: '1586'
+ht-degree: 86%
 ---
 
 # 优化机会
@@ -66,6 +66,7 @@ ht-degree: 89%
 | [维基百科分析](/help/dashboards/opportunities/wikipedia-analysis.md) | 站外 | 分析您公司的维基百科页面与行业竞争对手在引用、分区、内容长度、图像和信息框完整性等各方面的对比。 确定您的页面低于行业基准的具体差距。 | 审阅 AI 生成的策略性建议，以改进您的维基百科页面，包括添加引用、扩充您的信息框、扩展分区、提高文章质量。 |
 | [已引用的 YouTube 的可见度与声誉分析](/help/dashboards/opportunities/youtube-sentiment-analysis.md) | 站外、社交媒体与社区 | 分析 AI 引擎在回答您的“品牌存在感”提示词集中的提示词时所引用的 YouTube 视频。 此机会从品牌提及、情感倾向、声音份额和反复出现的话题等维度，评估您的品牌被提及和呈现的方式，以及与市场上其他品牌相比的表现。 仅在检测到 YouTube 视频被引用时显示。 | 查看按优先级排序的建议，以及建议采取的行动和相应的负责团队，以改善您的品牌在 AI 所引用视频中的呈现方式。 |
 | [已引用的 Reddit 的可见度与声誉分析](/help/dashboards/opportunities/reddit-sentiment-analysis.md) | 站外、社交媒体和社区 | 分析 AI 引擎在回答您的“品牌存在感”提示词集中的提示词时所引用的 Reddit 讨论串。 此机会从品牌提及、情感倾向、声音份额和反复出现的话题等维度，评估您的品牌被提及和呈现的方式，以及与市场上其他品牌相比的表现。 仅在检测到 Reddit 讨论串被引用时显示。 | 查看按优先级排序的建议，以及建议采取的行动和相应的负责团队，以改善您的品牌在 AI 所引用讨论串中的呈现方式。 |
+| [已引用LinkedIn可见性和信誉分析](/help/dashboards/opportunities/linkedin-sentiment-analysis.md) | 站外、社交媒体和社区 | 分析人工智能引擎为品牌存在感提示集引用的LinkedIn帖子和文章。 此机会从品牌提及、情感倾向、声音份额和反复出现的话题等维度，评估您的品牌被提及和呈现的方式，以及与市场上其他品牌相比的表现。 仅当检测到LinkedIn帖子或文章为引用时才显示。 | 审查优先推荐，以强化您的品牌在AI引述的帖子中的显示方式，以及建议的行动和负责的团队。 |
 | [已引用 Web 来源的可见度与声誉分析](/help/dashboards/opportunities/cited-sentiment-analysis.md) | 站外、社交媒体和社区 | 分析 AI 引擎在回答您的“品牌存在感”提示词集中的提示词时引用次数最多的网页。 它会检查这些页面是否全面、正面地呈现您的品牌，并找出您可以纠正、强化或争取引用的机会。 分析权威性最高的被引用页面中的品牌提及情况、声音份额和反复出现的主题。 | 查看按优先级排序的建议，以及建议采取的行动和相应的负责团队，以改善您的品牌在 AI 所引用页面中的呈现方式。 |
 | [扩充产品目录](/help/dashboards/opportunities/enrich-product-catalog.md) | 内容（站内），Adobe Commerce | 识别那些因名称或描述过于笼统、技术性文字过于密集或模糊，使 LLM 难以解读的 Commerce 目录产品。 显示评估过的 PDP、代理式流量上下文和 AI 生成的扩充叙述。 | 审阅和编辑所建议的产品名称和描述，然后部署优化，将更新直接发布到您的 Adobe Commerce 目录（可从“修复的建议”回滚）。 |
 | [扩充产品详细信息页面](/help/dashboards/opportunities/enrich-product-detail-pages.md) | 技术 GEO，Adobe Commerce | 为 Adobe Commerce 店面，将完整目录数据与 AI 代理在每个产品详细信息页面上可以访问的内容进行比较；显示代理可见的 HTML 中缺少变体、规范、属性和相关目录字段的 PDP，按代理式流量确定优先级。 | 突出显示代理视图中缺少的可恢复的目录信息，以及为什么此信息对于 LLM 驱动的产品发现很重要；通过 Optimize at Edge 进行部署，在内容传递网络边缘为代理式流量提供完整预渲染的 AI 友好的 HTML 快照，使代理无需更改 CMS 或目录即可从您的目录中获得丰富的产品上下文。 |

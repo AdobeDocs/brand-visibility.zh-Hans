@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: 借助 Adobe Brand Visibility 提升您的品牌影响力。 追踪品牌提及、挖掘洞察，并掌控 AI 驱动的搜索结果。 立即行动，开启您的优化之旅！
 color: red
-source-git-commit: 03ca32f620fbd22315e3787cee33efba59a6280c
+source-git-commit: a37190f4b75d5cedb2269669429357324bbbc08c
 workflow-type: tm+mt
-source-wordcount: '253'
-ht-degree: 93%
+source-wordcount: '258'
+ht-degree: 91%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -50,6 +50,7 @@ ht-degree: 93%
     + [维基百科分析](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [已引用的 YouTube 的可见度与声誉分析](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
     + [已引用的 Reddit 的可见度与声誉分析](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
+    + [被引用的LinkedIn可见性和信誉分析](/help/dashboards/opportunities/linkedin-sentiment-analysis.md)
     + [已引用 Web 来源的可见度与声誉分析](/help/dashboards/opportunities/cited-sentiment-analysis.md)
     + [扩充产品目录](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [扩充产品详细信息页面](/help/dashboards/opportunities/enrich-product-detail-pages.md)
