@@ -36,7 +36,7 @@ Adobe Brand Visibility用户在竞争激烈的环境中工作，努力创造数�
 
 欢迎您对改进文档的任何想法作为投稿。 但是，批注、问题和拉取请求仅适用于&#x200B;*投稿*。 它们不是用来回答您有关如何使用、实施您的项目或解决技术问题。
 
-有关使用技术错误的任何问题，应通过[Experience Manager支持门户](https://experienceleague.adobe.com/?support-solution=Experience+Manager#home)的正常支持流程报告，或在[Experience Manager社区](https://experienceleaguecommunities.adobe.com/t5/adobe-experience-manager/ct-p/adobe-experience-manager-community)中讨论。
+有关使用技术错误的任何问题，应通过[Experience Manager支持门户](https://experienceleague.adobe.com/zh-hans?support-solution=Experience+Manager#home)的正常支持流程报告，或在[Experience Manager社区](https://experienceleaguecommunities.adobe.com/t5/adobe-experience-manager/ct-p/adobe-experience-manager-community?profile.language=zh-Hans)中讨论。
 
 ***文档稿件不是Adobe客户支持的替代品***，任何试图获取支持相关问题答案的此类稿件都将被拒绝。
 
