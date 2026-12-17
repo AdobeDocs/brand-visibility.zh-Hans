@@ -43,18 +43,25 @@ topic_v2:
     internal-label: Administration
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 9945af6b609ca568011b6a959f583cd1ed3a6bf4
 workflow-type: tm+mt
-source-wordcount: '1488'
-ht-degree: 100%
+source-wordcount: '1642'
+ht-degree: 86%
 ---
 # 配置类别、主题、提示词及其他待跟踪品牌的最佳做法
 
 本节介绍如何设置类别、主题、提示词及其他待跟踪品牌的最佳做法。 此外，本节还包含行业提示库的信息，该提示库由 Adobe 基于与行业专家的广泛研究开发。
 
-这一配置是至关重要的第一步。 您当前的设置决定了信息如何根据您的业务场景进行定制。 未来对类别所做的任何更改都会重置历史数据。
+这一配置是至关重要的第一步。 您当前的设置决定了信息如何根据您的业务场景进行定制。 类别更改对历史数据有何影响取决于您使用的Adobe Brand Visibility版本：
 
-在[[!UICONTROL 品牌管理]](/help/dashboards/customer-configuration.md)仪表板中，您可以定义如何在 LLM Optimizer 平台上监测与分析您的品牌。
+* **试用版：**&#x200B;更改提示类别可能会导致历史数据丢失。
+* **付费（由Semrush提供支持）：**&#x200B;类别和标记更新会保留提示ID和历史数据，前提是您不删除并重新添加提示。
+
+>[!NOTE]
+>
+>自定义标记现在通常适用于付费（由Semrush提供支持）客户。 推荐使用自定义标记来组织和分组提示，以替换旧类别和子类别。 有关详细信息，请参阅[管理自定义标记](/help/dashboards/brands-management.md#manage-custom-tags)。
+
+在[[!UICONTROL 品牌管理]](/help/dashboards/brands-management.md)仪表板中，您可以定义如何在Adobe Brand Visibility平台中监视和分析品牌。
 
 在这里，您可以自定义类别（例如业务单元或产品线）、跟踪其他品牌、添加品牌提及别名，以捕获各类提示词中品牌名称的所有变体。 此设置可确保平台根据您的业务情境定制洞察，从而实现对可见度、流量和机会的准确分析。
 
@@ -118,7 +125,14 @@ ht-degree: 100%
 
 >[!IMPORTANT]
 >
-> 请确保从一开始就正确设置类别，因为对类别的更改会重置历史数据。 这意味着，一旦更改类别，之前的历史数据将无法保留。
+> 确保类别从一开始就设置正确。 类别更改对历史数据有何影响取决于您使用的Adobe Brand Visibility版本：
+>
+> * **试用版：**&#x200B;更改提示类别可能会导致历史数据丢失。
+> * **付费（由Semrush提供支持）：**&#x200B;类别和标记更新会保留提示ID和历史数据，前提是您不删除并重新添加提示。
+
+>[!NOTE]
+>
+>对于付费（由Semrush提供支持）客户，通常会提供自定义标记，建议使用自定义标记来组织和分组提示，以替换旧类别和子类别。 有关详细信息，请参阅[管理自定义标记](/help/dashboards/brands-management.md#manage-custom-tags)。
 
 以下概述了可采用的不同方法类型，以及在何种情况下选择特定方法：
 
@@ -225,7 +239,8 @@ ht-degree: 100%
 
 ## 了解详细信息
 
-* 在[品牌管理](/help/dashboards/customer-configuration.md)中，您可以配置类别和待跟踪的其他品牌。
-* 在[提示词库](/help/dashboards/customer-configuration.md)中，您可以配置主题和提示词。
+* 在[品牌管理](/help/dashboards/brands-management.md)中，您可以配置类别和待跟踪的其他品牌。
+* [管理自定义标记](/help/dashboards/brands-management.md#manage-custom-tags)介绍付费客户如何创建并分配自定义标记来整理和分组提示。
+* [提示管理](/help/dashboards/prompt-management.md)是配置主题和提示的位置。
 * [Adobe Brand Visibility 最佳做法](/help/tutorials/best-practices.md)介绍了有关 LLM 优化的最佳做法。
 
