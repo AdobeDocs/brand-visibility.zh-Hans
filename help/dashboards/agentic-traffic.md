@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
+source-git-commit: 751fa85eedd6c8c27caeb31a084e503e0bb39368
 workflow-type: tm+mt
-source-wordcount: '1298'
-ht-degree: 96%
+source-wordcount: '1347'
+ht-degree: 93%
 ---
 
 # 代理式流量 {#agentic-traffic}
@@ -46,7 +46,13 @@ ht-degree: 96%
 
 此视频帮助您了解为什么机器人和AI代理无法像人类那样读取页面，了解为什么CDN日志转发解锁代理/AI流量的可见性，并了解该可见性如何启用Edge中的优化。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507119/?captions=chi_hans&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+
+## 为什么CDN日志转发对IT专业人员很重要
+
+此视频帮助您了解Adobe Brand Visibility从您的CDN日志中收集哪些数据（以及未收集哪些数据），并指导您设置CDN日志转发，以使您能够启用AI流量洞察，同时保持对数据的控制。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510623/?learn=on){transcript=true}
 
 ## 内容传递网络日志转发 {#cdn-setup}
 
