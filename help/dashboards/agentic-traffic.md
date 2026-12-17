@@ -46,7 +46,7 @@ ht-degree: 93%
 
 此视频帮助您了解为什么机器人和AI代理无法像人类那样读取页面，了解为什么CDN日志转发解锁代理/AI流量的可见性，并了解该可见性如何启用Edge中的优化。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507119/?captions=chi_hans&learn=on){transcript=true}
 
 ## 为什么CDN日志转发对IT专业人员很重要
 
